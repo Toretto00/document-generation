@@ -1,0 +1,528 @@
+{
+    "FileName": "chart-data",
+    "FileType": "pdf",
+    "CoverPage": false,
+    "BackgroundImage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 1
+    },
+    "Data": {
+        "Sections": [
+            {
+                "Title": "Prior Art Types",
+                "Description": "",
+                "Type": "pie_chart",
+                "Data": {
+                    "name": "Prior Art Types",
+                    "series": [
+                        {
+                            "name": "Relevant NPLs",
+                            "value": 10,
+                            "valueName": "NPLs",
+                            "color": "#9BB6F5"
+                        },
+                        {
+                            "name": "Relevant Patents",
+                            "value": 15,
+                            "valueName": "Patents",
+                            "color": "#AFD9B8"
+                        }
+                    ],
+                    "totalLabel": {
+                        "text": "Total Prior Arts",
+                        "value": 25,
+                        "position": "center"
+                    },
+                    "labels": [
+                        {
+                            "name": "Analyzed Claims",
+                            "value": 10
+                        },
+                        {
+                            "name": "Prior Arts",
+                            "value": 25
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "No. of Evidence by Similarity Level",
+                "Description": "",
+                "Type": "pie_chart",
+                "Data": {
+                    "series": [
+                        {
+                            "name": "Moderately Similar",
+                            "value": 10,
+                            "valueName": "Evidences"
+                        },
+                        {
+                            "name": "Highly Similar",
+                            "value": 10,
+                            "valueName": "Evidences"
+                        },
+                        {
+                            "name": "Almost Identical",
+                            "value": 5,
+                            "valueName": "Evidences"
+                        }
+                    ],
+                    "totalLabel": {
+                        "text": "Total",
+                        "value": 25,
+                        "position": "center"
+                    },
+                    "labels": [
+                        {
+                            "name": "Almost Identical",
+                            "value": "(90–100%)",
+                            "color": "#DB7171"
+                        },
+                        {
+                            "name": "Highly Similar",
+                            "value": "(75–89%)",
+                            "color": "#FFC2A8"
+                        },
+                        {
+                            "name": "Moderately Similar",
+                            "value": "(50–74%)",
+                            "color": "#FFDC85"
+                        },
+                        {
+                            "name": "Loosely Similar",
+                            "value": "(30–49%)",
+                            "color": "#9BB6F5"
+                        },
+                        {
+                            "name": "Not Similar",
+                            "value": "(0–29%)",
+                            "color": "#85FFD0"
+                        }
+                    ],
+                    "legend": {
+                        "title": "Similarity Level (Similarity Range)",
+                        "position": "right",
+                        "orientation": "vertical"
+                    }
+                }
+            },
+            {
+                "Title": "Infringing Product by Infringement Types",
+                "Description": "",
+                "Type": "pie_chart",
+                "Data": {
+                    "series": [
+                        {
+                            "name": "Inner Ring",
+                            "radius": ["10%", "40%"],
+                            "data": [
+                                {
+                                    "name": "Indirectly Infringed",
+                                    "value": 10,
+                                    "valueName": "Products",
+                                    "color": "#2A488F"
+                                },
+                                {
+                                    "name": "Directly Infringed",
+                                    "value": 15,
+                                    "valueName": "Products",
+                                    "color": "#43A998"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Outer Ring",
+                            "type": "pie",
+                            "radius": ["42%", "62%"],
+                            "data": [
+                                {
+                                    "name": "Induced Infringement",
+                                    "value": 5,
+                                    "valueName": "Products",
+                                    "color": "#9BB6F5"
+                                },
+                                {
+                                    "name": "Contributory Infringed Products",
+                                    "value": 5,
+                                    "valueName": "Products",
+                                    "color": "#7791CD"
+                                },
+                                {
+                                    "name": "Literal Infringed Products",
+                                    "value": 10,
+                                    "valueName": "Products",
+                                    "color": "#85D2C4"
+                                },
+                                {
+                                    "name": "Doctrine Infringed",
+                                    "value": 5,
+                                    "valueName": "Products",
+                                    "color": "#BFEBC9"
+                                }
+                            ]
+                        }
+                    ],
+                    "labels": [
+                        {
+                            "name": "Analyzed Claims",
+                            "value": 10
+                        },
+                        {
+                            "name": "Infringing Products",
+                            "value": 25
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "Number of Claim Term Interpretation by Clarity",
+                "Description": "",
+                "Type": "pie_chart",
+                "Data": {
+                    "series": [
+                        {
+                            "name": "Inner Ring",
+                            "radius": ["30%", "50%"],
+                            "data": [
+                                {
+                                    "value": 10,
+                                    "color": "#0F53A5"
+                                },
+                                {
+                                    "value": 15,
+                                    "color": "#9BB6F5"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "Outer Ring",
+                            "radius": ["55%", "60%"],
+                            "data": [
+                                {
+                                    "name": "Terms with Clear (Unambiguous) Interpretation",
+                                    "value": 6,
+                                    "color": "#0F53A5"
+                                },
+                                {
+                                    "name": "Terms with Ambiguous Interpretation",
+                                    "value": 9,
+                                    "color": "#9BB6F5"
+                                }
+                            ]
+                        }
+                    ],
+                    "totalLabel": {
+                        "text": "Total",
+                        "value": 15,
+                        "position": "center"
+                    }
+                }
+            },
+            {
+                "Title": "No. of Evidence by Claims",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "categories": [
+                        "Claim 1",
+                        "Claim 2",
+                        "Claim 3",
+                        "Claim 4",
+                        "Claim 5",
+                        "Claim 6",
+                        "Claim 7",
+                        "Claim 8",
+                        "Claim 9",
+                        "Claim 10"
+                    ],
+                    "series": [
+                        {
+                            "name": "No. of Evidences",
+                            "data": [5, 2, 2, 2, 2, 1, 3, 1, 4, 3],
+                            "color": "#64B5F6"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Claims",
+                        "rotate": 0,
+                        "color": "#3C73B6"
+                    },
+                    "yAxis": {
+                        "label": "No. of Evidences",
+                        "rotate": 180
+                    },
+                    "legend": {
+                        "position": "bottom",
+                        "align": "right"
+                    }
+                }
+            },
+            {
+                "Title": "No. of Prior Arts by Target Patent’s CPC/IPC",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "categories": [
+                        "A47J31/00",
+                        "A47J31/40",
+                        "A47J31/20",
+                        "A47J31/52",
+                        "A47J31/3671"
+                    ],
+                    "series": [
+                        {
+                            "name": "No. of Patents",
+                            "data": [5, 2, 2, 2, 2],
+                            "color": "#64B5F6"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Target Patent’s CPC/IPC",
+                        "rotate": 0
+                    },
+                    "yAxis": {
+                        "label": "No. of Relevant Patents",
+                        "rotate": 180
+                    },
+                    "legend": {
+                        "position": "bottom",
+                        "align": "right"
+                    }
+                }
+            },
+            {
+                "Title": "Number of Elements by Infringement Type",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "categories": [
+                        "Claim 1",
+                        "Claim 2",
+                        "Claim 3",
+                        "Claim 4",
+                        "Claim 5",
+                        "Claim 6",
+                        "Claim 7",
+                        "Claim 8",
+                        "Claim 9",
+                        "Claim 10"
+                    ],
+                    "series": [
+                        {
+                            "name": "Literal Infringement (All Elements Matched)",
+                            "data": [5, 2, 0, 2, 0, 1.6, 0, 4.2, 4.2, 4.1],
+                            "color": "#66BB6A"
+                        },
+                        {
+                            "name": "Doctrine of Equivalents (Functionally Equivalent)",
+                            "data": [0, 3.8, 0, 5, 5, 3, 0, 0, 0, 0],
+                            "color": "#AED581"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Claims",
+                        "rotate": 0,
+                        "color": "#3C73B6"
+                    },
+                    "yAxis": {
+                        "label": "No. of Elements",
+                        "rotate": 180
+                    },
+                    "legend": {
+                        "position": "bottom",
+                        "align": "center"
+                    }
+                }
+            },
+            {
+                "Title": "Substantial Similarity Comparison by FWR Test",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "categories": ["Claim 2", "Claim 4", "Claim 5", "Claim 6"],
+                    "series": [
+                        {
+                            "name": "Function (What it does)",
+                            "data": [100, 80, 100, 90],
+                            "color": "#80CBC4"
+                        },
+                        {
+                            "name": "Way (How it does it)",
+                            "data": [100, 85, 100, 100],
+                            "color": "#E0E0E0"
+                        },
+                        {
+                            "name": "Result (What it achieves)",
+                            "data": [90, 75, 90, 90],
+                            "color": "#64B5F6"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Claims Elements (Doctrine of Equivalents Infringed)",
+                        "rotate": 0
+                    },
+                    "yAxis": {
+                        "label": "Similarity Percentage",
+                        "rotate": 180
+                    },
+                    "legend": {
+                        "position": "bottom",
+                        "align": "right"
+                    },
+                    "showLabel": true,
+                    "unit": "%",
+                    "barType": "grouped"
+                }
+            },
+            {
+                "Title": "Substantial Similarity Comparison by FWR Test",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "categories": ["Claim 2", "Claim 4", "Claim 5", "Claim 6"],
+                    "series": [
+                        {
+                            "name": "Function (What it does)",
+                            "data": [100, 80, 100, 90],
+                            "color": "#80CBC4"
+                        },
+                        {
+                            "name": "Way (How it does it)",
+                            "data": [100, 85, 100, 100],
+                            "color": "#E0E0E0"
+                        },
+                        {
+                            "name": "Result (What it achieves)",
+                            "data": [90, 75, 90, 90],
+                            "color": "#64B5F6"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Claims Elements (Doctrine of Equivalents Infringed)",
+                        "rotate": 0
+                    },
+                    "yAxis": {
+                        "label": "Similarity Percentage",
+                        "rotate": 180
+                    },
+                    "legend": {
+                        "position": "bottom",
+                        "align": "right"
+                    },
+                    "showLabel": true,
+                    "unit": "%",
+                    "barType": "stacked",
+                    "orientation": "horizontal"
+                }
+            },
+            {
+                "Title": "Substantial Similarity Comparison by FWR Test",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "categories": ["Claim 2", "Claim 4", "Claim 5", "Claim 6"],
+                    "series": [
+                        {
+                            "name": "Function (What it does)",
+                            "data": [100, 80, 100, 90],
+                            "color": "#80CBC4"
+                        },
+                        {
+                            "name": "Way (How it does it)",
+                            "data": [100, 85, 100, 100],
+                            "color": "#E0E0E0"
+                        },
+                        {
+                            "name": "Result (What it achieves)",
+                            "data": [90, 75, 90, 90],
+                            "color": "#64B5F6"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Claims Elements (Doctrine of Equivalents Infringed)",
+                        "rotate": 0
+                    },
+                    "yAxis": {
+                        "label": "Similarity Percentage",
+                        "rotate": 180
+                    },
+                    "legend": {
+                        "position": "bottom",
+                        "align": "right"
+                    },
+                    "showLabel": true,
+                    "unit": "%",
+                    "barType": "stacked",
+                    "orientation": "vertical"
+                }
+            },
+            {
+                "Title": "Number of Claim Terms by Interpretive Source",
+                "Description": "",
+                "Type": "bar_chart",
+                "Data": {
+                    "labels": {
+                        "name": "Number of Terms Need to Interpret:",
+                        "value": 15
+                    },
+                    "categories": [
+                        "Patent Specification",
+                        "Prosecution History",
+                        "Technical Dictionary",
+                        "Expert Declaration",
+                        "Case Law",
+                        "Other Claims"
+                    ],
+                    "series": [
+                        {
+                            "name": "No. of Interpreted Terms",
+                            "data": [5, 2, 2, 2, 2, 2],
+                            "color": "#64B5F6"
+                        }
+                    ],
+                    "xAxis": {
+                        "label": "Interpretive Sources",
+                        "rotate": 0
+                    },
+                    "yAxis": {
+                        "label": "Number of Interpreted Terms",
+                        "rotate": 180
+                    }
+                }
+            },
+            {
+                "Title": "CPC/IPC of Target Patents",
+                "Description": "",
+                "Type": "patent_classification_table",
+                "Data": {
+                    "classifications": [
+                        {
+                            "code": "A47J31/00",
+                            "description": "Apparatus for making beverages"
+                        },
+                        {
+                            "code": "A47J31/40",
+                            "description": "Beverage-making apparatus with dispensing means for adding a measured quantity of ingredients, e.g. coffee, water, sugar, cocoa, milk, tea"
+                        },
+                        {
+                            "code": "A47J31/20",
+                            "description": "Apparatus in which ground coffee or tea-leaves are immersed in the hot liquid in the beverage container having immersible, e.g. rotatable, filters"
+                        },
+                        {
+                            "code": "A47J31/52",
+                            "description": "Summary Dashboard for interpretation and infringement claim chart"
+                        },
+                        {
+                            "code": "A47J31/36T1",
+                            "description": "Loose coffee being employed"
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

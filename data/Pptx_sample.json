@@ -1,0 +1,125 @@
+{
+  "ID": "f830bd55-bab3-4ed0-9090-5a1dc4fa366d",
+  "FileName": "f830bd55-bab3-4ed0-9090-5a1dc4fa366d",
+  "UserID": "a03ca989-33c8-44fa-aa3c-d9499ed45cf8",
+  "FileType": "pptx",
+  "Data": [
+    [
+      { "Type": "Title", "Text": "Quarterly Business Report" },
+      { "Type": "Subtitle", "Text": "Q4 2024 Performance Review" }
+    ],
+    [
+      { "Type": "Header", "Text": "Executive Summary" },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+      {
+        "Type": "Body",
+        "Text": "This quarter showed exceptional growth across all business units. Revenue increased by 23% compared to the previous quarter, driven by strong product performance and expanded market reach."
+      },
+
+      {
+        "Type": "Bullet",
+        "Text": [
+          "Revenue: $4.2M (+23% QoQ)",
+          "New Customers: 1,250 (+18% QoQ)",
+          "Customer Retention: 94.5%",
+          "Net Promoter Score: 72"
+        ]
+      }
+    ],
+    [
+      { "Type": "Header", "Text": "Financial Performance" },
+      {
+        "Type": "Table",
+        "Data": [
+          ["Metric", "Q3 2024", "Q4 2024", "Change"],
+          ["Revenue", "$3.4M", "$4.2M", "+23%"],
+          ["Gross Profit", "$2.1M", "$2.7M", "+28%"],
+          ["Operating Expenses", "$1.5M", "$1.6M", "+7%"],
+          ["Net Income", "$0.6M", "$1.1M", "+83%"],
+          ["EBITDA", "$0.8M", "$1.3M", "+62%"],
+          ["Cash Flow", "$0.9M", "$1.4M", "+55%"],
+          ["Total Assets", "$12.5M", "$14.2M", "+14%"],
+          ["Total Liabilities", "$4.2M", "$4.5M", "+7%"],
+          ["Shareholder Equity", "$8.3M", "$9.7M", "+17%"],
+          ["Return on Assets", "4.8%", "7.7%", "+60%"],
+          ["Return on Equity", "7.2%", "11.3%", "+57%"],
+          ["Debt to Equity", "0.51", "0.46", "-10%"],
+          ["Current Ratio", "2.1", "2.4", "+14%"],
+          ["Quick Ratio", "1.8", "2.1", "+17%"]
+        ],
+        "Options": {
+          "headerRow": true,
+          "headerStyle": { "bold": true, "fill": { "color": "2B6CB0" }, "color": "FFFFFF" }
+        }
+      }
+    ],
+    [
+      { "Type": "Header", "Text": "Product Performance" },
+      { "Type": "Subheader", "Text": "Top Performing Products by Revenue" },
+      {
+        "Type": "Table",
+        "Data": [
+          ["Product", "Units Sold", "Revenue", "Growth"],
+          ["Enterprise Suite", "245", "$1.8M", "+31%"],
+          ["Professional Plan", "890", "$1.2M", "+22%"],
+          ["Starter Package", "1,450", "$0.7M", "+15%"],
+          ["Add-on Services", "2,100", "$0.5M", "+45%"]
+        ],
+        "Options": {
+          "headerRow": true,
+          "headerStyle": { "bold": true, "fill": { "color": "38A169" }, "color": "FFFFFF" }
+        }
+      },
+      {
+        "Type": "Body",
+        "Text": "Enterprise Suite continues to be our flagship product, contributing 43% of total revenue this quarter."
+      }
+    ],
+    [
+      { "Type": "Header", "Text": "Q1 2025 Outlook" },
+      {
+        "Type": "Body",
+        "Text": "Looking ahead to Q1 2025, we anticipate continued growth with several strategic initiatives planned:"
+      },
+      {
+        "Type": "Bullet",
+        "Text": [
+          "Launch of Enterprise Suite v2.0 with AI-powered features",
+          "Expansion into European markets (UK, Germany, France)",
+          "Strategic partnership with leading cloud providers",
+          "Enhanced customer success program rollout",
+          "Mobile application release for iOS and Android",
+          "New data analytics dashboard for enterprise clients",
+          "Integration with popular CRM platforms",
+          "24/7 customer support expansion",
+          "Security certification and compliance updates",
+          "Developer API improvements and documentation"
+        ]
+      },
+      { "Type": "Subheader", "Text": "Thank you for your continued support!" }
+    ]
+  ]
+}

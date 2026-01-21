@@ -1,0 +1,251 @@
+{
+    "FileName": "Office Action Response Analysis Results",
+    "FileType": "pdf",
+    "BackgroundImage": false,
+    "CoverPage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 0.5
+    },
+    "Data": {
+        "Sections": [
+            {
+                "Type": "heading",
+                "Data": {
+                    "ReportTitle": "Office Action Response Analysis Report for",
+                    "Title": "Single Serve Brewing Machine",
+                    "Logo": "IPAgentAI",
+                    "LogoText": "IP Agent AI",
+                    "Left": [
+                        {
+                            "Label": "Application No.",
+                            "Value": "US1234567890"
+                        }
+                    ],
+                    "Right": [
+                        {
+                            "Label": "Report Date",
+                            "Value": " 04/10/2025  9:30 AM"
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "Summary",
+                "Children": [
+                    {
+                        "Title": "Response Strategy",
+                        "Type": "pie_chart",
+                        "Data": {
+                            "name": "Response Strategy",
+                            "series": [
+                                {
+                                    "name": "Amended Only",
+                                    "value": 2,
+                                    "color": "#9BB6F5"
+                                },
+                                {
+                                    "name": "Rebutted Only",
+                                    "value": 1,
+                                    "color": "#AFD9B8"
+                                },
+                                {
+                                    "name": "Amended & Rebutted",
+                                    "value": 0,
+                                    "color": "#9BB6F5"
+                                },
+                                {
+                                    "name": "Withdrawn",
+                                    "value": 0,
+                                    "color": "#AFD9B8"
+                                },
+                                {
+                                    "name": "Canceled",
+                                    "value": 1,
+                                    "color": "#9BB6F5"
+                                },
+                                {
+                                    "name": "Newly Added",
+                                    "value": 1,
+                                    "color": "#AFD9B8"
+                                }
+                            ],
+                            "totalLabel": {
+                                "text": "Total Strategy",
+                                "value": 5,
+                                "position": "center"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "Title": "Claim by Claim Analysis– Claim Strategy, Issues, and Recommendations",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Claim No.",
+                        "ColumnName": "ClaimNo",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "Rejection Context",
+                        "ColumnName": "RejectionContext",
+                        "Type": "highlight_paragraph_markdown",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Response Strategy Details",
+                        "ColumnName": "ResponseStrategyDetails",
+                        "Type": "highlight_paragraph_markdown",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Response Strength",
+                        "ColumnName": "ResponseStrength",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "Possible Issues",
+                        "ColumnName": "PossibleIssues",
+                        "Type": "highlight_paragraph_markdown",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Suggestions",
+                        "ColumnName": "Suggestions",
+                        "Type": "highlight_paragraph_markdown",
+                        "Width": "20%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "ClaimNo": "Claim 5",
+                        "RejectionContext": [
+                            {
+                                "Text": "Smith discloses a brewing unit with multiple preset temperature modes. Lee discloses a brewing machine with a user interface for selecting beverage type. The examiner asserts that it would have been obvious to combine Lee’s user interface with Smith’s preset temperature control to allow user-driven selection of brewing profiles."
+                            }
+                        ],
+                        "ResponseStrategyDetails": [
+                            {
+                                "Text": "Amended claim to include a temperature control loop with thermal feedback. Argued clearly that neither Smith nor Lee teaches or suggests a closed-loop control system for real-time temperature adjustment during brewing. Examiner acknowledged distinction."
+                            }
+                        ],
+                        "ResponseStrength": "Strong",
+                        "PossibleIssues": [
+                            {
+                                "Text": "None"
+                            }
+                        ],
+                        "Suggestions": [
+                            {
+                                "Text": "No improvement needed"
+                            }
+                        ]
+                    },
+                    {
+                        "ClaimNo": "Claim 9",
+                        "RejectionContext": [
+                            {
+                                "Text": "The examiner asserted it would be obvious to combine Martin’s UI with Han’s real-time flow-based strength sensing. Integrating Han’s sensor feedback into Martin’s display logic would yield a predictable improvement in user feedback, using known components performing expected functions."
+                            }
+                        ],
+                        "ResponseStrategyDetails": [
+                            {
+                                "Text": "Argued that Han is directed to industrial-grade systems, and that applying its technology to a consumer beverage machine would not be obvious due to context difference and system scale. Asserted that combining the references would require “significant redesign,” but did not provide technical reasoning, structural distinctions, or amendments."
+                            }
+                        ],
+                        "ResponseStrength": "Weak",
+                        "PossibleIssues": [
+                            {
+                                "Text": "**Dismissal Based on Use Context Only**\n\nApplicant focused only on Han’s commercial/industrial setting and did not show how the technology itself was incompatible. Examiner is allowed to combine references across domains if functions are transferable.\n\n**No Highlighted Technical Benefit or System Effect**\n\nApplicant didn’t explain why this combination results in a meaningful improvement. Without identifying a benefit, the Examiner can rightfully see it as an obvious user-feedback improvement."
+                            }
+                        ],
+                        "Suggestions": [
+                            {
+                                "Text": "**Argue Technical Incompatibility**\n\nExplain how Han’s industrial sensors or data processing are not scalable or suitable for consumer devices (e.g., higher latency, different interface protocols, component size).\n\n**Emphasize System-Level Advantage**\n\nArgue that the integration improves brew accuracy, user confidence, or enables in-process adjustment — showing it’s not just a routine UI enhancement but a functional innovation."
+                            }
+                        ]
+                    },
+                    {
+                        "ClaimNo": "Claim 10",
+                        "RejectionContext": [
+                            {
+                                "Text": "Regarding claim 10, Rognon discloses a brewing machine (see beverage producing device 20 in Fig. 5) comprising:\na machine body (see annotated Fig. 5 of Rognon) comprising a preparation zone (see annotated Fig. 5 of Rognon) wherein the preparation zone corresponds to a preparation parameter (disclosed in para 0088 “The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code”);\na cartridge acceptor (see capsule-holder 6 in Fig. 5) configured to receive different types of single serve cartridges singularly insertable from the outside by a user (seen in Fig. 5 and disclosed in para 0038 “the system comprises a range of capsules corresponding to different beverage families (e.g., espresso, lungo, latte macchiato, cappuccino, etc.)”);\na cartridge sorter (see camera 11 in Fig. 6) configured to determine a parameter of the received cartridge and select one of the activation of the supply means according to the determined parameter (disclosed in para 0088 “The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code”);"
+                            }
+                        ],
+                        "ResponseStrategyDetails": [
+                            {
+                                "Text": "Amended claim to\n- (1) explicitly recite “plurality of preparation zones,”\n- (2) specify “sensor-based” cartridge sorter, and\n- (3) clarify transfer sub-assembly as movably mounted and involving movement from a first to a second position."
+                            }
+                        ],
+                        "ResponseStrength": "Moderate",
+                        "PossibleIssues": [
+                            {
+                                "Text": "**No §103 Argument Framing**\n\nThe response never explicitly explains why the added features would not be obvious to a skilled person based on Rognon.\n\n**“Sensor-Based” Sorter Not Distinguished Clearly**\n\nRognon describes a camera (sensor) that reads cartridge codes and activates preparation parameters. Without clearly differentiating your “sensor-based cartridge sorter” functionally or structurally, the examiner may view it as equivalent.\n\n**“Movably mounted transfer sub-assembly” might be interpreted broadly**\n\nThe amendment introduces a mechanically movable transfer system between positions/zones, but the response doesn’t explain how this differs from or improves upon the internal movements in Rognon (e.g., capsule positioning or vertical chamber movement).\n\n**Lack of Emphasis on Functional Interplay Between Features**\n\nThere's no discussion of how these amended components work together to solve a unique technical problem, which is often critical in overcoming obviousness."
+                            }
+                        ],
+                        "Suggestions": [
+                            {
+                                "Text": "**Explicitly Frame the Response Against §103 (Obviousness)**\n\nBegin by stating that the amendments introduce structural and functional distinctions not taught or suggested in Rognon. Frame the core inventive concept clearly.\n\n**Clarify the Novelty of the Sensor-Based Sorter**\n\nAmend th claim  to emphasize that your sorter not only identifies the cartridge but also autonomously selects from multiple distinct preparation zones based on sensed parameters — unlike Rognon, which configures internal settings rather than changing preparation locations.\n\n**Differentiate the Transfer Sub-Assembly in Detail**\n\nHighlight that your system includes a dedicated, movably mounted transfer mechanism that transports the cartridge from a receiving position to one of several spatially separate zones — which is not disclosed or suggested in Rognon’s static capsule chamber setup.\n\n**Emphasize Functional Integration of Components**\n\nArgue that the combination of sensor-based selection and mechanical transfer achieves an adaptive brewing process — dynamically routing cartridges based on characteristics. This synergy is a non-trivial advancement over prior art."
+                            }
+                        ]
+                    },
+                    {
+                        "ClaimNo": "Claim 12",
+                        "RejectionContext": [
+                            {
+                                "Text": "Not yet examined"
+                            }
+                        ],
+                        "ResponseStrategyDetails": [
+                            {
+                                "Text": "Claim was formally withdrawn from prosecution, possibly due to restriction requirement or strategic narrowing. No arguments or amendments were submitted for this claim."
+                            }
+                        ],
+                        "ResponseStrength": "Not Evaluated",
+                        "PossibleIssues": [
+                            {
+                                "Text": "**Generic language**\n\nTerms like “configured to identify” and “based on a brewing parameter” are functional and vague.\n\n**Prior art overlap**\n\n Rognon already teaches barcode-based selection logic and supply path control, which could still be mapped to this claim."
+                            }
+                        ],
+                        "Suggestions": [
+                            {
+                                "Text": "**Use structural terms**\n\n- Use structural terms like “sensor,” “motorized track,” or “actuator” to define how sorting happens.\n- Clarify ‘brewing parameter’ or tie it to a specific control feature.\n\n**Narrowing Down the Claim**\n\nConsider narrowing with a dependent claim that specifies cartridge recognition method (e.g., barcode or RFID)."
+                            }
+                        ]
+                    },
+                    {
+                        "ClaimNo": "Claim 26",
+                        "RejectionContext": [
+                            {
+                                "Text": "Not yet examined"
+                            }
+                        ],
+                        "ResponseStrategyDetails": [
+                            {
+                                "Text": "Newly added to emphasize the mechanical aspect of cartridge routing and selection logic. This claim attempts to carve out patentable subject matter by isolating the sorting mechanism and removing procedural language."
+                            }
+                        ],
+                        "ResponseStrength": "Moderate",
+                        "PossibleIssues": [
+                            {
+                                "Text": "**Generic language**\n\nTerms like “configured to identify” and “based on a brewing parameter” are functional and vague.\n\n**Prior art overlap**\n\n Rognon already teaches barcode-based selection logic and supply path control, which could still be mapped to this claim."
+                            }
+                        ],
+                        "Suggestions": [
+                            {
+                                "Text": "**Use structural terms**\n\n- Use structural terms like “sensor,” “motorized track,” or “actuator” to define how sorting happens.\n- Clarify ‘brewing parameter’ or tie it to a specific control feature.\n\n**Narrowing Down the Claim**\n\nConsider narrowing with a dependent claim that specifies cartridge recognition method (e.g., barcode or RFID)."
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

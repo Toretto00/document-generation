@@ -1,0 +1,1425 @@
+{
+    "FileName": "MS-Report-Sample",
+    "FileType": "pdf",
+    "BackgroundImage": false,
+    "CoverPage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 0.5
+    },
+    "Date": "3/24/2025",
+    "Email": "xa@anygen.ai",
+    "Data": {
+        "ReportTitle": "Report Card",
+        "GeneratedBy": "xa@anygen.ai",
+        "Sections": [
+            {
+                "Data": {
+                    "ReportTitle": "Report Card for",
+                    "Title": "Applications and User Scenarios for Force Sensitive Keyboard Keys ",
+                    "Version": "1",
+                    "Reviewer": "Anna",
+                    "GenerationDate": "3/21/2025 7:58:42 PM"
+                },
+                "Type": "heading"
+            },
+            {
+                "Title": "Summary",
+                "Children": [
+                    {
+                        "Type": "grade_bar",
+                        "Data": {
+                            "Subject": "Overall Score",
+                            "Point": "8.52"
+                        }
+                    },
+                    {
+                        "Title": "Detailed Info",
+                        "Type": "table_dot",
+                        "Data": [
+                            {
+                                "Column1": "Value 1",
+                                "Column2": "8.25",
+                                "Column3": "25%"
+                            },
+                            {
+                                "Column1": "Value 2",
+                                "Column2": "10.00",
+                                "Column3": "25%"
+                            },
+                            {
+                                "Column1": "Value 3",
+                                "Column2": "5.84",
+                                "Column3": "25%"
+                            },
+                            {
+                                "Column1": "Value 4",
+                                "Column2": "10.00",
+                                "Column3": "25%"
+                            }
+                        ],
+                        "ColumnInfo": {
+                            "Column1": {
+                                "Header": "Column 1",
+                                "Type": "string"
+                            },
+                            "Column2": {
+                                "Header": "Column 2",
+                                "Type": "number",
+                                "Format": "0.00"
+                            },
+                            "Column3": {
+                                "Header": "Column 3",
+                                "Type": "string"
+                            }
+                        },
+                        "Styles": {
+                            "HeaderBackground": "#EBF0F6",
+                            "AlternateRowBackground": true,
+                            "BorderColor": "#CDCDCD",
+                            "TextAlignment": "left"
+                        }
+                    },
+                    {
+                        "Title": "Sub Title",
+                        "Description": "The input text discusses the various applications of a force-sensitive keyboard, which can be categorized into five broad areas: Productivity, Games, Security, Communication, and Health.In the Productivity category, the force-sensitive keyboard can increase productivity by enabling natural gestures and actions, such as using variable typematic rates.This means that the rate at which a key is repeated depends on how hard it is pressed.For example, pressing the arrow keys harder will scroll down faster or move the cursor quicker.The keyboard can also automatically bold text when the user types hard, eliminating the need for a two-step process of selecting and then applying bold formatting.Additionally, the keyboard allows users to control the mouse cursor using arrow keys or other key combinations when a mouse is not available.Zooming in and out of high-resolution images can also be done smoothly with variable rates.In the Games category, force-sensitive keys enhance the gaming experience by providing analog control.For instance, in first-person shooter games, users can move faster by pressing a key harder, without needing to press a different key for walking.This also applies to strafing, turning, and shooting.In strategy games, users can navigate and scroll through landscapes more effectively using the keyboard.In simulation games, force-sensitive keys can be used to control speed, brake pressure, and turning angles.In the Security category, force-sensitive keyboards can be used as a security feature.By analyzing typing speed, key intervals, and key force, a user's typing profile can be created.This profile can then be used to authenticate and identify the user, providing an additional layer of security.Continuous monitoring of the user's identity and mood can also be done through profiling data.In the Communication category, force-sensitive keyboards enable more expressive typing.The force applied to a key can convey emotions, such as stressing an item or yelling, which can be represented by larger font characters.This can be useful in real-time communication, such as instant messaging or email.The keyboard can also allow users to express themselves musically by controlling musical notes.In the Health category, force-sensitive keyboards can help monitor and prevent repetitive strain injuries.By tracking how hard a user types, the keyboard can alert the user when they are typing too hard, allowing them to adjust their typing habits and avoid injury.In summary, force-sensitive keyboards have various applications across different categories, including productivity, gaming, security, communication, and health.These keyboards can increase productivity, enhance gaming experiences, provide an additional layer of security, enable expressive typing, and help prevent repetitive strain injuries."
+                    }
+                ]
+            },
+            {
+                "Title": "Patent References -- Overall",
+                "Description": "",
+                "Data": [
+                    {
+                        "PatentID": "JP2017528777A",
+                        "Country": "JP",
+                        "Title": "Text information input method and apparatus",
+                        "Score": "66.41%"
+                    },
+                    {
+                        "PatentID": "CN116271789A",
+                        "Country": "CN",
+                        "Title": "Game interaction method based on mechanical keyboard, mechanical keyboard and storage medium",
+                        "Score": "64.52%"
+                    },
+                    {
+                        "PatentID": "CN105242792A",
+                        "Country": "CN",
+                        "Title": "Key function switching system and method",
+                        "Score": "64.08%"
+                    },
+                    {
+                        "PatentID": "JP2017006197A",
+                        "Country": "JP",
+                        "Title": "Operation method in action game and program",
+                        "Score": "63.99%"
+                    },
+                    {
+                        "PatentID": "CN103927104A",
+                        "Country": "CN",
+                        "Title": "Inputting method, device and facility",
+                        "Score": "63.64%"
+                    }
+                ],
+                "Type": "table"
+            },
+            {
+                "Title": "Patents Infos",
+                "Type": "patent",
+                "Children": [
+                    {
+                        "Title": "Text information input method and apparatus",
+                        "Children": [
+                            {
+                                "Type": "tag_name",
+                                "Data": [
+                                    {
+                                        "Icon": "pin",
+                                        "Name": "JP"
+                                    },
+                                    {
+                                        "Icon": "document_no",
+                                        "Name": "JP2017528777A"
+                                    },
+                                    {
+                                        "Icon": "pin",
+                                        "Name": "Japan"
+                                    },
+                                    {
+                                        "Icon": "inventor",
+                                        "Name": "任尚昆;張揚"
+                                    },
+                                    {
+                                        "Icon": "filing_date",
+                                        "Name": "2015-07-10"
+                                    },
+                                    {
+                                        "Icon": "priority_date",
+                                        "Name": "2014-07-11"
+                                    },
+                                    {
+                                        "Icon": "publication_date",
+                                        "Name": "2017-09-28"
+                                    },
+                                    {
+                                        "Icon": "tag",
+                                        "Name": "Granted"
+                                    },
+                                    {
+                                        "Icon": "user",
+                                        "Name": "2014-07-11"
+                                    },
+                                    {
+                                        "Icon": "similarity",
+                                        "Name": "66.41%"
+                                    }
+                                ]
+                            },
+                            {
+                                "Title": "Sub-Title 1",
+                                "Type": "highlight_paragraph",
+                                "Data": {
+                                    "Text": "# Novel Features of Force-Sensitive Keyboard Input\n\nThe novelty and non-obviousness of the input method described in the document stem from its innovative approach to enhancing user experience across various applications, including **productivity**, **gaming**, **security**, **communication**, and **health**.\n\n## Overview\n\nThe invention introduces several groundbreaking features that significantly improve the functionality and efficiency of keyboard input, setting it apart from prior art. Here are the key novel aspects:\n\n* Primary innovation: force-sensitive keys\n* Advanced input techniques\n* Enhanced user experience\n* [Research documentation](https://example.com/keyboard-research)\n\n## Key Innovations\n\n### 1. Variable Typematic Rate\n**Variable Typematic Rate**: This feature dynamically adjusts the rate at which keys are repeated based on the force applied by the user.\n\n> **Key Innovation Highlight:**  \nThis innovation allows for more intuitive and efficient text input, as the speed of typing can be directly correlated with the user's intention, such as scrolling faster when pressing the arrow keys harder.\n\n*This concept is not widely implemented in existing keyboard technologies, making it a novel contribution.*\n\n### 2. Automatic Text Formatting\n**Automatic Bolding**: By monitoring the force applied to keys, the system can automatically apply bold formatting to text. This eliminates the need for a separate action to bold text, streamlining the writing process and enhancing productivity.\n\nExample implementation:\n```python\ndef apply_force_based_formatting(keystroke):\n    if keystroke.force > BOLD_THRESHOLD:\n        return format_text(keystroke.char, style='bold')\n    return keystroke.char\n```\n\n_This feature leverages the force-sensitive technology in a novel way to improve text editing efficiency._\n\n### 3. Enhanced Input Controls\n**Mouse Control**: The ability to control the mouse cursor using keyboard keys, especially when a mouse is not available, is a significant advancement.\n\nConfiguration example:\n```javascript\nconst mouseConfig = {\n    sensitivity: 0.8,\n    forceThreshold: 0.5,\n    acceleration: true\n};\n```\n\nThis feature extends the utility of force-sensitive keyboards beyond text input, making them versatile tools for various computing tasks:\n\n1. Primary cursor control\n2. Speed-sensitive movement\n3. Click force detection\n   * Light press: hover\n   * Medium press: click\n   * Hard press: double-click\n\n### 4. Visual Navigation\n**Zooming**: Smooth, high-resolution zooming with variable rate is another innovative feature.\n\n> **Implementation Note:**  \n> The zoom rate is calculated using the following formula:  \n> `zoomLevel = baseZoom * (1 + forceApplied)`\n\nThis allows users to navigate and view content more effectively, enhancing the user experience in applications that require detailed visual inspection.\n\n### 5. Gaming Applications\n**Games**: The application of force-sensitive keys in gaming introduces a more immersive and intuitive gaming experience.\n\nExample game controls:\n```cpp\nstruct ForceControl {\n    float walkThreshold = 0.3f;\n    float runThreshold = 0.7f;\n    float sprintThreshold = 0.9f;\n};\n```\n\n*This feature leverages the natural force of the user's keystrokes to control in-game actions, making gameplay more responsive and engaging.*\n\n### 6. Security Features\n**Security**: The use of key force as a data set for user authentication and identification introduces a novel approach to security. Learn more about [keyboard security innovations](https://example.com/security).\n\n> **Security Implementation:**  \n> The system creates a unique typing force profile for each user, considering:\n> * Average key force\n> * Force variance patterns\n> * Timing between keystrokes\n> * Force progression sequences\n\nFor more details, visit our [documentation portal](https://example.com/docs) or review the following benefits:\n\n1. Improved typing efficiency\n   * Reduced keystroke count\n   * Faster text formatting\n   * Intuitive control schemes\n2. Reduced strain and fatigue\n   * Pressure-sensitive feedback\n   * Adaptive key response\n3. Enhanced gaming performance\n   * Better control precision\n   * More intuitive interactions\n   * Faster response times\n\n---\n\n**Technical Specifications:**\n```json\n{\n    \"sensorType\": \"capacitive\",\n    \"forceRange\": \"0-1000g\",\n    \"samplingRate\": \"1000Hz\",\n    \"resolution\": \"12-bit\"\n}\n```\n\n*For implementation details and API documentation, please refer to our [developer portal](https://example.com/dev).*",
+                                    "ColorMap": [
+                                        {
+                                            "KeyWord": "productivity",
+                                            "Value": "#ff9393"
+                                        },
+                                        {
+                                            "KeyWord": "security",
+                                            "Value": "#50c804"
+                                        },
+                                        {
+                                            "KeyWord": "communication",
+                                            "Value": "#ff9393"
+                                        },
+                                        {
+                                            "KeyWord": "health",
+                                            "Value": "#a1c2ff"
+                                        },
+                                        {
+                                            "KeyWord": "gaming",
+                                            "Value": "#ffcc00"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Title": "Sub-Title 2",
+                                "Type": "highlight_paragraph",
+                                "Data": [
+                                    {
+                                        "Text": "The novelty and non-obviousness of the present invention, as described, lie in its multifaceted approach to enhancing user interaction with devices, particularly focusing on the input method.The invention introduces several innovative features that significantly improve the user experience across various categories, including Productivity, Games, Security, Communication, and Health.These features are not only novel but also non-obvious improvements over existing technologies, as they address specific user needs and challenges in a unique manner.**Variable Typematic Rate**: This feature dynamically adjusts the typing speed based on the pressure applied to the keys.It is a novel approach to typing that allows for more expressive and efficient "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".The idea of varying typing speed based on key pressure is not widely implemented in current technologies, making it a non-obvious improvement.**Automatic Bolding**: By monitoring the pressure applied to keys, the system can automatically apply bold formatting to text.This eliminates the need for a two-step process (selecting text and then applying bold formatting), streamlining the user experience.This feature is innovative because it uses a simple, yet effective, method to enhance text formatting based on user input dynamics.**Mouse Control**: This feature enables users to control the mouse cursor using keyboard keys, which is particularly useful when a mouse is not available.This is a non-obvious improvement as it extends the functionality of the keyboard in a way that is not commonly seen in current technologies.**Zooming**: The invention offers smooth, high-resolution zooming capabilities with variable rates.This feature enhances the user's ability to interact with content on the screen, making it easier to view and navigate through detailed information.The variable zooming rate based on key pressure is a novel approach that improves the user experience in a non-obvious way.**Games**: The use of force-sensitive keys in gaming allows for more natural and intuitive control mechanisms, such as running, walking, and strafing in first-person shooters.This feature significantly enhances the gaming experience by making it more immersive and responsive to the player's input.The novelty or non-obviousness of the input, as described, lies in the innovative integration of force sensitivity into various aspects of computing, from "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " tools to gaming interfaces, "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " measures, "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " enhancements, entertainment, and "
+                                    },
+                                    {
+                                        "Text": "health",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " monitoring.This approach diverges significantly from traditional digital input methods by introducing a more nuanced and natural interaction model that leverages the physical force exerted by users.The key aspects that contribute to the novelty and non-obviousness of this invention include:\n\n1.**Variable Typematic Rate**: The concept of adjusting the typing speed based on the force applied to keys is a significant departure from the static typing mechanisms found in conventional keyboards.This feature not only enhances "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " by allowing for faster text entry when typing intensely but also introduces a new dimension of user interaction that can be tailored to the user's physical engagement level.**Automatic Bolding and Mouse Control**: By interpreting the force applied to keys as an indication of the user's intent (e., to bold text or control the mouse cursor), this invention eliminates the need for additional steps or devices.This seamless integration of force sensitivity into common tasks represents a novel approach to user interface design, making it more intuitive and efficient.**Gaming Enhancements**: The application of force-sensitive keys in gaming introduces a more immersive and realistic control scheme, particularly in genres that benefit from analog controls, such as first-person shooters and strategy "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".This feature not only improves the gaming experience but also demonstrates a novel use of force sensitivity beyond traditional typing applications.**Security and Profiling**: Utilizing the force applied to keys as a data set for "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " purposes, such as user profiling and authentication, represents an innovative approach to enhancing "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " measures.This method leverages the unique interaction patterns of users, offering a more personalized and potentially more secure authentication mechanism.**Communication and Empathetic Typing**: The concept of "
+                                    },
+                                    {
+                                        "Text": "empathetic typing",
+                                        "Style": {
+                                            "HighLightColor": "#eade9c"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", where the force applied to keys can convey emotional cues or emphasis, introduces a novel way of enhancing "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".The novelty or non-obviousness of the input can be assessed by comparing it with the existing technologies and methodologies in the mentioned categories.Here's an analysis of the novel aspects in each category:\n\n**Productivity:**\n- **Variable Typematic Rate:** The concept of varying the typing speed based on the pressure applied to the keys is not entirely new, as some devices already incorporate pressure sensitivity.However, the application of this feature to directly affect the scrolling speed, deletion rate, and text bolding without additional steps introduces a novel approach to streamlining user interactions.- **Automatic Bolding:** The idea of using pressure sensitivity to automatically apply bold formatting is innovative, as it eliminates the need for a separate action (e., pressing Ctrl+B) to achieve the same result.- **Mouse Control:** Enhancing keyboard control to replace mouse functions, especially in situations where a mouse is not available, is a novel approach to improving user experience and accessibility.- **Zooming:** Smooth, variable-rate zooming with pressure sensitivity is a novel feature that can significantly improve the user experience in various applications, from document editing to graphic design.**Games:**\n- **Analog Control of Force Sensitive Keys:** The use of force sensitivity to control movement speed, strafing, and shooting in first-person shooter "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " is a novel application of pressure sensitivity technology.This feature can provide a more immersive and intuitive gaming experience.- **Simulation Games:** Applying force sensitivity to control speed, braking, and turning in simulation "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " is a novel approach that can enhance the realism and interactivity of these "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".**Security:**\n- **Typing as a Security Feature:** Using key force as a data set for "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " purposes is a novel approach to authentication and identification.This method can add an additional layer of "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " by incorporating behavioral biometrics.- **Profiling and Background Analysis:** Continuous monitoring of typing patterns and behavior to detect changes in identity or mood is a novel application of pressure sensitivity technology for "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " purposes.The novelty and non-obviousness of the present invention, as compared to prior art, are highlighted through its innovative approach to enhancing user interaction with devices, particularly focusing on the input method of text information.The embodiment of the present invention introduces a dynamic and intuitive way of handling text input, which significantly improves user experience across various applications such as "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", and "
+                                    },
+                                    {
+                                        "Text": "health",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".This invention stands out due to its unique features and methodologies that are not readily apparent in the existing solutions.**Variable Typematic Rate**: The invention's approach to adjusting the typing speed based on the pressure applied to the keys is a significant departure from the static typing mechanisms found in prior art.This feature not only enhances the user's ability to express urgency or emphasis in text but also introduces a new dimension to text input that was previously unexplored.The direct correlation between key pressure and typing speed adds a layer of natural interaction, making the input process more efficient and intuitive.**Automatic Bolding**: By leveraging monitoring algorithms to detect the user's typing pressure, the invention automatically applies bold formatting to text.This eliminates the need for a separate action (such as selecting and bolding text), streamlining the text editing process.This feature introduces a novel way of enhancing text presentation based on user input dynamics, which is a significant improvement over the conventional methods that require explicit user actions for text formatting.**Mouse Control**: The invention's capability to control the mouse cursor using keyboard keys, especially in scenarios where a mouse is not available, is a novel approach to input method enhancement.This feature not only broadens the utility of the keyboard but also introduces a new level of control and precision in cursor movement, which is particularly beneficial in graphical user interfaces.**Zooming**: The introduction of smooth, high-resolution zooming with variable rate based on key pressure is a novel feature that enhances the user's ability to interact with detailed content on the screen.The novelty and non-obviousness of the input method described in the provided document stem from its innovative approach to enhancing user interaction with digital devices through the use of force-sensitive keyboards.This method diverges significantly from traditional digital input methods by incorporating physical force as a direct input mechanism, thereby offering a more intuitive and natural user experience across various applications.The document outlines several key innovations that contribute to the novelty and non-obviousness of this approach:\n\n1.**Variable Typematic Rate**: This feature dynamically adjusts the speed of key repetition based on the force applied to the key.Unlike traditional keyboards where the typing speed is constant, this method allows for a more nuanced and expressive typing experience.For instance, pressing a key harder could result in faster scrolling or more rapid deletion of text, enabling users to convey urgency or emphasis through their typing force.**Automatic Bolding**: By monitoring the force applied to keys, the system can automatically apply bold formatting to text.This eliminates the need for a separate action (such as selecting text and then applying bold formatting), streamlining the user's workflow and reducing the number of steps required to achieve the desired text appearance.**Mouse Control**: In scenarios where a mouse is not available, this method allows users to control the mouse cursor using keyboard keys.This feature enhances accessibility and usability, particularly for users with mobility impairments or in situations where a mouse is not practical.**Zooming**: The document mentions smooth, high-resolution zooming with variable rates, although the specifics of how force sensitivity is applied to zooming are not detailed.This suggests an innovative approach to cursor movement and text selection, potentially allowing for more precise and natural interactions with on-screen content.**Games**: The application of force-sensitive keys in gaming offers a more immersive and intuitive control scheme.For example, varying the force applied to movement keys can simulate different speeds, enhancing the gaming experience by making it more responsive and realistic.**Security**: By analyzing typing patterns, including force applied to keys, the system can create a unique profile of the user.The novelty and non-obviousness of the input can be highlighted by emphasizing the unique integration of force sensitivity into various aspects of computing, which not only enhances user experience but also introduces new functionalities across different application categories.The innovative approach of using key force as a data set for "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", and "
+                                    },
+                                    {
+                                        "Text": "health",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " monitoring represents a significant departure from traditional input methods, offering a more intuitive and natural interaction with devices.This integration of force sensitivity into "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " tools, "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " measures, "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " platforms, and "
+                                    },
+                                    {
+                                        "Text": "health",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " monitoring systems showcases a comprehensive application of the technology, addressing diverse user needs and preferences.In "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " applications, the variable typematic rate and automatic bolding features streamline document editing and text manipulation, reducing the cognitive load and physical effort required for these tasks.The mouse control feature, enabled by force sensitivity, eliminates the need for secondary devices, enhancing accessibility and user convenience.Zooming capabilities further improve the user experience by providing smooth, high-resolution zooming with variable rates, catering to users with visual impairments or those who prefer a more detailed view.The application of force sensitivity in "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " introduces a more immersive and intuitive gaming experience.First-person shooters, strategy "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", and simulation "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " benefit from the analog control of force-sensitive keys, allowing for more natural and responsive gameplay.This feature not only enhances the gaming experience but also reduces the learning curve for new players, making "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": " more accessible to a wider audience.In the realm of "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", the use of key force as a data set for typing as a "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " feature represents a novel approach to authentication and user profiling.This method offers a more nuanced and dynamic way of securing devices and accounts, leveraging the natural variations in typing behavior to enhance "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " measures.The continuous monitoring of typing patterns and key force can provide valuable insights into user behavior, enabling the detection of anomalies that may indicate unauthorized access or changes in user identity.The "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " applications of force sensitivity, such as "
+                                    },
+                                    {
+                                        "Text": "empathetic typing",
+                                        "Style": {
+                                            "HighLightColor": "#eade9c"
+                                        }
+                                    },
+                                    {
+                                        "Text": " and real-time expression of emotions through typing intensity, introduce a new dimension to digital "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".This feature allows users to convey emotions and nuances more effectively, enhancing the richness and depth of online interactions.The invention described herein introduces a novel approach to enhancing user interaction with digital devices through the integration of force-sensitive keyboards.This innovation spans across various categories, including Productivity, Games, Security, Communication, and Health, each benefiting from the unique capabilities of force-sensitive keyboards.The non-obviousness and novelty of this invention stem from its multifaceted applications and the specific technical advancements it introduces.**Productivity**: The invention significantly boosts "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " by enabling natural gestures and actions, such as variable typing rates and automatic text formatting, which mimic real-world interactions.The force-sensitive keys allow for a more intuitive and efficient workflow, reducing the time and effort required for tasks like text editing and navigation.This is a novel application of force sensitivity in keyboards, diverging from traditional digital input methods.**Games**: In the gaming domain, the invention offers a groundbreaking enhancement to user experience by allowing for analog control of key actions.This feature enables more realistic and immersive gameplay, such as varying walking speeds, strafing, and shooting rates, based on the force applied to the keys.This application of force sensitivity in gaming is a novel approach that significantly improves the user's interaction with "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", setting it apart from conventional digital keyboards.**Security**: The invention introduces a novel "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " feature by utilizing key force as a data set for user authentication and profiling.This method offers a more nuanced and secure way of identifying users, leveraging the unique typing patterns and force sensitivity of each individual.The continuous monitoring and analysis of typing behavior for "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " purposes represent a novel application of force-sensitive keyboards in the realm of cyber"
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".**Communication**: By treating the keyboard as an analog device, the invention enables users to convey more information through typing intensity and force.This feature allows for the expression of emotions and emphasis in real-time "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", such as in instant messaging or emails.The ability to express mood or urgency through typing force is a novel application of force sensitivity in "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", enhancing the richness and expressiveness of digital interactions.The document presents a comprehensive overview of a novel input device that integrates force sensitivity into various aspects of computing, including "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", gaming, "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", and "
+                                    },
+                                    {
+                                        "Text": "health",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".This device distinguishes itself from traditional input methods by offering a more intuitive and natural interaction model, leveraging the force applied to keys to enhance user experience and functionality across different applications.The novelty and non-obviousness of this invention are evident in several key areas:\n\n1.**Productivity**: The device introduces a variable typematic rate, where the speed of key repetition is directly proportional to the force applied.This feature not only increases typing efficiency but also introduces a novel method of text manipulation, such as automatic bolding, which eliminates the need for separate actions to achieve the same result.The ability to control the mouse cursor with keyboard keys in the absence of a mouse further enhances "
+                                    },
+                                    {
+                                        "Text": "productivity",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": " by providing a seamless alternative to traditional input devices.**Games**: The integration of force-sensitive keys into gaming significantly enhances the user experience by allowing for more nuanced control over in-game actions.This feature is particularly innovative in first-person shooters, strategy "
+                                    },
+                                    {
+                                        "Text": "games",
+                                        "Style": {
+                                            "HighLightColor": "#a1c2ff"
+                                        }
+                                    },
+                                    {
+                                        "Text": ", and simulations, where the force applied to keys can directly influence gameplay mechanics, such as movement speed, weapon handling, and environmental interaction.This approach to game control represents a departure from the binary input model, offering a more immersive and responsive gaming experience.**Security**: The document outlines the use of key force as a data set for user profiling and identification, presenting a novel approach to "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".By continuously monitoring typing patterns, including speed, key intervals, and force applied, the device can create a dynamic profile of the user.This profile can then be used to authenticate users and detect anomalies, such as changes in typing behavior that may indicate a "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " breach.This method of "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " enhancement is innovative in its use of natural user behavior as a "
+                                    },
+                                    {
+                                        "Text": "security",
+                                        "Style": {
+                                            "HighLightColor": "#50c804"
+                                        }
+                                    },
+                                    {
+                                        "Text": " measure.**Communication**: The device's ability to interpret the force applied to keys as an analog input introduces a new dimension to digital "
+                                    },
+                                    {
+                                        "Text": "communication",
+                                        "Style": {
+                                            "HighLightColor": "#ff9393"
+                                        }
+                                    },
+                                    {
+                                        "Text": ".This feature allows users to convey emotions and emphasis through typing intensity, enabling a form of "
+                                    },
+                                    {
+                                        "Text": "empathetic typing",
+                                        "Style": {
+                                            "HighLightColor": "#eade9c"
+                                        }
+                                    },
+                                    {
+                                        "Text": "."
+                                    }
+                                ]
+                            },
+                            {
+                                "Title": "Matched Keywords/Key Phrases",
+                                "Type": "pill_chart",
+                                "Data": [
+                                    {
+                                        "Label": "applications divided",
+                                        "Value": "30.50%",
+                                        "Color": "#e0ec47"
+                                    },
+                                    {
+                                        "Label": "communication",
+                                        "Value": "25.08%",
+                                        "Color": "#ff9393"
+                                    },
+                                    {
+                                        "Label": "productivity",
+                                        "Value": "24.60%",
+                                        "Color": "#ff9393"
+                                    },
+                                    {
+                                        "Label": "empathetic typing",
+                                        "Value": "22.01%",
+                                        "Color": "#eade9c"
+                                    },
+                                    {
+                                        "Label": "security",
+                                        "Value": "21.30%",
+                                        "Color": "#50c804"
+                                    },
+                                    {
+                                        "Label": "games",
+                                        "Value": "17.24%",
+                                        "Color": "#a1c2ff"
+                                    },
+                                    {
+                                        "Label": "process select bold",
+                                        "Value": "13.89%",
+                                        "Color": "#7C6FEEFF"
+                                    },
+                                    {
+                                        "Label": "rate shooting",
+                                        "Value": "13.88%",
+                                        "Color": "#FFC0CBFF"
+                                    },
+                                    {
+                                        "Label": "health",
+                                        "Value": "11.31%",
+                                        "Color": "#a1c2ff"
+                                    },
+                                    {
+                                        "Label": "trackpoint zooming",
+                                        "Value": "5.88%",
+                                        "Color": "#87cf5b"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Title": "Title 3",
+                        "Data": [
+                            {
+                                "Colume1": "Brain-computer interface",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Immersive",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Interactive",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Machine learning",
+                                "Colume2": [
+                                    "Description",
+                                    "Attached File1.xml",
+                                    "Commercial Values"
+                                ]
+                            },
+                            {
+                                "Colume1": "Memory",
+                                "Colume2": [
+                                    "Title",
+                                    "Description",
+                                    "Attached File1.xml",
+                                    "Commercial Values"
+                                ]
+                            },
+                            {
+                                "Colume1": "Neural",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Neuroscience",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Personalized",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Research",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            },
+                            {
+                                "Colume1": "Therapeutic",
+                                "Colume2": ["Description", "Attached File1.xml"]
+                            }
+                        ],
+                        "Type": "table_label"
+                    },
+                    {
+                        "Title": "Title 3",
+                        "Description": "Description 1",
+                        "Data": [
+                            {
+                                "Y_Label": "Brain-computer interface",
+                                "Values": [
+                                    {
+                                        "Value": 0.3,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.24,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.03,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.5,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.7,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Immersive",
+                                "Values": [
+                                    {
+                                        "Value": 0.6,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.2,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.07,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Interactive",
+                                "Values": [
+                                    {
+                                        "Value": 0.62,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.5,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.85,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.4,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.5,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Machine learning",
+                                "Values": [
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.24,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.7,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Memory",
+                                "Values": [
+                                    {
+                                        "Value": 0.32,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.3,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.7,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.3,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Neural",
+                                "Values": [
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.6,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.05,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.45,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.9,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Neuroscience",
+                                "Values": [
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.65,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.9,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.2,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Personalized",
+                                "Values": [
+                                    {
+                                        "Value": 0.34,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.4,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.15,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.27,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Research",
+                                "Values": [
+                                    {
+                                        "Value": 0.22,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.77,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.22,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.77,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.35,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Therapeutic",
+                                "Values": [
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.44,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.9,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            }
+                        ],
+                        "Legend": {
+                            "Title": "Legend Title",
+                            "ColorScale": {
+                                "Min": 0,
+                                "Max": 1,
+                                "Step": 0.2,
+                                "Colors": ["#FFFFFF", "#FCECEC", "#E03B3B"]
+                            }
+                        },
+                        "Type": "heat_map"
+                    },
+                    {
+                        "Title": "Title 3",
+                        "Description": "Description 1",
+                        "Type": "heat_map",
+                        "Data": [
+                            {
+                                "Y_Label": "Brain-computer interface",
+                                "Values": [
+                                    {
+                                        "Value": 0.3,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.24,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.03,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.5,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.7,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Immersive",
+                                "Values": [
+                                    {
+                                        "Value": 0.6,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.2,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.07,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Interactive",
+                                "Values": [
+                                    {
+                                        "Value": 0.62,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.5,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.85,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.4,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.5,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Machine learning",
+                                "Values": [
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.24,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.7,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Memory",
+                                "Values": [
+                                    {
+                                        "Value": 0.32,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.3,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.7,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.3,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Neural",
+                                "Values": [
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.6,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.05,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.45,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.9,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Neuroscience",
+                                "Values": [
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.65,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.9,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.2,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Personalized",
+                                "Values": [
+                                    {
+                                        "Value": 0.34,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.4,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.15,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.27,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Research",
+                                "Values": [
+                                    {
+                                        "Value": 0.22,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.77,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.22,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.77,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.35,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            },
+                            {
+                                "Y_Label": "Therapeutic",
+                                "Values": [
+                                    {
+                                        "Value": 0.8,
+                                        "X_Label": "Value 1"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 2"
+                                    },
+                                    {
+                                        "Value": 0.44,
+                                        "X_Label": "Value 3"
+                                    },
+                                    {
+                                        "Value": 0.1,
+                                        "X_Label": "Value 4"
+                                    },
+                                    {
+                                        "Value": 0.9,
+                                        "X_Label": "Value 5"
+                                    }
+                                ]
+                            }
+                        ],
+                        "Legend": {
+                            "Title": "Legend Title",
+                            "Categories": [
+                                {
+                                    "Name": "Low",
+                                    "Range": "0 - 0.49",
+                                    "Min": 0,
+                                    "Max": 0.49,
+                                    "Color": "#94E2D4"
+                                },
+                                {
+                                    "Name": "Medium",
+                                    "Range": "0.5 - 0.79",
+                                    "Min": 0.5,
+                                    "Max": 0.79,
+                                    "Color": "#FFDFB4"
+                                },
+                                {
+                                    "Name": "High",
+                                    "Range": "0.8 - 1",
+                                    "Min": 0.8,
+                                    "Max": 1,
+                                    "Color": "#F77869"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

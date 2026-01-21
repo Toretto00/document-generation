@@ -1,0 +1,1074 @@
+{
+    "UserID": "560dabba-1d38-445b-8e63-159096ec30e1",
+    "FileName": "Reference_Data",
+    "FileType": "pdf",
+    "BackgroundImage": false,
+    "CoverPage": false,
+    "TemplateSize": "A3",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 0.5
+    },
+    "Date": "5/12/2025",
+    "Email": "suresh@anygen.ai",
+    "Data": {
+        "ReportTitle": "Reference Report",
+        "GeneratedBy": "suresh@anygen.ai",
+        "Sections": [
+            {
+                "Title": "Relevant References' Bibliography Information",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "References Mapped",
+                        "ColumnName": "ReferencesMapped",
+                        "Type": "ref_mapped"
+                    },
+                    {
+                        "DisplayName": "Relevant Dates",
+                        "ColumnName": "RelevantDates",
+                        "Type": "rel_dates",
+                        "Styles": {
+                            "Alignment": "center"
+                        }
+                    },
+                    {
+                        "DisplayName": "Reference Type",
+                        "ColumnName": "ReferenceType",
+                        "Type": "color_label",
+                        "Shape": "circle"
+                    }
+                ],
+                "Data": [
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 1",
+                                "Value": "US2022311634A1",
+                                "Type": "link",
+                                "Url": ""
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Automated Selection Of Participants For Videoconference Sub-Meetings",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Zoom Video Communications",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2022-09-29"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Y"
+                        }
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 2",
+                                "Value": "US2007300165A1",
+                                "Type": "link",
+                                "Url": ""
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "User Interface For Sub-Conferencing",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Microsoft",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Y"
+                        }
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 1",
+                                "Value": "US20230122465A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Vehicle Hands-Free Call Connection System",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Son Young Sam",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "A"
+                        }
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 2",
+                                "Value": "US20250103758A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Enforcing Consent Requirements For Sharing Virtual Meeting Recordings",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Zoom Video Communications",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "A"
+                        }
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 3",
+                                "Value": "US20190361663A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Teleconference Recording Management System",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "IBM",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "A"
+                        }
+                    }
+                ]
+            },
+            {
+                "Title": "Bibliography Information",
+                "Description": "",
+                "Type": "complex_table",
+                "HeaderStyles": {
+                    "Background": "#2c76c9",
+                    "Color": "#ffffff"
+                },
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "References Mapped",
+                        "ColumnName": "ReferencesMapped",
+                        "Type": "ref_mapped"
+                    },
+                    {
+                        "DisplayName": "Relevant Dates",
+                        "ColumnName": "RelevantDates",
+                        "Type": "rel_dates",
+                        "Styles": {
+                            "Alignment": "center"
+                        }
+                    },
+                    {
+                        "DisplayName": "X/Y Reference",
+                        "ColumnName": "X/YReference",
+                        "Type": "ref_type",
+                        "Styles": {
+                            "Alignment": "center",
+                            "Background": "#fcef3a"
+                        }
+                    }
+                ],
+                "Data": [
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 1",
+                                "Value": "US2022311634A1",
+                                "Type": "link",
+                                "Url": ""
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Automated Selection Of Participants For Videoconference Sub-Meetings",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Zoom Video Communications",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2022-09-29"
+                            }
+                        ],
+                        "X/YReference": "Y"
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 1",
+                                "Value": "US2007300165A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "User Interface For Sub-Conferencing",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Microsoft",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "X/YReference": "Y"
+                    }
+                ]
+            },
+            {
+                "Title": "Y Reference Details",
+                "Description": "",
+                "Children": [
+                    {
+                        "Title": "",
+                        "Description": "This reference discloses a method for creating a meeting and setting privacy controls such as not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc. or other meeting recording options, etc. Further, the reference discloses creating sub-meetings or breakout rooms which includes a subset of the participants. Furthermore, the reference discloses end-to-end encryption may be used to keep the meeting entirely private for the participants. To provide end-to-end encryption, the meeting host's client device may obtain public keys for each of the other client devices participating in the meeting and securely exchange a set of keys to encrypt and decrypt multimedia content transmitted during the meeting."
+                    },
+                    {
+                        "Title": "Disclosed Aspects",
+                        "Type": "complex_table",
+                        "ColumnInfoList": [
+                            {
+                                "DisplayName": "Disclosed Aspects No.",
+                                "ColumnName": "DisclosedAspectsNo",
+                                "Type": "string"
+                            },
+                            {
+                                "DisplayName": "Disclosed Aspects",
+                                "ColumnName": "DisclosedAspects",
+                                "Type": "highlight_paragraph"
+                            },
+                            {
+                                "DisplayName": "Reference's Relevant Part",
+                                "ColumnName": "RefRelevantPart",
+                                "Type": "title_&_highlight_paragraph"
+                            }
+                        ],
+                        "Data": [
+                            {
+                                "DisclosedAspectsNo": "Element 1",
+                                "DisclosedAspects": [
+                                    [
+                                        {
+                                            "Text": "The idea relates to a method for"
+                                        },
+                                        {
+                                            "Text": "developing a privacy management system",
+                                            "Styles": {
+                                                "Color": "#fa2828"
+                                            }
+                                        },
+                                        {
+                                            "Text": "for virtual meetings",
+                                            "Styles": {
+                                                "Color": "#c9ad2e"
+                                            }
+                                        },
+                                        {
+                                            "Text": "(e.g. Teams meetings) (i.e. Incognito mode, that ensures users can have private conversations without the fear of being recorded, transcribed, or monitored by bots) which includes:"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "[Description]",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "To create a meeting, a person (referred to as the \"host\" or \"meeting host\") accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information.",
+                                                "Styles": {
+                                                    "Color": "#c9ad2e"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term \"host\" encompasses hosts and co-hosts."
+                                            },
+                                            {
+                                                "Text": "Hosts can manage and control the videoconferencing session. This control and management typically includes managing sub-meetings, sometimes referred to as \"breakout rooms.\"",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0014)",
+                                                "Styles": {
+                                                    "Italics": true
+                                                }
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "Text": "In cases where a user wishes to schedule a meeting, the user (anonymous or authenticated) may select an option",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "to schedule a new meeting and may then"
+                                            },
+                                            {
+                                                "Text": "select various meeting options, such as",
+                                                "Styles": {
+                                                    "Color": "#fa2828"
+                                                }
+                                            },
+                                            {
+                                                "Text": "the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite,"
+                                            },
+                                            {
+                                                "Text": "privacy controls (e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.), meeting recording options, etc.",
+                                                "Styles": {
+                                                    "Color": "#fa2828"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users."
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0050)",
+                                                "Styles": {
+                                                    "Italics": true
+                                                }
+                                            }
+                                        ]
+                                    ]
+                                }
+                            },
+                            {
+                                "DisclosedAspectsNo": "Element 2",
+                                "DisclosedAspects": [
+                                    [
+                                        {
+                                            "Text": "Implementing privacy settings (P1)",
+                                            "Styles": {
+                                                "Color": "#fa2828"
+                                            }
+                                        },
+                                        {
+                                            "Text": "for an ongoing online meeting",
+                                            "Styles": {
+                                                "Color": "#c9ad2e"
+                                            }
+                                        },
+                                        {
+                                            "Text": "(X);"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "[Description]",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "To create a meeting, a person (referred to as the \"host\" or\"meeting host\") accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information.",
+                                                "Styles": {
+                                                    "Color": "#c9ad2e"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term \"host\" encompasses hosts and co-hosts."
+                                            },
+                                            {
+                                                "Text": "Hosts can manage and control the videoconferencing session. This",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            }
+                                        ]
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Reference Details",
+                "Description": "",
+                "Children": [
+                    {
+                        "Title": "\"X\" Reference Details",
+                        "Description": "No relevant reference identified"
+                    },
+                    {
+                        "Title": "\"Y\" Reference Details",
+                        "Description": "",
+                        "Children": [
+                            {
+                                "Title": "Ref 1: US2022311634A1",
+                                "Description": "",
+                                "Children": [
+                                    {
+                                        "Title": "Overview of Ref 1",
+                                        "Description": "This reference discloses a method for creating a meeting and setting privacy controls such as not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc. or other meeting recording options, etc. Further, the reference discloses creating sub-meetings or breakout rooms which includes a subset of the participants. Furthermore, the reference discloses end-to-end encryption may be used to keep the meeting entirely private for the participants. To provide end-to-end encryption, the meeting host's client device may obtain public keys for each of the other client devices participating in the meeting and securely exchange a set of keys to encrypt and decrypt multimedia content transmitted during the meeting."
+                                    },
+                                    {
+                                        "Type": "complex_table",
+                                        "HeaderStyles": {
+                                            "Background": "#2c76c9",
+                                            "Color": "#ffffff"
+                                        },
+                                        "ColumnInfoList": [
+                                            {
+                                                "DisplayName": "Disclosed Aspects",
+                                                "ColumnName": "DisclosedAspects",
+                                                "Type": "title_&_highlight_paragraph"
+                                            },
+                                            {
+                                                "DisplayName": "Ref 1:",
+                                                "ColumnName": "RefName",
+                                                "Type": "title_&_highlight_paragraph",
+                                                "HeaderType": "ref_detail_header_link",
+                                                "TextLink": "US2022311634A1",
+                                                "Url": ""
+                                            }
+                                        ],
+                                        "Data": [
+                                            {
+                                                "DisclosedAspects": {
+                                                    "Title": "Element 1",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "The idea relates to a method for"
+                                                            },
+                                                            {
+                                                                "Text": "developing a privacy management system",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "for virtual meetings",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "(e.g. Teams meetings) (i.e. Incognito mode, that ensures users can have private conversations without the fear of being recorded, transcribed, or monitored by bots) which includes:"
+                                                            }
+                                                        ]
+                                                    ]
+                                                },
+                                                "RefName": {
+                                                    "Title": "[Description]",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "To create a meeting, a person (referred to as the \"host\" or \"meeting host\") accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information.",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term \"host\" encompasses hosts and co-hosts."
+                                                            },
+                                                            {
+                                                                "Text": "Hosts can manage and control the videoconferencing session. This control and management typically includes managing sub-meetings, sometimes referred to as \"breakout rooms.\"",
+                                                                "Styles": {
+                                                                    "Bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0014)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "Text": "In cases where a user wishes to schedule a meeting, the user (anonymous or authenticated) may select an option",
+                                                                "Styles": {
+                                                                    "Bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "to schedule a new meeting and may then"
+                                                            },
+                                                            {
+                                                                "Text": "select various meeting options, such as",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite,"
+                                                            },
+                                                            {
+                                                                "Text": "privacy controls (e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.), meeting recording options, etc.",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users."
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0050)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ]
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "DisclosedAspects": {
+                                                    "Title": "Element 2",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "Implementing privacy settings (P1)",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "for an ongoing online meeting",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "(X);"
+                                                            }
+                                                        ]
+                                                    ]
+                                                },
+                                                "RefName": {
+                                                    "Title": "[Description]",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "To create a meeting, a person (referred to as the \"host\" or\"meeting host\") accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information.",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term \"host\" encompasses hosts and co-hosts."
+                                                            },
+                                                            {
+                                                                "Text": "Hosts can manage and control the videoconferencing session. This",
+                                                                "Styles": {
+                                                                    "Bold": true
+                                                                }
+                                                            }
+                                                        ]
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "Title": "Ref 2: US20070300165A1",
+                                "Description": "",
+                                "Children": [
+                                    {
+                                        "Title": "Review of Ref 2",
+                                        "Description": "This reference discloses a virtual meeting session which includes a main session and breakout room sessions. The invention discloses that recording of the main session is performed but breakout room sessions are not recorded. The invention further discloses when break out rooms are deleted their content is also deleted."
+                                    },
+                                    {
+                                        "Type": "complex_table",
+                                        "HeaderStyles": {
+                                            "Background": "#2c76c9",
+                                            "Color": "#ffffff"
+                                        },
+                                        "ColumnInfoList": [
+                                            {
+                                                "DisplayName": "Disclosed Aspects",
+                                                "ColumnName": "DisclosedAspects",
+                                                "Type": "title_&_highlight_paragraph"
+                                            },
+                                            {
+                                                "DisplayName": "Ref 2:",
+                                                "ColumnName": "RefName",
+                                                "Type": "title_&_highlight_paragraph",
+                                                "HeaderType": "ref_detail_header_link",
+                                                "TextLink": "US20070300165A1",
+                                                "Url": ""
+                                            }
+                                        ],
+                                        "Data": [
+                                            {
+                                                "DisclosedAspects": {
+                                                    "Title": "Element 1",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "The idea relates to a method for"
+                                                            },
+                                                            {
+                                                                "Text": "developing a privacy management system",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "for virtual meetings",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "(e.g. Teams meetings) (i.e. Incognito mode, that ensures users can have private conversations without the fear of being recorded, transcribed, or monitored by bots) which includes:"
+                                                            }
+                                                        ]
+                                                    ]
+                                                },
+                                                "RefName": {
+                                                    "Title": "[Description]",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "During the meeting, one instructor delivers the virtual session with the attendees participating remotely.",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "In one embodiment, multiple instructors are possible, but only one is active at a time."
+                                                            },
+                                                            {
+                                                                "Text": "Participants/attendees have access to a computer with a network connection and join from their own desktops using any operating system.",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "Network bandwidth from the attendees may vary (modem speed, ISDN, cable/DSL, T1). Meetings can range from one way web-cast style presentations to fully interactive hands-on training sessions. Attendees many communicate with the instructor or other participants via VOIP or on the PTSN."
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0047)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "Text": "In one embodiment, the user flow for the in-meeting time frame encompasses the following tasks and activities. The attendees enter into training session from an event registration page provided by the meeting server (process action 408). Attendees may also download meeting content made available for the session (process action 410). The instructor conducts the meeting in the main room, for example, focusing a web cam or other network camera on himself so that attendees can see and hear the instructor talking live (process action 412). The instructor may also lock the session to prevent late attendees from joining the session. "
+                                                            },
+                                                            {
+                                                                "Text": "The instructor may also set up recording for the session (process action 414). In one embodiment, recording is only made for the main session. Breakout room sessions are not recorded.",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The instructor uses content to deliver the training session. The instructor may also occasionally use a physical white board and use a video whiteboard feature. The instructor may upload additional course content available for attendees to download during the class meeting. The instructor may mark content to be available in breakout rooms and splits attendees into breakout rooms (process action 416). Audio is automatically provisioned for the breakout room. Attendees disconnect from main room and are transitioned to the audio for the breakout room. Video corresponding to the audio may also be available. Recording in main room pauses when breakout rooms are active. The instructor monitors breakout rooms and roams the rooms to help in any breakout sessions or watch progress. Attendees may use white board, text slides, presentations or video whiteboard in the breakout rooms. The instructor can communicate with one or more individuals in a breakout room. Attendees have the ability to raise their hand for help from the instructor or ask questions in the main room or breakout room. At the completion of the breakout room session, the instructor rolls up breakout rooms back into the main room, as shown in process action 420. Breakout room content that has changed is available in the main room. Attendees are automatically disconnected from their breakout rooms and transitioned to the audio channel for the main room. Recording in main room resumes once breakout rooms are inactive. Attendees can present their results from the breakout room sessions. The instructor can administer tests to attendees. The instructor can set a timer for completing the test that is visible as a counter on the console. The instructor can terminate the test and review the test with the attendees and answers questions. Attendees can see their individual scores for the test taken. User tracking of course completion and testing results may be performed by the instructor or organization."
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0048)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "Text": "Vendor Comment:",
+                                                                "Styles": {
+                                                                    "Bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The invention discloses a virtual meeting session which includes a main session and breakout room sessions. The invention discloses that recording of the main session is performed but breakout room sessions are not recorded (inferred as developing a privacy management system for for virtual meetings)."
+                                                            }
+                                                        ]
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "DisclosedAspects": {
+                                                    "Title": "Element 2",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "Implementing privacy settings (P1)",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "for an ongoing online meeting",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "(X);"
+                                                            }
+                                                        ]
+                                                    ]
+                                                },
+                                                "RefName": {
+                                                    "Title": "[Description]",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "During the meeting, one instructor delivers the virtual session with the attendees participating remotely.",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "In one embodiment, multiple instructors are possible, but only one is active at a time."
+                                                            },
+                                                            {
+                                                                "Text": "Participants/attendees have access to a computer with a network connection and join from their own desktops using any operating system.",
+                                                                "Styles": {
+                                                                    "Color": "#c9ad2e"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "Network bandwidth from the attendees may vary (modem speed, ISDN, cable/DSL, T1). Meetings can range from one way web-cast style presentations to fully interactive hands-on training sessions. Attendees many communicate with the instructor or other participants via VOIP or on the PTSN."
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0047)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "Text": "In one embodiment, the user flow for the in-meeting time frame encompasses the following tasks and activities. The attendees enter into training session from an event registration page provided by the meeting server (process action 408). Attendees may also download meeting content made available for the session (process action 410). The instructor conducts the meeting in the main room, for example, focusing a web cam or other network camera on himself so that attendees can see and hear the instructor talking live (process action 412). The instructor may also lock the session to prevent late attendees from joining the session. "
+                                                            },
+                                                            {
+                                                                "Text": "The instructor may also set up recording for the session (process action 414). In one embodiment, recording is only made for the main session. Breakout room sessions are not recorded.",
+                                                                "Styles": {
+                                                                    "Color": "#fa2828"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The instructor uses content to deliver the training session. The instructor may also occasionally use a physical white board and use a video whiteboard feature. The instructor may upload additional course content available for attendees to download during the class meeting. The instructor may mark content to be available in breakout rooms and splits attendees into breakout rooms (process action 416). Audio is automatically provisioned for the breakout room. Attendees disconnect from main room and are transitioned to the audio for the breakout room. Video corresponding to the audio may also be available. Recording in main room pauses when breakout rooms are active. The instructor monitors breakout rooms and roams the rooms to help in any breakout sessions or watch progress. Attendees may use white board, text slides, presentations or video whiteboard in the breakout rooms. The instructor can communicate with one or more individuals in a breakout room. Attendees have the ability to raise their hand for help from the instructor or ask questions in the main room or breakout room. At the completion of the breakout room session, the instructor rolls up breakout rooms back into the main room, as shown in process action 420. Breakout room content that has changed is available in the main room. Attendees are automatically disconnected from their breakout rooms and transitioned to the audio channel for the main room. Recording in main room resumes once breakout rooms are inactive. Attendees can present their results from the breakout room sessions. The instructor can administer tests to attendees. The instructor can set a timer for completing the test that is visible as a counter on the console. The instructor can terminate the test and review the test with the attendees and answers questions. Attendees can see their individual scores for the test taken. User tracking of course completion and testing results may be performed by the instructor or organization."
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0048)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "Text": "Vendor Comment:",
+                                                                "Styles": {
+                                                                    "Bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The invention discloses virtual meeting session which includes a main session. The invention discloses that recording of main session is performed (inferred as implementing privacy settings (P1) for an ongoing online meeting)."
+                                                            }
+                                                        ]
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "DisclosedAspects": {
+                                                    "Title": "Element 3",
+                                                    "Data": [
+                                                        [
+                                                            {
+                                                                "Text": "Initiating by*"
+                                                            },
+                                                            {
+                                                                "Text": "a subset of attendees a sidebar meeting in private",
+                                                                "Styles": {
+                                                                    "Color": "#77D1FF"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "and select a function to*"
+                                                            },
+                                                            {
+                                                                "Text": "initiates",
+                                                                "Styles": {
+                                                                    "Color": "#77D1FF"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "(an \"incognito\")"
+                                                            },
+                                                            {
+                                                                "Text": "breakout room",
+                                                                "Color": "#77D1FF"
+                                                            },
+                                                            {
+                                                                "Text": "which further includes:"
+                                                            }
+                                                        ]
+                                                    ]
+                                                },
+                                                "RefName": {
+                                                    "Title": "[Description]",
+                                                    "Data": [
+                                                        [
+                                                            { "Text": "2)" },
+                                                            {
+                                                                "Text": "Breakout Room: During the course of the meeting or training session, the instructor (or presenter) may want to split the attendees into smaller groups. These groups are assigned to a breakout room where they can interact and work with each other. These",
+                                                                "Styles": {
+                                                                    "Color": "#77D1FF"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "rooms are preferably terminated by the instructor when its time to bring back the attendees to the main room"
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0036)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "3) Instructor/Presenter: The instructor/presenter has a higher level of privileges than the student/attendees. He or she generally sets up the meeting, creates the breakout rooms, assigns the attendees to them, manages the breakout rooms",
+                                                                "Styles": {
+                                                                    "Color": "#77D1FF"
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "and terminates them. The instructor/presenter can also upload documents and other meeting data to the main room and the breakout rooms."
+                                                            },
+                                                            {
+                                                                "Text": "(Paragraph 0037)",
+                                                                "Styles": {
+                                                                    "Italics": true
+                                                                }
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "Text": "*Vendor Comment:",
+                                                                "Styles": {
+                                                                    "Bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "The invention does not seem to disclose"
+                                                            },
+                                                            {
+                                                                "Text": "initiating by",
+                                                                "Styles": {
+                                                                    "Underline": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "a subset of attendees a sidebar meeting in private"
+                                                            },
+                                                            {
+                                                                "Text": "and select a function to",
+                                                                "Styles": {
+                                                                    "Underline": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "Text": "initiate breakout room."
+                                                            }
+                                                        ]
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "\"A\" Reference Details",
+                "Description": "",
+                "Children": [
+                    {
+                        "Title": "Ref 3: Private Mode (New Interface)",
+                        "Description": "",
+                        "Children": [
+                            {
+                                "Title": "",
+                                "Description": "",
+                                "Type": "complex_two_column",
+                                "Data": [
+                                    {
+                                        "Label": "Title",
+                                        "Data": {
+                                            "Type": "link",
+                                            "Data": "Private Mode (New Interface)",
+                                            "Link": ""
+                                        }
+                                    },
+                                    {
+                                        "Label": "Source",
+                                        "Data": {
+                                            "Type": "link",
+                                            "Data": "https://www.youtube.com/watch?v=kNvR5JRvA18",
+                                            "Link": ""
+                                        }
+                                    },
+                                    {
+                                        "Label": "Publication Date",
+                                        "Data": {
+                                            "Type": "string",
+                                            "Data": "Mar 22, 2023"
+                                        }
+                                    },
+                                    {
+                                        "Label": "Author/Publisher(s)",
+                                        "Data": {
+                                            "Type": "string",
+                                            "Data": "Werner Puchert"
+                                        }
+                                    },
+                                    {
+                                        "Label": "Information of Interest",
+                                        "Data": {
+                                            "Type": "title_&_highlight_paragraph",
+                                            "Data": {
+                                                "Title": "[Description]",
+                                                "Data": [
+                                                    [
+                                                        {
+                                                            "Text": "Enable collaborators to add content privately with private mode! During groupmeetings, particularly brainstorming sessions and retrospectives, people sometimes have trouble jotting down their ideas authentically if they feel observed by other participants. As a facilitator, you can now set private mode (also called \"incognito mode\"), allowing each participant to work on the mural privately. This helps avoid groupthink and alleviates distractions; no one can peek into what others are doing.",
+                                                            "Styles": {
+                                                                "Bold": true
+                                                            }
+                                                        },
+                                                        {
+                                                            "Text": "Once private mode has ended, all content will become visible."
+                                                        }
+                                                    ]
+                                                ]
+                                            }
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "Date": "5/10/2025"
+    }
+}

@@ -1,0 +1,149 @@
+{
+    "FileName": "Draft result",
+    "FileType": "docx",
+    "Type": "draft_result",
+    "CoverPage": true,
+    "BackgroundImage": true,
+    "TemplateSize": "Letter",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 1
+    },
+    "Data": {
+        "Abstract": {
+            "DraftResultText": " A 3GPP monitoring architecture framework is disclosed that provides enhanced monitoring event configuration, detection, and reporting for machine-type and other mobile data applications. The framework enables configuration of monitoring on key network nodes, including a Mobility Management Entity (MME), a Serving General Packet Radio Service Support Node (SGSN), and a Home Subscriber Service (HSS) node, utilizing existing interfaces such as Tsp, T4, and T5 interfaces. This innovative architecture enhances monitoring capabilities and network performance for various mobile data applications.",
+            "Version": "2",
+            "VersionType": "human"
+        },
+        "Background": {
+            "DraftResultText": "Traditional monitoring solutions in 3GPP networks have limitations in efficiently handling diverse mobile data applications, particularly machine-type applications requiring specialized monitoring configurations. Existing systems often lack flexibility and scalability, leading to suboptimal monitoring practices. The disclosed 3GPP monitoring architecture framework addresses these shortcomings by providing a comprehensive solution for monitoring event configuration, detection, and reporting on key network nodes.",
+            "Version": "1",
+            "VersionType": "ai"
+        },
+        "Citations": {
+            "DraftResultText": [
+                "EP1853083A1",
+                "KR20110008175A",
+                "WO2011084011A2",
+                "WO2011089464A1",
+                "US20110270973A1"
+            ],
+            "Version": "1",
+            "VersionType": "ai",
+            "TableData": [
+                {
+                    "OriginalAssignee": "Orange SA",
+                    "PriorityDate": "2006-05-02",
+                    "PublicationDate": "2007-05-02",
+                    "Title": "System and method for controlling network access",
+                    "Inventor": [
+                        "Benomy Orange Personal Communications Services Limited Tutcher",
+                        "Ouaouich Orange Personal Communications Services Limited Nasser"
+                    ],
+                    "Assignee": ["Orange SA"],
+                    "PatentID": "EP1853083A1"
+                },
+                {
+                    "OriginalAssignee": "후지필름 가부시키가이샤",
+                    "PriorityDate": "2008-03-25",
+                    "PublicationDate": "2009-03-23",
+                    "Title": "Hazardous substance-removing material",
+                    "Inventor": ["타쿠지 코스기"],
+                    "Assignee": [],
+                    "PatentID": "KR20110008175A"
+                },
+                {
+                    "OriginalAssignee": "Lg Electronics Inc.",
+                    "PriorityDate": "2010-01-08",
+                    "PublicationDate": "2011-01-07",
+                    "Title": "Method for monitoring machine type communication device in mobile communication system",
+                    "Inventor": [
+                        "Taehyeon Kim",
+                        "Hyunsook Kim",
+                        "Laeyoung Kim"
+                    ],
+                    "Assignee": [],
+                    "PatentID": "WO2011084011A2"
+                },
+                {
+                    "OriginalAssignee": "Huawei Technologies Co. Ltd.",
+                    "PriorityDate": "2010-01-22",
+                    "PublicationDate": "2010-01-22",
+                    "Title": "Method and apparatus of attaching to communication network",
+                    "Inventor": ["Laurence Meriau"],
+                    "Assignee": [],
+                    "PatentID": "WO2011089464A1"
+                },
+                {
+                    "OriginalAssignee": "HTC Corp",
+                    "PriorityDate": "2010-05-03",
+                    "PublicationDate": "2011-04-29",
+                    "Title": "Methods for monitoring and reporting mtc events",
+                    "Inventor": ["Ching-Yu LIAO"],
+                    "Assignee": ["HTC Corp"],
+                    "PatentID": "US20110270973A1"
+                }
+            ],
+            "PendingHeaders": [],
+            "ColumnInfoList": [
+                {
+                    "DisplayName": "Patent ID",
+                    "ColumnName": "PatentID"
+                },
+                {
+                    "DisplayName": "Priority Date",
+                    "ColumnName": "PriorityDate"
+                },
+                {
+                    "DisplayName": "Publication Date",
+                    "ColumnName": "PublicationDate"
+                },
+                {
+                    "DisplayName": "Assignee",
+                    "ColumnName": "Assignee"
+                },
+                {
+                    "DisplayName": "Title",
+                    "ColumnName": "Title"
+                }
+            ]
+        },
+        "Claims": {
+            "DraftResultText": "# Independent Claim 1\nA 3GPP monitoring architecture framework for machine-type and mobile data applications, comprising\na) Configuration module for setting monitoring events;\nb) Detection module for identifying monitoring triggers;\nc) Reporting module for transmitting monitoring data;\nd) Integration with Mobility Management Entity (MME), Serving General Packet Radio Service Support Node (SGSN), and Home Subscriber Service (HSS);\ne) Utilization of Tsp, T4, and T5 interfaces for communication.\n# Dependent Claim 2\nThe framework of Claim 1, wherein the configuration module allows dynamic event customization based on application requirements.\n# Dependent Claim 3\nThe framework of Claim 1, wherein the detection module employs machine learning algorithms for real-time trigger detection.",
+            "Version": "1",
+            "VersionType": "ai"
+        },
+        "Description": {
+            "DraftResultText": "The disclosed 3GPP monitoring architecture framework revolutionizes monitoring practices in 3GPP networks by offering a robust solution for configuring, detecting, and reporting monitoring events in machine-type and mobile data applications. By integrating with key network nodes and leveraging existing interfaces, the framework provides a scalable and efficient monitoring infrastructure that enhances network performance and application efficiency. The detailed description covers the technical specifics, functionality, and implementation details of the architecture, enabling skilled practitioners to understand and implement the invention effectively.",
+            "Version": "1",
+            "VersionType": "ai"
+        },
+        "InventionDisclosure": {
+            "DraftResultText": "The invention introduces a novel approach to monitoring in 3GPP networks by integrating advanced event configuration, detection, and reporting mechanisms. By leveraging existing interfaces and targeting specific network nodes, the framework enhances monitoring capabilities for machine-type and mobile data applications. The disclosed architecture offers flexibility, scalability, and real-time monitoring functionalities, ensuring efficient network management and improved application performance.",
+            "Version": "1",
+            "VersionType": "ai"
+        },
+        "NoveltyStatement": {
+            "DraftResultText": "A 3GPP monitoring architecture framework is disclosed herein for monitoring event configuration, detection, and reporting in machine-type and other mobile data applications. The framework achieves this by configuring monitoring functionalities on network nodes such as a mobility management entity (MME), a serving general packet radio service support node (SGSN), and a home subscriber service (HSS) node, utilizing existing interfaces including Tsp, T4, and T5 interfaces. \nThis innovative framework enhances monitoring capabilities within 3GPP networks by integrating with key network nodes and leveraging established interfaces for efficient monitoring operations. Notably, the framework incorporates machine learning algorithms for trigger detection, thereby pioneering advancements in network monitoring technology.\n---\nThis revised version of the Novelty Statement is presented in the style commonly found in United States patent applications, emphasizing the technical details and innovative aspects of the 3GPP monitoring architecture framework.",
+            "Version": "3",
+            "VersionType": "ai"
+        },
+        "Summary": {
+            "DraftResultText": "The 3GPP monitoring architecture framework presents a comprehensive solution for monitoring machine-type and mobile data applications in 3GPP networks. By enabling dynamic event configuration, real-time trigger detection, and efficient reporting mechanisms, the framework enhances network performance and facilitates optimized monitoring practices. The invention's innovative features and scalability make it a valuable asset for improving monitoring capabilities across diverse mobile applications.",
+            "Version": "1",
+            "VersionType": "ai"
+        },
+        "TechnicalField": {
+            "DraftResultText": "The invention operates in the telecommunications and network monitoring field, specifically targeting the optimization of monitoring capabilities for machine-type and mobile data applications within 3GPP networks. By enhancing monitoring functionalities on critical network nodes, the framework contributes to improved network performance and efficiency.",
+            "Version": "1",
+            "VersionType": "ai"
+        },
+        "Title": {
+            "DraftResultText": " \"System and Method for Monitoring Machine-Type and Mobile Data Applications in a 3GPP Architecture\"\nIn accordance with an embodiment of the present disclosure, a system and method are provided for monitoring machine-type and other mobile data applications within a 3GPP architecture. The system comprises a monitoring architecture framework that facilitates monitoring event configuration, detection, and reporting on various network nodes including a mobility management entity (MME), a serving general packet radio service support node (SGSN), and a home subscriber service (HSS) node. This monitoring is achieved through the utilization of existing interfaces such as Tsp, T4, and T5 interfaces.\nThe system and method described herein offer enhanced monitoring capabilities for machine-type and mobile data applications within a 3GPP network, thereby enabling efficient management and troubleshooting of network events.",
+            "Version": "2",
+            "VersionType": "human"
+        }
+    }
+}

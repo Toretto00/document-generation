@@ -1,0 +1,307 @@
+{
+  "FileName": "Template 8",
+  "FileType": "docx",
+  "CoverPage": false,
+  "BackgroundImage": false,
+  "TemplateSize": "A4",
+  "PageMargin": {
+    "Top": 1,
+    "Bottom": 1,
+    "Left": 1,
+    "Right": 1
+  },
+  "Data": {
+    "CoverPage": [
+      {
+        "Props": {
+          "Position": {
+            "Horizontal": "left",
+            "Vertical": "center"
+          },
+          "VerticalAlignment": "top",
+          "Alignment": "left"
+        },
+        "Data": [
+          {
+            "Type": "string",
+            "Data": "Office Action Report",
+            "Props": {
+              "FontSize": 40,
+              "FontWeight": "bold",
+              "Color": "#ffffff"
+            }
+          },
+          {
+            "Type": "string",
+            "Data": "US 17/456,789",
+            "Props": {
+              "FontSize": 16,
+              "Color": "#ffffff"
+            }
+          },
+          {
+            "Type": "string",
+            "Data": "Smart Glucose Monitoring Patch",
+            "Props": {
+              "FontSize": 16,
+              "Color": "#ffffff"
+            }
+          }
+        ]
+      },
+      {
+        "Props": {
+          "Position": {
+            "Horizontal": "left",
+            "Vertical": "bottom"
+          },
+          "Divider": {
+            "Position": "top",
+            "Color": "#ffffff"
+          }
+        },
+        "Data": [
+          {
+            "Type": "metadata_listing",
+            "Data": [
+              {
+                "Key": "PreparedBy",
+                "Value": "Jane Smith",
+                "DisplayName": "Prepared By"
+              }
+            ],
+            "Props": {
+              "FontSize": 16,
+              "Color": "#ffffff"
+            }
+          },
+          {
+            "Type": "string",
+            "Data": "09/15/2025",
+            "Props": {
+              "FontSize": 16,
+              "FontWeight": "bold",
+              "Color": "#ffffff"
+            }
+          }
+        ]
+      }
+    ],
+    "Sections": [
+      {
+        "Type": "heading",
+        "Data": {
+          "Props": {
+            "BackgroundColor": "#1A2B34",
+            "Padding": {
+              "Top": 500,
+              "Bottom": 500,
+              "Left": 500,
+              "Right": 500
+            }
+          },
+          "Logo": {
+            "Key": "template_8",
+            "Width": 100,
+            "Height": 100,
+            "Alignment": "center"
+          },
+          "Content": [
+            {
+              "Text": "OFFICE ACTION REPORT",
+              "Props": {
+                "FontSize": 24,
+                "Color": "#FFFFFF",
+                "FontWeight": "bold",
+                "Alignment": "center"
+              }
+            },
+            {
+              "Text": "SMART GLUCOSE MONITORING PATCH",
+              "Props": {
+                "FontSize": 12,
+                "Color": "#FFFFFF",
+                "Alignment": "center"
+              }
+            },
+            {
+              "Text": "US 17/456,789",
+              "Props": {
+                "FontSize": 12,
+                "Color": "#FFFFFF",
+                "Alignment": "center"
+              }
+            }
+          ],
+          "BottomBar": {
+            "BackgroundColor": "#A0B4C8",
+            "Content": [
+              {
+                "Text": "09/15/2025",
+                "Props": {
+                  "Alignment": "left",
+                  "Color": "#000000"
+                }
+              },
+              {
+                "Text": "Jane Smith",
+                "Props": {
+                  "Alignment": "right",
+                  "Color": "#000000"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "Title": "Application Info",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 2,
+            "Length": 10
+          }
+        },
+        "Type": "two_column_list",
+        "Data": [
+          {
+            "Key": "Application Title",
+            "DisplayName": "Application Title",
+            "Value": "Smart Glucose Monitoring Patch"
+          },
+          {
+            "Key": "Application ID",
+            "DisplayName": "Application ID",
+            "Value": "US 17/456,789"
+          },
+          {
+            "Key": "Docket Number",
+            "DisplayName": "Docket Number",
+            "Value": "T66727US05CON"
+          },
+          {
+            "Key": "Examiner",
+            "DisplayName": "Examiner",
+            "Value": "Alice Kim"
+          }
+        ]
+      },
+      {
+        "Title": "Office Action Status",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 2,
+            "Length": 10
+          }
+        },
+        "Type": "two_column_list",
+        "Data": [
+          {
+            "Key": "Office Action Status",
+            "DisplayName": "Office Action Status",
+            "Value": "Non-Final"
+          },
+          {
+            "Key": "Allowed",
+            "DisplayName": "Allowed",
+            "Value": "5 Claims",
+            "Props": {
+              "ValueProps": {
+                "Color": "#0D9151"
+              }
+            }
+          },
+          {
+            "Key": "Rejected",
+            "DisplayName": "Rejected",
+            "Value": "10 Claims",
+            "Props": {
+              "ValueProps": {
+                "Color": "#CF3026"
+              }
+            }
+          },
+          {
+            "Key": "Objected",
+            "DisplayName": "Objected",
+            "Value": "1 Claim",
+            "Props": {
+              "ValueProps": {
+                "Color": "#CF3026"
+              }
+            }
+          },
+          {
+            "Key": "Mailing Date",
+            "DisplayName": "Mailing Date",
+            "Value": "09/15/2025"
+          }
+        ]
+      },
+      {
+        "Title": "Grounds for Rejection",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 2,
+            "Length": 10
+          }
+        },
+        "Type": "long_list",
+        "Data": [
+          "35 U.S.C. §102 (Novelty): 10 claims rejected for lack of novelty compared to prior references.",
+          "35 U.S.C. §103 (Obviousness): 10 claims rejected as obvious variations of prior art.",
+          "Objection: 1 claim objected to on formality/clarity grounds (not allowable in current form but potentially correctable)."
+        ]
+      },
+      {
+        "Title": "Summary",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 2,
+            "Length": 10
+          }
+        },
+        "Type": "paragraph",
+        "Data": [
+          [
+            {
+              "Text": "The United States Patent and Trademark Office (USPTO) has issued a Non-Final Office Action for your patent application, Smart Glucose Monitoring Patch. This action reflects the examiner’s current evaluation of your claims and is part of the normal examination process."
+            }
+          ],
+          [
+            {
+              "Text": "Out of the total claims submitted, 5 claims have been allowed, meaning the examiner currently finds them patentable. However, 10 Claims have been rejected, and 1 claim has been objected to (not yet allowable, but possibly correctable). The rejections are based on two criteria: (1) lack of novelty under §102, where 10 claims were found to be already disclosed in prior patents or publications, and (2) obviousness under §103, where 10 claims were considered an obvious combination or modification of existing inventions."
+            }
+          ],
+          [
+            {
+              "Text": "It is important to note that a Non-Final Office Action is not a final decision. You still have the opportunity to respond, either by amending the claims, presenting legal arguments, or both. The fact that 5 claims have already been allowed is a positive sign, as it shows that parts of the invention have been recognized as new and patentable."
+            }
+          ]
+        ]
+      },
+      {
+        "Title": "Next Steps",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 2,
+            "Length": 10
+          }
+        },
+        "Type": "paragraph",
+        "Data": [
+          [
+            {
+              "Text": "We will need to prepare a response within the statutory period, either by amending the claims, presenting legal arguments, or both, to address the rejections and objection. I will review the Office Action in detail and provide you with recommended strategies for response."
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}

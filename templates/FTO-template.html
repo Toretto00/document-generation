@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaini&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaini&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Gunjala+Gondi:wght@400..700&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaini&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Gunjala+Gondi:wght@400..700&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+KR:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boldonse&family=Bytesized&family=Gidole&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaini&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Gunjala+Gondi:wght@400..700&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans+TC:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/b1e5fbaea5.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <title>{{reportTitle}}</title>
+    <style>
+      /* Global Reset */
+      @page {
+        margin: 0;
+      }
+
+      body {
+        transform: none; /* Avoid transforms */
+        filter: none;
+        font-family: '{{fontFamily}}', sans-serif;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100vh;
+        line-height: 20px;
+        box-sizing: border-box;
+        text-align: justify;
+      }
+
+      p {
+        line-height: 20px;
+        /* margin: 0; */
+        word-break: normal;
+      }
+
+      /* Cover Page Styles */
+      .cover-contain {
+        min-height: 100vh;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url('data:image/png;base64,{{{CoverImageBase64}}}');
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        page-break-after: always;
+      }
+
+      .cover-content {
+        display: flex;
+        flex-direction: column;
+        height: 70vh;
+        width: 70%;
+        padding: auto;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      /* Cover Page Typography */
+      .cover-title {
+        width: 100%;
+        text-align: right;
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: auto;
+      }
+
+      .meta-data-contain {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        margin: auto;
+      }
+
+      .meta-data-content {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        font-weight: 400;
+        color: #555555;
+      }
+
+      .meta-data-special-text {
+        font-weight: 700;
+        color: #76a1d5;
+        margin-left: 16px;
+      }
+
+      /* Cover Page Signature */
+      .cover-sign {
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        margin-top: auto;
+        gap: 8px;
+      }
+
+      .cover-meta-data {
+        color: #555555;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      .sign-name {
+        font-weight: 700;
+        font-size: 20px;
+        color: #76a1d5;
+        margin: 0;
+      }
+
+      /* Content Page Styles */
+      .page {
+        min-height: 100vh;
+        width: 100%;
+        display: flex;
+        box-sizing: border-box;
+        flex-direction: column;
+        page-break-after: always;
+        margin: 0;
+        background-image: url('data:image/png;base64,{{{ContentImageBase64}}}');
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      /* Add dynamic padding classes */
+      .page-normal {
+        padding: calc(0.5in + 1.5in) 1in 0.5in 1.5in;
+      }
+
+      .page-draft {
+        padding: 2in 1in 0.5in 1in;
+      }
+
+      /* Section Styles */
+      .section {
+        margin-bottom: 12px;
+        font-size: 10px;
+        color: #555555;
+        font-weight: 400;
+      }
+
+      .title {
+        font-size: 16px;
+        font-weight: 700;
+        color: #09092d;
+        margin-bottom: 12px;
+        line-height: 100%;
+      }
+
+      .title-align-center {
+        text-align: center;
+      }
+
+      .child-title {
+        font-size: 12px;
+      }
+
+      .patent-child-title {
+        font-size: 14px;
+        margin-bottom: 0;
+      }
+
+      /* .description {
+                              padding-bottom: 14px;
+                          } */
+
+      /* List Styles */
+      .short-list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      .long-list {
+        padding-inline-start: 16px;
+        margin-bottom: 12px;
+      }
+
+      .long-list li {
+        line-height: 20px;
+        margin: 14px 0;
+      }
+
+      /* Table Styles */
+      .table {
+        width: 100% !important;
+        border-collapse: collapse;
+        margin-bottom: 18px;
+      }
+
+      .table th,
+      .table td {
+        border: 1px solid #ddd;
+        padding: 4px;
+        overflow-wrap: break-word;
+        vertical-align: top;
+        line-height: 1.5;
+      }
+
+      .table th {
+        vertical-align: middle;
+      }
+
+      .table .header {
+        background-color: #e2ebf5;
+        text-align: center;
+      }
+
+      .table tr td p {
+        word-break: normal;
+        line-height: 1.5;
+        margin-top: 2px;
+        margin-bottom: 2px;
+      }
+
+      .ref-details-title {
+        font-weight: bold;
+        margin-bottom: 12px;
+      }
+
+      /* Column List Styles */
+      .column-list {
+        margin-bottom: 18px;
+      }
+
+      .column-list-name {
+        color: black;
+        background-color: #e2ebf5;
+        font-weight: 700;
+        padding: 4px 18px;
+        margin-bottom: 24px;
+        /* margin-top: 16px; */
+      }
+
+      .details {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      .details li {
+        display: grid;
+        grid-template-columns: 1fr 5fr;
+        gap: 10px;
+        align-items: start;
+        padding-left: 20px;
+        position: relative;
+        margin-bottom: 10px;
+      }
+
+      .details li::before {
+        content: '\2024';
+        position: absolute;
+        left: 0;
+        color: black;
+        font-size: 1.2em;
+        line-height: 1;
+        top: 5px;
+      }
+
+      .details li span {
+        grid-column: 1;
+        font-weight: 400;
+        color: #555555;
+      }
+
+      .details li div {
+        grid-column: 2;
+        text-align: left;
+        color: black;
+        font-weight: 700;
+      }
+
+      /* Utility Classes */
+      .paragraph {
+        margin-bottom: 18px;
+      }
+
+      .paragraph::first-line {
+        text-indent: 2em;
+      }
+
+      .highlight {
+        color: #e03b3b;
+      }
+
+      .table-cell-color {
+        color: #0961cd;
+      }
+
+      .warning {
+        color: #ff9966;
+        margin: 0 4px;
+      }
+
+      /* Footer Styles */
+      .footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 12px;
+        color: #555555;
+        padding: 10px 0;
+      }
+
+      /* Order List Styles */
+      .order-list {
+        margin-bottom: 18px;
+      }
+
+      .order-list-item {
+        margin-bottom: 16px;
+      }
+
+      .order-list-title {
+        margin-bottom: 8px;
+      }
+
+      .order-list-content {
+        padding-left: 20px; /* Add indentation for all child elements */
+      }
+
+      .order-list-description {
+        color: #555555;
+        margin-bottom: 8px;
+        line-height: 20px;
+      }
+
+      /* Nested list styles */
+      .order-list .order-list {
+        margin-top: 12px;
+        margin-bottom: 12px;
+      }
+
+      /* Ensure proper spacing when long-list is inside order-list */
+      .order-list-content .long-list {
+        margin-top: 8px;
+        margin-bottom: 8px;
+      }
+
+      /* Ensure proper spacing when paragraph is inside order-list */
+      .order-list-content .paragraph {
+        margin-top: 8px;
+        margin-bottom: 8px;
+      }
+
+      /* Two Column Styles */
+      .two-column {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+      }
+
+      .two-column-left,
+      .two-column-right {
+        flex: 1;
+      }
+
+      .continuation-marker {
+        font-style: italic;
+        color: #666;
+        font-size: 0.9em;
+        margin-bottom: 0.5em;
+        display: block;
+      }
+
+      /* Pie Chart Styles */
+      .pie-chart-container {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .pie-chart-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .pie-chart {
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+
+      .pie-chart-text {
+        font-size: 9px;
+        line-height: 1.2;
+      }
+
+      .section-container {
+        padding: 24px;
+        background: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+
+      .section-title {
+        font-size: 20px;
+        font-weight: 600;
+        color: #333333;
+        margin-bottom: 20px;
+      }
+
+      /* Grade Bar Styles */
+      .grade-bar {
+        background: #b6ccff;
+        padding: 12px 16px;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* margin-bottom: 20px; */
+      }
+
+      .grade-content {
+        color: #333333;
+        font-weight: 700;
+      }
+
+      .grade-score {
+        color: #333333;
+        font-weight: 600;
+      }
+
+      .point-value {
+        font-size: 20px;
+        line-height: 1;
+      }
+
+      .point-label {
+        font-size: 10px;
+        margin-left: 2px;
+      }
+      /* Table Styles */
+      .dot-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 16px 0;
+      }
+
+      .dot-table th {
+        background-color: #ebf0f6;
+        color: #333333;
+        font-weight: 500;
+        text-align: left;
+        padding: 12px 16px;
+        border-bottom: 1px solid #cdcdcd;
+      }
+
+      .dot-table td {
+        padding: 12px 16px;
+        border-bottom: 1px solid #cdcdcd;
+      }
+
+      .table-label {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        margin: 20px 0;
+        border: 1px solid #cdcdcd;
+      }
+
+      .table-label th {
+        background-color: #ebf0f6;
+        padding: 12px 16px;
+        text-align: left;
+        font-weight: 600;
+        color: #333;
+        border-right: 1px solid #cdcdcd;
+        border-bottom: 1px solid #cdcdcd;
+      }
+      .table-label td {
+        padding: 12px 16px;
+        border-right: 1px solid #cdcdcd;
+        border-bottom: 1px solid #cdcdcd;
+        vertical-align: top;
+      }
+      .label-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .label-chip {
+        background-color: #ebf0f6;
+        padding: 4px 12px;
+        border-radius: 16px;
+        color: #333;
+      }
+
+      .header-container {
+        background-color: #0a0f2c;
+        color: white;
+        padding: 20px;
+        margin-bottom: 24px;
+      }
+
+      .microsoft-logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 24px;
+      }
+
+      .logo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 8px);
+        grid-template-rows: repeat(2, 8px);
+        gap: 1px;
+      }
+
+      .logo-square {
+        width: 100%;
+        height: 100%;
+      }
+
+      .square1 {
+        background-color: #f25022;
+      }
+      .square2 {
+        background-color: #7fba00;
+      }
+      .square3 {
+        background-color: #00a4ef;
+      }
+      .square4 {
+        background-color: #ffb900;
+      }
+
+      .logo-text {
+        font-size: 22px;
+        font-weight: 500;
+      }
+
+      .report-title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 16px;
+        text-align: center;
+      }
+
+      .header-subtitle {
+        font-size: 26px;
+        font-weight: 700;
+        color: #8dc1ff;
+        text-align: center;
+        margin-bottom: 24px;
+        line-height: 100%;
+      }
+
+      .metadata {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+      }
+
+      .metadata-label {
+        color: #ffffff;
+      }
+
+      .metadata-value {
+        color: #ffdfb4;
+      }
+
+      /* .table-container {
+                          margin: 20px 0;
+                      } */
+
+      .dot-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .dot-table th {
+        background-color: #ebf0f6;
+        color: #333333;
+        font-weight: 500;
+        text-align: left;
+        padding: 12px 16px;
+        border-bottom: 1px solid #cdcdcd;
+      }
+
+      .dot-table td {
+        padding: 12px 16px;
+        border-bottom: 1px dotted #cdcdcd;
+        color: #555555;
+      }
+
+      .dot-table tr:last-child td {
+        border-bottom: none;
+      }
+
+      .subtitle {
+        font-size: 16px;
+        font-weight: 500;
+        color: #333333;
+        margin-bottom: 16px;
+      }
+
+      .heatmap-title {
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 5px;
+        color: #333333;
+      }
+
+      .heatmap-description {
+        font-size: 10px;
+        margin: 5px 0 15px 0;
+        color: #555555;
+      }
+
+      .heatmap-layout {
+        display: flex;
+        align-items: flex-start;
+        align-items: center;
+      }
+
+      .heatmap-table {
+        margin-right: 20px;
+        width: 100%;
+      }
+
+      /* .heatmap-table th,
+                      .heatmap-table td {
+                          padding: 8px;
+                          text-align: right;
+                          font-size: 10px;
+                          min-width: 50px;
+                      } */
+
+      .heat-cell {
+        text-align: center;
+        min-width: 50px;
+        line-height: 100%;
+      }
+
+      .x-label-header {
+        text-align: center;
+        font-weight: 600;
+      }
+
+      .y-label-cell {
+        white-space: nowrap;
+        transform: rotate(270deg);
+        font-weight: 600;
+      }
+
+      .value-cell {
+        text-align: center;
+        color: #0f53a5;
+        line-height: 100%;
+      }
+
+      .corner-cell {
+        background-color: transparent;
+      }
+
+      .column-header {
+        background-color: transparent;
+        font-weight: 600;
+      }
+
+      .row-header {
+        background-color: transparent;
+        font-weight: 600;
+        text-align: right;
+        white-space: normal;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        max-width: 150px;
+        min-width: 96px;
+      }
+
+      .legend {
+        white-space: nowrap;
+        margin-left: 20px;
+        font-size: 10px;
+      }
+
+      .legend-title {
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: #333333;
+      }
+
+      .legend-cell {
+        vertical-align: inherit;
+      }
+
+      .heatmap-table .x-label-cell {
+        text-align: center;
+        padding-bottom: 5px;
+        color: #00a4ef;
+      }
+
+      .heatmap-table .vertical-label {
+        vertical-align: middle;
+        position: relative;
+        overflow: visible;
+      }
+
+      .heatmap-table .vertical-label div {
+        transform: rotate(-90deg);
+        transform-origin: center center;
+      }
+
+      .heatmap-table .vertical-label div span {
+        display: inline-block;
+      }
+
+      .categorical-legend .legend-item {
+        display: flex;
+        align-items: center;
+        margin: 10px 0;
+      }
+
+      .color-box {
+        width: 10px;
+        height: 10px;
+        margin-right: 8px;
+        border: 1px solid #ddd;
+      }
+
+      .gradient-wrapper {
+        display: flex;
+        align-items: center;
+      }
+
+      .gradient-bar {
+        width: 20px;
+        height: 180px;
+        border: 1px solid #ddd;
+      }
+
+      .gradient-labels {
+        position: relative;
+        height: 180px;
+        margin-left: 10px;
+      }
+
+      .gradient-labels span {
+        position: absolute;
+        transform: translateY(-50%);
+        left: 0;
+        font-size: 10px;
+        color: #555;
+      }
+
+      .highlight-paragraph {
+        font-size: 10px;
+        line-height: 1.3;
+        color: #333333;
+        margin-bottom: 4px;
+        text-align: justify;
+      }
+
+      .highlight-paragraph-title {
+        font-size: 10px;
+        font-weight: 600;
+        color: #333333;
+        margin-bottom: 8px;
+      }
+
+      .highlighted-text {
+        padding: 2px 4px;
+        border-radius: 3px;
+      }
+
+      .pill-chart-container {
+        margin: 20px 0;
+      }
+
+      .pill-chart-title {
+        font-size: 10px;
+        font-weight: 600;
+        color: #333333;
+        margin-bottom: 16px;
+      }
+
+      .pill-chart {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .pill {
+        display: flex;
+        align-items: center;
+        padding: 2px 2px 2px 8px;
+        border-radius: 16px;
+        gap: 8px;
+      }
+
+      .pill-label {
+        font-size: 10px;
+        color: #333333;
+      }
+
+      .pill-value {
+        font-size: 10px;
+        font-weight: bold;
+        color: #333333;
+        padding: 0 4px;
+        background-color: #ffffff;
+        border-radius: 30px;
+      }
+
+      .tag-name-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: -4px 0;
+      }
+
+      .tag-pill {
+        display: flex;
+        align-items: center;
+        background-color: transparent;
+        border-radius: 16px;
+        border: 1px solid #bdbdbe;
+        padding: 0 8px;
+        color: #000000;
+        white-space: nowrap;
+      }
+
+      .tag-icon {
+        width: 10px;
+        height: 10px;
+        margin-right: 2px;
+        object-fit: contain;
+      }
+
+      .tag-name {
+        font-weight: 400;
+      }
+
+      pre {
+        margin: 0;
+        padding: 1em;
+        background-color: #eaeaea;
+        border-radius: 8px;
+      }
+
+      blockquote {
+        margin: 1em 0;
+        padding: 0.5em 1em;
+        border-left: 4px solid #ccc;
+        background-color: #f9f9f9;
+        font-style: italic;
+        line-height: 1.6;
+      }
+
+      .table td > .highlight-paragraph:last-child {
+        margin-bottom: 0;
+      }
+    </style>
+  </head>
+  <body>
+    {{#if CoverPage}}
+    <div class="cover-contain">
+      <div class="cover-content">{{renderCover coverPage}}</div>
+    </div>
+    {{/if}}
+    <div class="content" id="content">{{#each Sections}} {{renderSection this}} {{/each}}</div>
+    <!-- <div class="footer">Page <span class="page-number"></span></div> -->
+  </body>
+</html>

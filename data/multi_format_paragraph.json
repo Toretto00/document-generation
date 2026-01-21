@@ -1,0 +1,52 @@
+{
+  "Type": "highlight_paragraph",
+  "Data": [
+    [
+      {
+        "Text": "The ",
+        "HighLight": false,
+        "Styles": {
+          "Bold": false,
+          "Italics": false,
+          "Underline": false,
+          "Fill": "",
+          "Color": "",
+          "Font": "Roboto",
+          "FontSize": 8
+        }
+      },
+      {
+        "Text": "water reservoir",
+        "HighLight": true
+      },
+      {
+        "Text": " is ",
+        "HighLight": false
+      },
+      {
+        "Text": "design to hold a specific volume of water",
+        "HighLight": true
+      },
+      {
+        "Text": " before it is heated and used for brewing. The reservoir is often made of plastic or glass and may have ",
+        "HighLight": false
+      },
+      {
+        "Text": "measurement markings to indicate the water level",
+        "HighLight": true
+      },
+      {
+        "Text": ". This feature directly corresponds with the claim element for water storage.",
+        "HighLight": false
+      }
+    ]
+  ],
+  "Styles": {
+    "Fill": "",
+    "Color": "",
+    "Font": "Roboto",
+    "FontSize": 8,
+    "Alignment": "both",
+    "Bullet": false
+  }
+}

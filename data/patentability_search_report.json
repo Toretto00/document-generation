@@ -1,0 +1,3174 @@
+{
+    "FileName": "patentability_search_report",
+    "FileType": "pdf",
+    "CoverPage": false,
+    "BackgroundImage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 1
+    },
+    "Data": {
+        "Sections": [
+            {
+                "Type": "heading",
+                "Data": {
+                    "ReportTitle": "Patentability Search Report for",
+                    "Title": "Privacy management system for Teams meetings",
+                    "Logo": "IPAgentAI",
+                    "LogoText": "IP Agent AI",
+                    "Left": [
+                        {
+                            "Label": "Inventor",
+                            "Value": [
+                                "Nakul Madaan",
+                                "Mihai Alexandru Medintu",
+                                "Mario Novoselec"
+                            ]
+                        },
+                        {
+                            "Label": "Reviewer",
+                            "Value": "Amit Gupta"
+                        },
+                        {
+                            "Label": "Vendor Company",
+                            "Value": "UnitedLex"
+                        }
+                    ],
+                    "Right": [
+                        {
+                            "Label": "Report Date",
+                            "Value": "04/10/2025 9:30 AM"
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "IDF Info",
+                "Children": [
+                    {
+                        "Title": "IDF Instructions",
+                        "Description": "Please refer to the IDF for context; and search for features outlined below. 1. An ongoing online meeting X with privacy settings P1 2. A subset of attendees intend to have a sidebar meeting in private and select a function to initiates start an \"incognito\" breakout room. 3. In response to the selection of the function and the subset of attendees for the sidebar discussion, the system automatically (1) creates a breakout room including only the selected attendees and (2) applies privacy setting P2, different from P1, that inhibits recording, transcription, bot participations, etc. and (3) automatically erases all records (chats, etc) from the system after the breakout room is dissolved."
+                    },
+                    {
+                        "Title": "Problem",
+                        "Description": "The problem states here that the current process of manually turning off each recording, transcription, and bot activity is cumbersome and prone to errors. Users often fear that they might miss turning off a bot or recording, leading to a lack of confidence in the privacy of their conversations. This fear inhibits open communication and can impact the effectiveness of meetings."
+                    },
+                    {
+                        "Title": "Solution",
+                        "Description": "The invention discloses a method for implementing specific privacy settings for ongoing meetings and allows a subset of attendees to initiate private breakout rooms automatically. These breakout rooms would have enhanced privacy controls, such as disabling recording, transcription, and bot participation, while erasing all data, like chats, once the session ends. Unified privacy controls enable all recording, transcription, and bot activities to be turned off simultaneously. The system also provides real-time alerts if any unauthorized activity is detected, empowering users to act immediately. Furthermore, user-specific permissions, managed with a single toggle switch, offer flexibility to customize privacy settings for recording, transcription, and bot involvement, ensuring a secure and tailored meeting environment."
+                    }
+                ]
+            },
+            {
+                "Title": "Elements",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Element No.",
+                        "ColumnName": "ElementNo",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Element Text",
+                        "ColumnName": "ElementText",
+                        "Type": "highlight_paragraph_markdown"
+                    }
+                ],
+                "Data": [
+                    {
+                        "ElementNo": "Element 1",
+                        "ElementText": [
+                            {
+                                "Text": "The idea relates to a method for developing a privacy management system for virtual meetings (e.g. Teams meetings) (i.e. Incognito mode, that ensures users can have private conversations without the fear of being recorded, transcribed, or monitored by bots) which includes:",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 2",
+                        "ElementText": [
+                            {
+                                "Text": "Implementing privacy settings P1 for an ongoing online meeting (X);",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 3",
+                        "ElementText": [
+                            {
+                                "Text": "Initiating by a subset of attendees a sidebar meeting in private and select a function to initiate (an \"incognito\") a breakout room which further incudes:",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 3A",
+                        "ElementText": [
+                            {
+                                "Text": "Automatically creating a breakout room including only the selected attendees (in response to the selection of the function and the subset of attendees for the sidebar discussion);",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 3B",
+                        "ElementText": [
+                            {
+                                "Text": "Applying privacy setting P2 (for the breakout room) different from P1 that inhibits recording, transcription, bot participation, etc .;",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 3C",
+                        "ElementText": [
+                            {
+                                "Text": "Automatically erasing all records (chats, etc) from the system after the breakout room is dissolved;",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 4",
+                        "ElementText": [
+                            {
+                                "Text": "Automatically erasing all records (chats, etc) from the system after the breakout room is dissolved;",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 5",
+                        "ElementText": [
+                            {
+                                "Text": "Providing real-time alerts if any recording, transcription, or bot activity is detected during a meeting (allowing users to take immediate action);",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 6",
+                        "ElementText": [
+                            {
+                                "Text": "Setting user-specific permissions which enable users to manage or tailor privacy settings (i.e., settings related to recording, transcription, bot participations, etc. in a call) with a single toggle switch (which provides flexibility and customization);",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 7",
+                        "ElementText": [
+                            {
+                                "Text": "Providing end-to-end encryption for private conversations to ensure that even if something is recorded, it cannot be accessed without proper authorization (end-to-end encryption ensures that private conversations remain secure, even if they are recorded);",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "ElementNo": "Element 8",
+                        "ElementText": [
+                            {
+                                "Text": "Providing end-to-end encryption for private conversations to ensure that even if something is recorded, it cannot be accessed without proper authorization (end-to-end encryption ensures that private conversations remain secure, even if they are recorded);",
+                                "ColorMap": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Reference Details",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Aspect(s)",
+                        "ColumnName": "Aspect",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "(Y)",
+                        "TextLink": "US2022311634A1",
+                        "ColumnName": "US2022311634A1",
+                        "Type": "color_label",
+                        "Width": "20%",
+                        "HeaderType": "link",
+                        "Link": ""
+                    },
+                    {
+                        "DisplayName": "(Y)",
+                        "TextLink": "US2007300165A1",
+                        "ColumnName": "US2007300165A1",
+                        "Type": "color_label",
+                        "Width": "20%",
+                        "HeaderType": "link",
+                        "Link": ""
+                    },
+                    {
+                        "DisplayName": "Note",
+                        "ColumnName": "Note",
+                        "Type": "highlight_paragraph_markdown",
+                        "Width": "40%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "Aspect": "Element 1",
+                        "US2022311634A1": {
+                            "Color": "#EB4342",
+                            "BackgroundColor": "#FDEAEA",
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#D14A00",
+                            "BackgroundColor": "#FFF7EB",
+                            "Text": "Inferred"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 2",
+                        "US2022311634A1": {
+                            "Color": "#EB4342",
+                            "BackgroundColor": "#FDEAEA",
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#D14A00",
+                            "BackgroundColor": "#FFF7EB",
+                            "Text": "Inferred"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3",
+                        "US2022311634A1": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Partial"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3A",
+                        "US2022311634A1": {
+                            "Color": "#EB4342",
+                            "BackgroundColor": "#FDEAEA",
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#EB4342",
+                            "BackgroundColor": "#FDEAEA",
+                            "Text": "Fully Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3B",
+                        "US2022311634A1": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#D14A00",
+                            "BackgroundColor": "#FFF7EB",
+                            "Text": "Inferred"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3C",
+                        "US2022311634A1": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#EB4342",
+                            "BackgroundColor": "#FDEAEA",
+                            "Text": "Fully Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 4",
+                        "US2022311634A1": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 5",
+                        "US2022311634A1": {
+                            "Color": "#EB4342",
+                            "BackgroundColor": "#FDEAEA",
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "The A type of reference \"Modifying recording notification prompts\" seems to broadly cover the key element 5 that states \"providing real-time alerts if any recording, transcription, or bot activity is detected during a meeting\"",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 6",
+                        "US2022311634A1": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 7",
+                        "US2022311634A1": {
+                            "Color": "#D14A00",
+                            "BackgroundColor": "#FFF7EB",
+                            "Text": "Inferred"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "The A type of reference \"US20250103758A1\" seems to broadly cover the key element 7 that states \"providing end-to-end encryption for private conversations to ensure that even if something is recorded, it cannot be accessed without proper authorization\"",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 8",
+                        "US2022311634A1": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "Not Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "The A type of reference \"Private Mode (New Interface)\" seems to partially cover the key element 8 that states \"a meeting system having a selection for an incognito mode, when activated, the privacy setting of the meeting changes from a previous setting P1 to an incognito setting which prohibits any recording, transcript, Al agent interactions\"\n The A type of reference \"US20230122465A1\" seems to partially cover the key element 8 that states \"a meeting system having a selection for an incognito mode, when activated, the privacy setting of the meeting changes from a previous setting P1 to an incognito setting which prohibits any recording, transcript, Al agent interactions\"",
+                                "ColorMap": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Relevant References' Bibliography Information",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "References Mapped",
+                        "ColumnName": "ReferencesMapped",
+                        "Type": "ref_mapped"
+                    },
+                    {
+                        "DisplayName": "Relevant Dates",
+                        "ColumnName": "RelevantDates",
+                        "Type": "rel_dates",
+                        "Styles": {
+                            "Alignment": "center"
+                        }
+                    },
+                    {
+                        "DisplayName": "Reference Type",
+                        "ColumnName": "ReferenceType",
+                        "Type": "color_label",
+                        "Shape": "circle"
+                    },
+                    {
+                        "DisplayName": "Family Members",
+                        "ColumnName": "FamilyMembers",
+                        "Type": "simple_tag_name"
+                    },
+                    {
+                        "DisplayName": "Feature Present/Absent",
+                        "ColumnName": "FeaturePresentAbsent",
+                        "Type": "multi_row_color_label"
+                    }
+                ],
+                "Data": [
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 1",
+                                "Value": "US2022311634A1",
+                                "Type": "link",
+                                "Url": ""
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Automated Selection Of Participants For Videoconference Sub-Meetings",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Zoom Video Communications",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2022-09-29"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Y"
+                        },
+                        "FamilyMembers": {
+                            "Data": ["US2012144499A1U", "US2012144499A1"],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        },
+                        "FeaturePresentAbsent": [
+                            {
+                                "Label": "Partially Present: ",
+                                "Value": ["1", "1a", "1b"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#B58614",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Not Present: ",
+                                "Value": ["1"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#008D75",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 2",
+                                "Value": "US2007300165A1",
+                                "Type": "link",
+                                "Url": ""
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "User Interface For Sub-Conferencing",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Microsoft",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#7E4A00",
+                            "BackgroundColor": "#FFF4C4",
+                            "Text": "Y"
+                        },
+                        "FamilyMembers": {
+                            "Data": ["US8667609B2", "US20140372316A1"],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        },
+                        "FeaturePresentAbsent": [
+                            {
+                                "Label": "Partially Present: ",
+                                "Value": ["1", "1a", "1b"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#B58614",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Not Present: ",
+                                "Value": ["1"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#008D75",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 1",
+                                "Value": "US20230122465A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Vehicle Hands-Free Call Connection System",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Son Young Sam",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "A"
+                        },
+                        "FamilyMembers": {
+                            "Data": ["US2012144499A1", "US2013254124A1"],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        },
+                        "FeaturePresentAbsent": [
+                            {
+                                "Label": "Partially Present: ",
+                                "Value": ["1", "1a", "1b"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#B58614",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Not Present: ",
+                                "Value": ["1"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#008D75",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 2",
+                                "Value": "US20250103758A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Enforcing Consent Requirements For Sharing Virtual Meeting Recordings",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "Zoom Video Communications",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "A"
+                        },
+                        "FamilyMembers": {
+                            "Data": ["US2012144499A1U", "US2012144499A1"],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        },
+                        "FeaturePresentAbsent": [
+                            {
+                                "Label": "Partially Present: ",
+                                "Value": ["1", "1a", "1b"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#B58614",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Not Present: ",
+                                "Value": ["1"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#008D75",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "ReferencesMapped": [
+                            {
+                                "Label": "Ref 3",
+                                "Value": "US20190361663A1",
+                                "Type": "link"
+                            },
+                            {
+                                "Label": "Title",
+                                "Value": "Teleconference Recording Management System",
+                                "Type": ""
+                            },
+                            {
+                                "Label": "Assignee",
+                                "Value": "IBM",
+                                "Type": ""
+                            }
+                        ],
+                        "RelevantDates": [
+                            {
+                                "Label": "Priority Date",
+                                "Value": "2006-06-26"
+                            },
+                            {
+                                "Label": "Filing Date",
+                                "Value": "2021-03-24"
+                            },
+                            {
+                                "Label": "Publication Date",
+                                "Value": "2007-12-27"
+                            }
+                        ],
+                        "ReferenceType": {
+                            "Color": "#1D8258",
+                            "BackgroundColor": "#E9F7F1",
+                            "Text": "A"
+                        },
+                        "FamilyMembers": {
+                            "Data": [
+                                "US2012144499A1U",
+                                "US2012144499A1",
+                                "US2013254124A1",
+                                "US2013275427A1",
+                                "US8667609B2",
+                                "US20140372316A1"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        },
+                        "FeaturePresentAbsent": [
+                            {
+                                "Label": "Partially Present: ",
+                                "Value": ["1", "1a", "1b"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#B58614",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Not Present: ",
+                                "Value": ["1"],
+                                "AdditionalText": {
+                                    "Text": "Feature",
+                                    "Position": "before"
+                                },
+                                "Style": {
+                                    "Label": {
+                                        "Color": "#008D75",
+                                        "FontWeight": "bold"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Reference Details",
+                "Description": "",
+                "Children": [
+                    {
+                        "Title": "Overview",
+                        "Description": "This reference discloses a method for creating a meeting and setting privacy controls such as not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc. or other meeting recording options, etc. Further, the reference discloses creating sub-meetings or breakout rooms which includes a subset of the participants. Furthermore, the reference discloses end-to-end encryption may be used to keep the meeting entirely private for the participants. To provide end-to-end encryption, the meeting host's client device may obtain public keys for each of the other client devices participating in the meeting and securely exchange a set of keys to encrypt and decrypt multimedia content transmitted during the meeting."
+                    },
+                    {
+                        "Title": "Disclosed Aspects",
+                        "Type": "complex_table",
+                        "ColumnInfoList": [
+                            {
+                                "DisplayName": "Aspects No.",
+                                "ColumnName": "AspectsNo",
+                                "Type": "string"
+                            },
+                            {
+                                "DisplayName": "Aspects",
+                                "ColumnName": "Aspects",
+                                "Type": "highlight_paragraph"
+                            },
+                            {
+                                "DisplayName": "Reference's Relevant Part",
+                                "ColumnName": "RefRelevantPart",
+                                "Type": "title_&_highlight_paragraph"
+                            },
+                            {
+                                "DisplayName": "Similarity score",
+                                "ColumnName": "SimilarityScore",
+                                "Type": "simple_pie_chart"
+                            }
+                        ],
+                        "Data": [
+                            {
+                                "AspectsNo": "Element 1",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "The idea relates to a method for"
+                                        },
+                                        {
+                                            "Text": "developing a privacy management system",
+                                            "Styles": {
+                                                "Color": "#AA00AA"
+                                            }
+                                        },
+                                        {
+                                            "Text": "for virtual meetings",
+                                            "Styles": {
+                                                "Color": "#FCBA03"
+                                            }
+                                        },
+                                        {
+                                            "Text": "(e.g. Teams meetings) (i.e. Incognito mode, that ensures users can have private conversations without the fear of being recorded, transcribed, or monitored by bots) which includes:"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "[Description : Column 1;  Line 2]",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "To create a meeting, a person (referred to as the \"host\" or \"meeting host\") accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information.",
+                                                "Styles": {
+                                                    "Color": "#FCBA03"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term \"host\" encompasses hosts and co-hosts."
+                                            },
+                                            {
+                                                "Text": "Hosts can manage and control the videoconferencing session. This control and management typically includes managing sub-meetings, sometimes referred to as \"breakout rooms.\"",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0014)"
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "Text": "In cases where a user wishes to schedule a meeting, the user (anonymous or authenticated) may select an option",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "to schedule a new meeting and may then"
+                                            },
+                                            {
+                                                "Text": "select various meeting options, such as",
+                                                "Styles": {
+                                                    "Color": "#AA00AA"
+                                                }
+                                            },
+                                            {
+                                                "Text": "the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite,"
+                                            },
+                                            {
+                                                "Text": "privacy controls (e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.), meeting recording options, etc.",
+                                                "Styles": {
+                                                    "Color": "#AA00AA"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users."
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0050)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 2",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Implementing privacy settings (P1)",
+                                            "Styles": {
+                                                "Color": "#AA00AA"
+                                            }
+                                        },
+                                        {
+                                            "Text": "for an ongoing online meeting",
+                                            "Styles": {
+                                                "Color": "#FCBA03"
+                                            }
+                                        },
+                                        {
+                                            "Text": "(X);"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "[Description : Column 1;  Line 5]",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "To create a meeting, a person (referred to as the \"host\" or\"meeting host\") accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information.",
+                                                "Styles": {
+                                                    "Color": "#FCBA03"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term \"host\" encompasses hosts and co-hosts."
+                                            },
+                                            {
+                                                "Text": "Hosts can manage and control the videoconferencing session. This control and management typically includes managing sub-meetings, sometimes referred to as \"breakout rooms.\"",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0014)"
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "Text": "In cases where a user wishes to schedule a meeting, the user (anonymous or authenticated) may select an option",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": " to schedule a new meeting and may then"
+                                            },
+                                            {
+                                                "Text": "select various meeting options",
+                                                "Styles": {
+                                                    "Color": "#AA00AA"
+                                                }
+                                            },
+                                            {
+                                                "Text": ", such as the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite, "
+                                            },
+                                            {
+                                                "Text": "privacy controls (e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.)",
+                                                "Styles": {
+                                                    "Color": "#AA00AA"
+                                                }
+                                            },
+                                            {
+                                                "Text": ", meeting recording options, etc. The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users. (Paragraph 0050)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 3",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Initiating by* "
+                                        },
+                                        {
+                                            "Text": "a subset of attendees a sidebar meeting in private",
+                                            "Styles": {
+                                                "Color": "#2966FF"
+                                            }
+                                        },
+                                        {
+                                            "Text": "and select a function to* initiates (an \"incognito\") "
+                                        },
+                                        {
+                                            "Text": "select various meeting options, such as",
+                                            "Styles": {
+                                                "Color": "#2966FF"
+                                            }
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "To create a meeting, a person (referred to as the “host” or “meeting host”) accesses the videoconferencing system, creates a new meeting, and identifies one or more other people to invite to the meeting. In response to the host creating the meeting, the videoconference system establishes the meeting by creating a meeting identifier and, if desired, a passcode or other access control information. The host can then send the meeting identifier (and access control information) to each of the invitees, such as by email. Once the meeting is started, the invitees can then access and join the meeting using the meeting identifier and any provided access control information. The initial, or main host can, in some systems, make another participant a co-host. For purposes of the discussion herein, the term “host” encompasses hosts and co-hosts. "
+                                            },
+                                            {
+                                                "Text": "Hosts can manage and control the videoconferencing session. This control and management typically includes managing sub-meetings, sometimes referred to as \"breakout rooms.\"",
+                                                "Styles": {
+                                                    "Color": "#2966FF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0014)"
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "Text": "Various examples are described for systems and methods for providing automated selection of participants for videoconference sub-meetings. One example system includes a processor and at least one memory device. The memory device includes instructions that are executable by the processor to cause the processor to establish a videoconferencing session including a main meeting and a number of participants, and to acquire real-time engagement data for the participants in the main meeting."
+                                            },
+                                            {
+                                                "Text": "The instructions further cause the processor to establish sub-meetings associated with the main meeting and to determine a sub-meeting distribution for at least a subset of the participants.",
+                                                "Styles": {
+                                                    "Color": "#2966FF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The sub-meeting distribution is based on the real-time engagement data. The instructions further cause the processor to move at least a first participant of the subset of the participants to a first sub-meeting of the sub-meetings based on the sub-meeting distribution. (Paragraph 0003)"
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "Text": "For example, if a host wishes to remove a user from a meeting, they may identify the user and issue a command through a user interface on their client device. The command may be sent to a network services server 214, which may then disconnect the identified user from the corresponding real-time media server 212."
+                                            },
+                                            {
+                                                "Text": "If the host wishes to create a breakout room for one or more meeting participants to join, such a command may also be handled by a network services server 214, which may create a new meeting record corresponding to the breakout room and then connect one or more meeting participants to the breakout room similarly to how it originally admitted the participants to the meeting itself.",
+                                                "Styles": {
+                                                    "Color": "#2966FF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0054)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 3A",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Automatically creating a breakout room ",
+                                            "Styles": {
+                                                "Color": "#06BF62"
+                                            }
+                                        },
+                                        {
+                                            "Text": " including only the selected attendees ",
+                                            "Styles": {
+                                                "Color": "#2966FF"
+                                            }
+                                        },
+                                        {
+                                            "Text": " (in response to the selection of the function and the subset of attendees for the sidebar discussion);"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "Various examples are described for systems and methods for providing automated selection of participants for videoconference sub-meetings. One example system includes a processor and at least one memory device. The memory device includes instructions that are executable by the processor to cause the processor to establish a videoconferencing session including a main meeting and a number of participants, and to acquire real-time engagement data for the participants in the main meeting. "
+                                            },
+                                            {
+                                                "Text": "The instructions further cause the processor to establish sub-meetings associated",
+                                                "Styles": {
+                                                    "Color": "#06BF62"
+                                                }
+                                            },
+                                            {
+                                                "Text": "with the main meeting and to determine a sub-meeting distribution for at least a subset of the participants.",
+                                                "Styles": {
+                                                    "Color": "#2966FF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The sub-meeting distribution is based on the real-time engagement data. The instructions further cause the processor to move at least a first participant of the subset of the participants to a first sub-meeting of the sub-meetings based on the sub-meeting distribution. (Paragraph 0003)"
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "Text": "For example, if a host wishes to remove a user from a meeting, they may identify the user and issue a command through a user interface on their client device. The command may be sent to a network services server 214, which may then disconnect the identified user from the corresponding real-time media server 212."
+                                            },
+                                            {
+                                                "Text": " If the host wishes to create a breakout room for one or more meeting participants to join,",
+                                                "Styles": {
+                                                    "Color": "#2966FF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "such a command may also be handled by a network services server 214, which may create a new meeting record corresponding to the breakout room ",
+                                                "Styles": {
+                                                    "Color": "#06BF62"
+                                                }
+                                            },
+                                            {
+                                                "Text": "and then connect one or more meeting participants to the breakout room similarly to how it originally admitted the participants to the meeting itself.",
+                                                "Styles": {
+                                                    "Color": "#2966FF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "(Paragraph 0054)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 3B",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Applying privacy setting",
+                                            "Styles": {
+                                                "Color": "#BF0631"
+                                            }
+                                        },
+                                        {
+                                            "Text": " P2 (for the breakout room) different from P1* "
+                                        },
+                                        {
+                                            "Text": "that inhibits recording, transcription, bot participation, etc.;",
+                                            "Styles": {
+                                                "Color": "#5306BF"
+                                            }
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "In cases where a user wishes to schedule a meeting, the user (anonymous or authenticated) may select an option to schedule a new meeting and may then select various meeting options, such as the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite,"
+                                            },
+                                            {
+                                                "Text": "privacy controls",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": "(e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.), meeting recording options, etc.",
+                                                "Styles": {
+                                                    "Color": "#5306BF"
+                                                }
+                                            },
+                                            {
+                                                "Text": "The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users. (Paragraph 0050)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 3C",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Automatically erasing all records",
+                                            "Styles": {
+                                                "Color": "#BF0631"
+                                            }
+                                        },
+                                        {
+                                            "Text": " (chats, etc) "
+                                        },
+                                        {
+                                            "Text": "from the system",
+                                            "Styles": {
+                                                "Color": "#BF0631"
+                                            }
+                                        },
+                                        {
+                                            "Text": " after the breakout room is dissolved*;"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "Referring to FIG. 5, FIG. 5 shows another example system 500 for providing automated selection of participants for videoconference sub-meetings. Example system 500 includes video conference provider 510 and network services server(s) 514. "
+                                            },
+                                            {
+                                                "Text": "Resources of the video conference provider 510 can include stored, current meeting statistics 517, stored, sub-meeting assignment preferences 519, stored user profiles 521, and a stored, real-time transcript 523. A real-time transcript can be stored either automatically, or according to a command input by a host using a client device. In either case the system can be configured to automatically delete the transcript at the conclusion of the meeting",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": "unless the host choses to retain it for later use. ",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "The statistics for the current meeting in this example are again based on engagement data gathered in real time for participants in the main meeting, for example, during discussion or presentations prior to assigning participants to sub-meetings. In system 500, these statistics can be gathered as previously described with respect to system 400 of FIG. 4. Alternatively, they can be gathered using natural language processing of the text of the real-time transcript 523. In this example, the real-time transcript includes not only text of what is said, but also attribution to the speaking participant, since the system is always aware of which participant is speaking. "
+                                            },
+                                            {
+                                                "Text": "Chat text can also optionally be included in the real-time transcript if available",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": ". (Paragraph 0077)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 4",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Turning off all recording, transcription, personal co-pilot, Facilitator, and all other 1p,2p,3p bot activities",
+                                            "Styles": {
+                                                "Color": "#BF0631"
+                                            }
+                                        },
+                                        {
+                                            "Text": " simultaneously* (unified privacy control);"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "In cases where a user wishes to schedule a meeting, "
+                                            },
+                                            {
+                                                "Text": "the user (anonymous or authenticated) may select an option to schedule a new meeting",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "and may then select various meeting options,",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": " such as the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite,"
+                                            },
+                                            {
+                                                "Text": " privacy controls (e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.), meeting recording options, etc.",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": " The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users. (Paragraph 0050)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 5",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Providing real-time alerts if any recording, transcription, or bot activity is detected during a meeting (allowing users to take immediate action);"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "Relevant description not identified",
+                                                "Styles": {
+                                                    "Color": "#9E9E9E",
+                                                    "Italic": true
+                                                }
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 0,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 6",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Setting user-specific permissions",
+                                            "Styles": {
+                                                "Color": "#00AAC4"
+                                            }
+                                        },
+                                        {
+                                            "Text": "which enable users to manage or tailor privacy settings",
+                                            "Styles": {
+                                                "Color": "#BF0631"
+                                            }
+                                        },
+                                        {
+                                            "Text": " (i.e., settings related to recording, transcription, bot participations, etc. in a call) with a single*"
+                                        },
+                                        {
+                                            "Text": " toggle switch",
+                                            "Styles": {
+                                                "Color": "#FF912B"
+                                            }
+                                        },
+                                        {
+                                            "Text": " (which provides flexibility and customization);"
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "In cases where a user wishes to schedule a meeting,"
+                                            },
+                                            {
+                                                "Text": " the user (anonymous or authenticated) may select ",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": "an option",
+                                                "Styles": {
+                                                    "Color": "#FF912B"
+                                                }
+                                            },
+                                            {
+                                                "Text": "to",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": "schedule a new meeting",
+                                                "Styles": {
+                                                    "Bold": true
+                                                }
+                                            },
+                                            {
+                                                "Text": "and may then select various meeting options",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": ", such as the date and time for the meeting, the duration for the meeting, a type of encryption to be used, one or more users to invite, "
+                                            },
+                                            {
+                                                "Text": "privacy controls",
+                                                "Styles": {
+                                                    "Color": "#BF0631"
+                                                }
+                                            },
+                                            {
+                                                "Text": "(e.g., not allowing anonymous users, preventing screen sharing, manually authorize admission to the meeting, etc.), meeting recording options, etc. ",
+                                                "Styles": {
+                                                    "Color": "#00AAC4"
+                                                }
+                                            },
+                                            {
+                                                "Text": " The network services servers 214 may then create and store a meeting record for the scheduled meeting. When the scheduled meeting time arrives (or within a threshold period of time in advance), the network services server(s) 214 may accept requests to join the meeting from various users. (Paragraph 0050)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 7",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "Providing end-to-end encryption for private conversations to ensure that even if something is recorded it cannot be accessed without proper authorization",
+                                            "Styles": {
+                                                "Color": "#FFED2B"
+                                            }
+                                        },
+                                        {
+                                            "Text": " (end-to-end encryption ensures that private conversations remain secure, even if they are recorded)."
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "Client-to-server encryption may be used to secure the communications between the client devices 140-160 and the video conference provider 110, while allowing the video conference provider 110 to access the decrypted multimedia streams to perform certain processing, such as recording the meeting for the participants or generating transcripts of the meeting for the participants."
+                                            },
+                                            {
+                                                "Text": " End-to-end encryption may be used to keep the meeting entirely private to the participants without any worry about a video conference provider 110 having access to the substance of the meeting. Any suitable encryption methodology may be employed, including key-pair encryption of the streams. For example, to provide end-to-end encryption, the meeting host's client device may obtain public keys for each of the other client devices participating in the meeting and securely exchange a set of keys to encrypt and decrypt multimedia content transmitted during the meeting.",
+                                                "Styles": {
+                                                    "Color": "#FFED2B"
+                                                }
+                                            },
+                                            {
+                                                "Text": " Thus the client devices 140-160 may securely communicate with each other during the meeting. Further, in some examples, certain types of encryption may be limited by the types of devices participating in the meeting. For example, telephony devices may lack the ability to encrypt and decrypt multimedia streams. Thus, while encrypting the multimedia streams may be desirable in many instances, it is not required as it may prevent some users from participating in a meeting. (Paragraph 0037)"
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 60,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            },
+                            {
+                                "AspectsNo": "Element 8",
+                                "Aspects": [
+                                    [
+                                        {
+                                            "Text": "A meeting system having a selection for an incognito mode, when activated, the privacy setting of the meeting changes from a previous setting P1 to an incognito setting which prohibits any recording, transcript, AI agent interactions."
+                                        }
+                                    ]
+                                ],
+                                "RefRelevantPart": {
+                                    "Title": "",
+                                    "Data": [
+                                        [
+                                            {
+                                                "Text": "Relevant description not identified",
+                                                "Styles": {
+                                                    "Color": "#9E9E9E",
+                                                    "Italic": true
+                                                }
+                                            }
+                                        ]
+                                    ]
+                                },
+                                "SimilarityScore": {
+                                    "Value": 0,
+                                    "PrimaryColor": "#E5B168",
+                                    "SecondaryColor": "#FFF9F2"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Disclosed Aspects",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Publication No.",
+                        "ColumnName": "PublicationNo",
+                        "Type": "link"
+                    },
+                    {
+                        "DisplayName": "Title",
+                        "ColumnName": "Title",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Assignee/Applicant",
+                        "ColumnName": "Assignee/Applicant",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Filing Date",
+                        "ColumnName": "FilingDate",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Publication Date",
+                        "ColumnName": "PublicationDate",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Information of Interest",
+                        "ColumnName": "InformationOfInterest",
+                        "Type": "title_&_highlight_paragraph"
+                    }
+                ],
+                "Data": [
+                    {
+                        "PublicationNo": {
+                            "Text": "US20230122465A1",
+                            "Url": ""
+                        },
+                        "Title": "Vehicle Hands-Free Call Connection System",
+                        "Assignee/Applicant": "Son Young Sam",
+                        "FilingDate": "04-07-2020",
+                        "PublicationDate": "04-20-2023",
+                        "InformationOfInterest": {
+                            "Title": "[Description : Column 1;  Line 2]",
+                            "Data": [
+                                [
+                                    {
+                                        "Text": "The controller may further include "
+                                    },
+                                    {
+                                        "Text": "an incognito mode setting unit configured to automatically set the incoming call-incognito mode when it is detected that a passenger is boarded. ",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": "(Paragraph 0008)"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "In order to accomplish the above objectives, there may be provided a vehicle hands-free call connection system, wherein a vehicle hands-free call notification system includes a controller for supporting a hands-free function by being connected to a driver's phone and short-range wireless communication, the controller including: a caller information reception unit configured to receive caller information through the short-range wireless communication from a driver's phone to which an incoming call is connected according to a call origination of a caller terminal; "
+                                    },
+                                    {
+                                        "Text": "and a notification unit for a driver configured to output received caller information to at least some displays among a plurality of vehicle displays and, when an incoming call-incognito mode is set, to output the caller information only to at least one exclusive display for the driver so that only the driver is able to check the caller information.",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": " (Paragraph 0006)"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "When the incoming call-incognito mode is set, the notification unit for a driver 372 according to an aspect outputs the caller information only to an exclusive display for the driver, for example, to at least one of the heads-up display 340 and the digital cluster 350, so that only the driver may check the caller information. Here, the incoming call-incognito mode means a mode for preventing caller information from being exposed to a passenger and, furthermore, may also mean a mode for preventing the passenger from recognizing an incoming call itself.",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": " It is difficult for passengers other than the driver to check the contents displayed on the heads-up display 340 or the digital cluster 350 located in front of the driver, so it is possible to prevent the passengers from checking caller information by outputting only to the heads-up display 340 or the digital cluster 350 as illustrated in FIG. 3. (Paragraph 0025)"
+                                    }
+                                ]
+                            ]
+                        }
+                    },
+                    {
+                        "PublicationNo": {
+                            "Text": "US20250103758A1",
+                            "Url": ""
+                        },
+                        "Title": "Enforcing Consent Requirements For Sharing Virtual Meeting Recordings",
+                        "Assignee/Applicant": "Zoom Video Communications",
+                        "FilingDate": "12-09-2024",
+                        "PublicationDate": "03-27-2025",
+                        "InformationOfInterest": {
+                            "Title": "[Description : Column 1;  Line 2]",
+                            "Data": [
+                                [
+                                    {
+                                        "Text": "This illustrative example is given to introduce the reader to the general subject matter discussed herein and the disclosure is not limited to this example. "
+                                    },
+                                    {
+                                        "Text": "The following sections describe various additional non-limiting examples and examples of systems and methods for prevention of sharing of recordings of people without consent (e.g., recording privacy functionality) during virtual meetings.",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": "(Paragraph 0018)"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "To provide virtual meeting participants the ability to join and participate in a recorded meeting without concern for who the recording will be shared with or control over his or her audio and video streams within the recording when the recording is shared, the example system 300 enables recording privacy functionality to allow participants to control the extent, at least to some degree, to which the recording incorporates their audio or video streams. ",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": "The recording privacy functionality may be automatically performed based on a participant's preferences and/or the meeting settings. In other embodiments, a participant may be able to edit a meeting recording after the meeting terminates or prior to the recording being shared, based on the context of the sharing. For example, in some embodiments, participants recorded within a meeting recording may receive a prompt notifying them that the meeting recording is to be shared with a first recipient group. Based on this notification, the participants may be provided with the option to modify their audio or video streams within the meeting recording prior to sharing of the meeting recording with the first recipient group. For example, participants may be provided with an allotted amount of time to modify the meeting recording according to their recording privacy preferences before the meeting recording is shared. Once the allotted amount of time is up, the meeting recording may be shared. In some embodiments, the meeting recording may be shared without being revised per a participant's recording privacy preferences if the participant did not provide his or her recording privacy preferences during the allotted time. In other cases, a meeting recording may be automatically modified based on a participant's recording privacy preferences. Recording privacy preferences are discussed in greater detail with respect to FIG. 5. (Paragraph 0067)"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "Client-to-server encryption may be used to secure the communications between the client devices 140-160 and the video conference provider 110, while allowing the video conference provider 110 to access the decrypted multimedia streams to perform certain processing, such as recording the meeting for the participants or generating transcripts of the meeting for the participants. End-to-end encryption may be used to keep the meeting entirely private to the participants without any worry about a video conference provider 110 having access to the substance of the meeting.",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": " Any suitable encryption methodology may be employed, including key-pair encryption of the streams. For example, to provide end-to-end encryption, the meeting host's client device may obtain public keys for each of the other client devices participating in the meeting and securely exchange a set of keys to encrypt and decrypt multimedia content transmitted during the meeting. Thus the client devices 140-160 may securely communicate with each other during the meeting. Further, in some examples, certain types of encryption may be limited by the types of devices participating in the meeting. For example, telephony devices may lack the ability to encrypt and decrypt multimedia streams. Thus, while encrypting the multimedia streams may be desirable in many instances, it is not required as it may prevent some users from participating in a meeting. (Paragraph 0036)"
+                                    }
+                                ]
+                            ]
+                        }
+                    },
+                    {
+                        "PublicationNo": {
+                            "Text": "US20190361663A1",
+                            "Url": ""
+                        },
+                        "Title": "Teleconference Recording Management System",
+                        "Assignee/Applicant": "IBM",
+                        "FilingDate": "08-06-2019",
+                        "PublicationDate": "11-28-2019",
+                        "InformationOfInterest": {
+                            "Title": "[Description : Column 1;  Line 2]",
+                            "Data": [
+                                [
+                                    {
+                                        "Text": "This application generally relates to a teleconference management system and more particularly, to a teleconference recording management system. ",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": "(Paragraph 0018)"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "1. A computing system, comprising:"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "a processor configured to generate an audio file comprising audio captured via an audio device by an agent that prevents recording of non-participants during a teleconference;",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": "and"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": " a network interface configured to receive one or more other audio files of the teleconference captured by one or more other audio devices that participated in the teleconference, each received audio file comprising detected audio portions captured by other respective agents that prevent recording of non-participants during the teleconference;"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": " wherein the processor is configured to output a playback of the audio captured and the detected audio portions. (Claims)"
+                                    }
+                                ]
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "Title": "Disclosed Aspects",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Title",
+                        "ColumnName": "Title",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Source",
+                        "ColumnName": "Source",
+                        "Type": "link"
+                    },
+                    {
+                        "DisplayName": "Publication Date",
+                        "ColumnName": "PublicationDate",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Author/Publisher",
+                        "ColumnName": "Author/Publisher",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Information of Interest",
+                        "ColumnName": "InformationOfInterest",
+                        "Type": "title_&_highlight_paragraph"
+                    }
+                ],
+                "Data": [
+                    {
+                        "Title": "Private Mode (New Interface)",
+                        "Source": {
+                            "Text": "https://www.youtube.com/watch?v=kNvR5JRvA18",
+                            "Url": "https://www.youtube.com/watch?v=kNvR5JRvA18"
+                        },
+                        "PublicationDate": "Mar 22, 2023",
+                        "Author/Publisher": "Werner Puchert",
+                        "InformationOfInterest": {
+                            "Title": "[Description : Column 1;  Line 2]",
+                            "Data": [
+                                [
+                                    {
+                                        "Text": "Enable collaborators to add content privately with private mode! During group meetings, particularly brainstorming sessions and retrospectives, people sometimes have trouble jotting down their ideas authentically if they feel observed by other participants. As a facilitator, you can now set private mode (also called \"incognito mode\"), allowing each participant to work on the mural privately. This helps avoid groupthink and alleviates distractions; no one can peek into what others are doing",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": " Once private mode has ended, all content will become visible."
+                                    }
+                                ]
+                            ]
+                        }
+                    },
+                    {
+                        "Title": "Modifying recording notification prompts",
+                        "Source": {
+                            "Text": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068228",
+                            "Url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068228"
+                        },
+                        "PublicationDate": "March 06, 2025",
+                        "Author/Publisher": "Zoom",
+                        "InformationOfInterest": {
+                            "Title": "[Description : Column 1;  Line 2]",
+                            "Data": [
+                                [
+                                    {
+                                        "Text": "Zoom will always notify meeting participants that a meeting is being recorded. ",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": "For participants joining by desktop app or mobile app, the screen will display a "
+                                    },
+                                    {
+                                        "Text": "recording consent disclaimer.",
+                                        "Type": "link",
+                                        "Url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059819"
+                                    },
+                                    {
+                                        "Text": "For participants that join by web browser, the screen will display a "
+                                    },
+                                    {
+                                        "Text": "join audio by phone,",
+                                        "Type": "link",
+                                        "Url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059819"
+                                    },
+                                    {
+                                        "Text": "they will hear an audio prompt when they first join the meeting if it is already being recorded or at the time the recording is started. (Page 01)"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "Recording notifications - Phone users",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    }
+                                ],
+                                [
+                                    {
+                                        "Text": "Account owners and admins can modify the Recording notifications - Phone users setting for their account in the Admin Console."
+                                    },
+                                    {
+                                        "Text": " all users in the account who have meeting participants that ",
+                                        "Styles": {
+                                            "Color": "0F53A5"
+                                        }
+                                    },
+                                    {
+                                        "Text": "join by phone",
+                                        "Type": "link",
+                                        "Url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0059819"
+                                    },
+                                    {
+                                        "Text": "By default, participants who join by phone will hear one audio notification indicating that a recording has started, but you can also enable multiple notifications for participants that join by phone",
+                                        "Styles": {
+                                            "Bold": true
+                                        }
+                                    },
+                                    {
+                                        "Text": ". (Page 04)"
+                                    }
+                                ]
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "Title": "Search Terms",
+                "Description": "The search terms and key strings to extract relevant patent publications and non-patent literature",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Keywords",
+                        "ColumnName": "Keywords",
+                        "Type": "string"
+                    },
+                    {
+                        "DisplayName": "Synonyms/Alternative Terms",
+                        "ColumnName": "Synonyms/AlternativeTerms",
+                        "Type": "simple_tag_name"
+                    }
+                ],
+                "Data": [
+                    {
+                        "Keywords": "Software",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Application",
+                                "Program",
+                                "Tool",
+                                "Platform",
+                                "Platform",
+                                "Cloud",
+                                "Desktop Application",
+                                "Operating System",
+                                "Algorithm"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Computer",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Device",
+                                "PC",
+                                "Desktop",
+                                "Laptop",
+                                "Tablet",
+                                "Data Processor",
+                                "Computing Machine",
+                                "Mobile Phone",
+                                "Notebook",
+                                "Microcomputer"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Privacy Management",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Privacy Control",
+                                "Confidentiality Handling",
+                                "Privacy Settings",
+                                "Data Protection"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Video Conference",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Online Meeting",
+                                "Virtual Conference",
+                                "Web Conference",
+                                "Teleconferencing",
+                                "Remote Meeting"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Participant Control",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Attendee Management",
+                                "User Access Control",
+                                "Meeting User Permissions",
+                                "Participant Permissions"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Privacy",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Confidentiality",
+                                "Secrecy",
+                                "Anonymity",
+                                "Protection",
+                                "Obscurity"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Meeting",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Conference",
+                                "Session",
+                                "Gathering",
+                                "Call",
+                                "Assembly"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    },
+                    {
+                        "Keywords": "Share",
+                        "Synonyms/AlternativeTerms": {
+                            "Data": [
+                                "Broadcast",
+                                "Distribute",
+                                "Display",
+                                "Present",
+                                "Stream"
+                            ],
+                            "Style": {
+                                "BackgroundColor": "#D4E1FF"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "Title": "Search Strings",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Key String",
+                        "ColumnName": "KeyString",
+                        "Type": "highlight_paragraph"
+                    },
+                    {
+                        "DisplayName": "No. of Results",
+                        "ColumnName": "NoOfResults",
+                        "Type": "string"
+                    }
+                ],
+                "Data": [
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((((PROGRAM*) OR (PLATFORM*) OR (SOFTWARE) OR (APPLICATION) OR (INTERFACE*) OR (CLOUD) OR (APP*) OR (ALGORITHM*)))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((DEVICE*) OR (PC) OR (DESKTOP) OR (LAPTOP*) OR (TABLET*) OR (COMPUTING* SYSTEM) OR (MOBILE* PHONE) OR (SMARTPHONE*) OR (COMPUTER) OR (TERMINAL*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((VIDEO) OR (AUDIO) OR (STREAMING) OR (COMMUNICATION) OR (CALL) OR (MEETING) OR (CONFERENCE))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((PRIVACY) OR (SECURITY) OR (CONFIDENTIALITY) OR (ANONYMITY) OR (PROTECTION) OR (MASKING) OR (ENCRYPTION) OR (RESTRICTION*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((CONTROL*) OR (MANAGE*) OR (SETTING*) OR (ACCESS) OR (PERMISSION*) OR (AUTHORIZATION))) "
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/TI/AB/CLMS/DESC/ODES/ICLM"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((H04L-009/08) OR (H04L-009/30) OR (H04N-007/14) OR (H04M-001/725) OR (G06F-021/62) OR (G06V-010/00))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/IPC/CPC"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((((APPLICATION) OR (PROGRAM*) OR (PLATFORM*) OR (SYSTEM) OR (SOFTWARE) OR (TOOL*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((DEVICE*) OR (TERMINAL*) OR (LAPTOP*) OR (SMARTPHONE*) OR (MOBILE* PHONE) OR (COMPUTER*) OR (TABLET*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((MEETING) OR (CONFERENCE) OR (CALL) OR (SESSION) OR (VIDEO COMMUNICATION))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((PARTICIPANT*) OR (USER*) OR (MEMBER*) OR (ATTENDEE*) OR (GUEST*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((CONTROL*) OR (MANAGE*) OR (RESTRICT*) OR (MODERATE*) OR (ASSIGN*) OR (AUTHORIZE*) OR (CONFIGURE*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((ACCESS) OR (PERMISSION*) OR (ROLE*) OR (AUTHENTICATION) OR (IDENTITY)))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/TI/AB/CLMS/DESC/ODES/ICLM"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((H04L-009/08) OR (G06F-021/62) OR (H04M-001/725) OR (G06F-021/64))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/IPC/CPC"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    }
+                ]
+            },
+            {
+                "Title": "Search Strings",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Key String",
+                        "ColumnName": "KeyString",
+                        "Type": "highlight_paragraph"
+                    },
+                    {
+                        "DisplayName": "Explanation",
+                        "ColumnName": "Explanation",
+                        "Type": "long_list"
+                    },
+                    {
+                        "DisplayName": "No. of Results",
+                        "ColumnName": "NoOfResults",
+                        "Type": "string"
+                    }
+                ],
+                "Data": [
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((((PROGRAM*) OR (PLATFORM*) OR (SOFTWARE) OR (APPLICATION) OR (INTERFACE*) OR (CLOUD) OR (APP*) OR (ALGORITHM*)))",
+                                    "Styles": {
+                                        "Color": "#4287F5"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((DEVICE*) OR (PC) OR (DESKTOP) OR (LAPTOP*) OR (TABLET*) OR (COMPUTING* SYSTEM) OR (MOBILE* PHONE) OR (SMARTPHONE*) OR (COMPUTER) OR (TERMINAL*))",
+                                    "Styles": {
+                                        "Color": "#16BA0D"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((VIDEO) OR (AUDIO) OR (STREAMING) OR (COMMUNICATION) OR (CALL) OR (MEETING) OR (CONFERENCE))",
+                                    "Styles": {
+                                        "Color": "#F2D40F"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((PRIVACY) OR (SECURITY) OR (CONFIDENTIALITY) OR (ANONYMITY) OR (PROTECTION) OR (MASKING) OR (ENCRYPTION) OR (RESTRICTION*)),",
+                                    "Styles": {
+                                        "Color": "#F23C0F"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((CONTROL*) OR (MANAGE*) OR (SETTING*) OR (ACCESS) OR (PERMISSION*) OR (AUTHORIZATION))) ",
+                                    "Styles": {
+                                        "Color": "#750FF2"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/TI/AB/CLMS/DESC/ODES/ICLM",
+                                    "Styles": {
+                                        "Color": "#915733"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((H04L-009/08) OR (H04L-009/30) OR (H04N-007/14) OR (H04M-001/725) OR (G06F-021/62) OR (G06V-010/00))/IPC/CPC",
+                                    "Styles": {
+                                        "Color": "#0FF2CC"
+                                    }
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Captures the software or system-level tech for meetings",
+                                    "Color": "#4287F5"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Covers different computing platforms/devices",
+                                    "Color": "#16BA0D"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Limits scope to real-time communication technologies",
+                                    "Color": "#F2D40F"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Targets privacy-related solutions",
+                                    "Color": "#F23C0F"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Focuses on management or restriction features",
+                                    "Color": "#750FF2"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Searches in all major patent text sections",
+                                    "Color": "#915733"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Ensures tech-class relevance (privacy, video, access control)",
+                                    "Color": "#0FF2CC"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((((APPLICATION) OR (PROGRAM*) OR (PLATFORM*) OR (SYSTEM) OR (SOFTWARE) OR (TOOL*)))",
+                                    "Styles": {
+                                        "Color": "#4287F5"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((DEVICE*) OR (TERMINAL*) OR (LAPTOP*) OR (SMARTPHONE*) OR (MOBILE* PHONE) OR (COMPUTER*) OR (TABLET*)))",
+                                    "Styles": {
+                                        "Color": "#16BA0D"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((MEETING) OR (CONFERENCE) OR (CALL) OR (SESSION) OR (VIDEO COMMUNICATION))",
+                                    "Styles": {
+                                        "Color": "#F2D40F"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((PARTICIPANT*) OR (USER*) OR (MEMBER*) OR (ATTENDEE*) OR (GUEST*)))",
+                                    "Styles": {
+                                        "Color": "#F23C0F"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((CONTROL*) OR (MANAGE*) OR (RESTRICT*) OR (MODERATE*) OR (ASSIGN*) OR (AUTHORIZE*) OR (CONFIGURE*)))",
+                                    "Styles": {
+                                        "Color": "#750FF2"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((ACCESS) OR (PERMISSION*) OR (ROLE*) OR (AUTHENTICATION) OR (IDENTITY)))",
+                                    "Styles": {
+                                        "Color": "#0FF2CC"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/TI/AB/CLMS/DESC/ODES/ICLM",
+                                    "Styles": {
+                                        "Color": "#915733"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "((H04L-009/08) OR (G06F-021/62) OR (H04M-001/725) OR (G06F-021/64))",
+                                    "Styles": {
+                                        "Color": "#750FF2"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/IPC/CPC",
+                                    "Styles": {
+                                        "Color": "#750FF2"
+                                    }
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Targets software-based systems",
+                                    "Color": "#4287F5"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Ensures it's implemented on real devices (mobile, desktop, etc.)",
+                                    "Color": "#16BA0D"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Narrows focus to online/virtual communications",
+                                    "Color": "#F2D40F"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Indicates user involvement and roles",
+                                    "Color": "#F23C0F"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Keywords for user moderation/permissions tools",
+                                    "Color": "#750FF2"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Captures identity handling and permission-based access",
+                                    "Color": "#0FF2CC"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Limits search to relevant sections: Title, Abstract, Claims, Description, etc.",
+                                    "Color": "#915733"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "IPC/CPC for digital security, access control, and telecom features",
+                                    "Color": "#B00ABF"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    }
+                ]
+            },
+            {
+                "Title": "Search Strings",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Key String",
+                        "ColumnName": "KeyString",
+                        "Type": "highlight_paragraph",
+                        "Styles": {
+                            "BorderStyle": "dotted"
+                        }
+                    },
+                    {
+                        "DisplayName": "Explanation",
+                        "ColumnName": "Explanation",
+                        "Type": "highlight_paragraph",
+                        "Styles": {
+                            "BorderStyle": "dotted"
+                        }
+                    },
+                    {
+                        "DisplayName": "No. of Results",
+                        "ColumnName": "NoOfResults",
+                        "Type": "string",
+                        "MergedCells": [
+                            {
+                                "startRow": 0,
+                                "endRow": 6,
+                                "startCol": 2,
+                                "endCol": 2
+                            },
+                            {
+                                "startRow": 7,
+                                "endRow": 14,
+                                "startCol": 2,
+                                "endCol": 2
+                            }
+                        ]
+                    }
+                ],
+                "Data": [
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((((PROGRAM*) OR (PLATFORM*) OR (SOFTWARE) OR (APPLICATION) OR (INTERFACE*) OR (CLOUD) OR (APP*) OR (ALGORITHM*)))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Captures the software or system-level tech for meetings"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((DEVICE*) OR (PC) OR (DESKTOP) OR (LAPTOP*) OR (TABLET*) OR (COMPUTING* SYSTEM) OR (MOBILE* PHONE) OR (SMARTPHONE*) OR (COMPUTER) OR (TERMINAL*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Covers different computing platforms/devices"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((VIDEO) OR (AUDIO) OR (STREAMING) OR (COMMUNICATION) OR (CALL) OR (MEETING) OR (CONFERENCE))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Limits scope to real-time communication technologies"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((PRIVACY) OR (SECURITY) OR (CONFIDENTIALITY) OR (ANONYMITY) OR (PROTECTION) OR (MASKING) OR (ENCRYPTION) OR (RESTRICTION*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Targets privacy-related solutions"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((CONTROL*) OR (MANAGE*) OR (SETTING*) OR (ACCESS) OR (PERMISSION*) OR (AUTHORIZATION))) "
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Focuses on management or restriction features"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "/TI/AB/CLMS/DESC/ODES/ICLM"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Searches in all major patent text sections"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((H04L-009/08) OR (H04L-009/30) OR (H04N-007/14) OR (H04M-001/725) OR (G06F-021/62) OR (G06V-010/00))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/IPC/CPC"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Ensures tech-class relevance (privacy, video, access control)"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((((APPLICATION) OR (PROGRAM*) OR (PLATFORM*) OR (SYSTEM) OR (SOFTWARE) OR (TOOL*)))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Targets software-based systems"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((DEVICE*) OR (PC) OR (DESKTOP) OR (LAPTOP*) OR (TABLET*) OR (COMPUTING* SYSTEM) OR (MOBILE* PHONE) OR (SMARTPHONE*) OR (COMPUTER) OR (TERMINAL*))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Ensures it's implemented on real devices (mobile, desktop, etc.)"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((MEETING) OR (CONFERENCE) OR (CALL) OR (SESSION) OR (VIDEO COMMUNICATION))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Limits scope to real-time communication technologies"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((PARTICIPANT*) OR (USER*) OR (MEMBER*) OR (ATTENDEE*) OR (GUEST*)))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Narrows focus to online/virtual communications"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((CONTROL*) OR (MANAGE*) OR (RESTRICT*) OR (MODERATE*) OR (ASSIGN*) OR (AUTHORIZE*) OR (CONFIGURE*)))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Keywords for user moderation/permissions tools"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((ACCESS) OR (PERMISSION*) OR (ROLE*) OR (AUTHENTICATION) OR (IDENTITY)))"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Captures identity handling and permission-based access"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "/TI/AB/CLMS/DESC/ODES/ICLM"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "AND"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "Limits search to relevant sections: Title, Abstract, Claims, Description, etc."
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    },
+                    {
+                        "KeyString": [
+                            [
+                                {
+                                    "Text": "((H04L-009/08) OR (H04L-009/30) OR (H04N-007/14) OR (H04M-001/725) OR (G06F-021/62) OR (G06V-010/00))"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "/IPC/CPC"
+                                }
+                            ]
+                        ],
+                        "Explanation": [
+                            [
+                                {
+                                    "Text": "IPC/CPC for digital security, access control, and telecom features"
+                                }
+                            ]
+                        ],
+                        "NoOfResults": "30"
+                    }
+                ]
+            },
+            {
+                "Title": "Patentability Search Report",
+                "Description": "",
+                "Children": [
+                    {
+                        "Type": "metadata_table",
+                        "Data": [
+                            {
+                                "Key": "Report Date:",
+                                "Value": "April 19, 2025"
+                            },
+                            {
+                                "Key": "Report Prepared by:",
+                                "Value": "Runpinder Kaur"
+                            },
+                            {
+                                "Key": "Report Peered reviewed and Approved by:",
+                                "Value": "Amit Gupta"
+                            },
+                            {
+                                "Key": "Vendor Company:",
+                                "Value": "UnitedLex"
+                            }
+                        ]
+                    },
+                    {
+                        "Type": "complex_two_column",
+                        "HeaderStyles": {
+                            "Background": "#212E33",
+                            "Color": "#ffffff"
+                        },
+                        "Data": [
+                            {
+                                "Label": "Title",
+                                "Data": {
+                                    "Type": "string",
+                                    "Data": "Privacy management system for Teams meetings"
+                                }
+                            },
+                            {
+                                "Label": "Inventors",
+                                "Data": {
+                                    "Type": "string",
+                                    "Data": "Nakul Madaan, Mihai Alexandru Medintu, Mario Novoselec"
+                                }
+                            },
+                            {
+                                "Label": "Information of Interest",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "1. An ongoing online meeting X with privacy settings P1 2. A subset of attendees intend to have a sidebar meeting in private and select a function to initiates start an \"incognito\" breakout room. 3. In response to the selection of the function and the subset of attendees for the sidebar discussion, the system automatically (1) creates a breakout room including only the selected attendees and (2) applies privacy setting P2, different from P1, that inhibits recording, transcription, bot participations, etc. and (3) automatically erases all records (chats, etc) from the system after the breakout room is dissolved."
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "Summary",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "**Problem**\nThe problem states here that the current process of manually turning off each recording, transcription, and bot activity is cumbersome and prone to errors. Users often fear that they might miss turning off a bot or recording, leading to a lack of confidence in the privacy of their conversations. This fear inhibits open communication and can impact the effectiveness of meetings.\n\n**Solution**\nThe invention discloses a method for implementing specific privacy settings for ongoing meetings and allows a subset of attendees to initiate private breakout rooms automatically. These breakout rooms would have enhanced privacy controls, such as disabling recording, transcription, and bot participation, while erasing all data, like chats, once the session ends. Unified privacy controls enable all recording, transcription, and bot activities to be turned off simultaneously. The system also provides real-time alerts if any unauthorized activity is detected, empowering users to act immediately. Furthermore, user-specific permissions, managed with a single toggle switch, offer flexibility to customize privacy settings for recording, transcription, and bot involvement, ensuring a secure and tailored meeting environment."
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Reference Analysis Table",
+                "Type": "complex_table",
+                "HeaderStyles": {
+                    "Background": "#212E33",
+                    "Color": "#ffffff"
+                },
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Aspect(s)",
+                        "ColumnName": "Aspect",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "(Y)",
+                        "TextLink": "US2022311634A1",
+                        "ColumnName": "US2022311634A1",
+                        "Type": "color_label",
+                        "Width": "20%",
+                        "HeaderType": "link",
+                        "Link": "",
+                        "Styles": {
+                            "Alignment": "center"
+                        }
+                    },
+                    {
+                        "DisplayName": "(Y)",
+                        "TextLink": "US2007300165A1",
+                        "ColumnName": "US2007300165A1",
+                        "Type": "color_label",
+                        "Width": "20%",
+                        "HeaderType": "link",
+                        "Link": "",
+                        "Styles": {
+                            "Alignment": "center"
+                        }
+                    },
+                    {
+                        "DisplayName": "Note",
+                        "ColumnName": "Note",
+                        "Type": "highlight_paragraph_markdown",
+                        "Width": "40%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "Aspect": "Element 1",
+                        "US2022311634A1": {
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Inferred"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 2",
+                        "US2022311634A1": {
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Inferred"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3",
+                        "US2022311634A1": {
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Partial"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3A",
+                        "US2022311634A1": {
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Fully Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3B",
+                        "US2022311634A1": {
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Inferred"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 3C",
+                        "US2022311634A1": {
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Fully Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 4",
+                        "US2022311634A1": {
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 5",
+                        "US2022311634A1": {
+                            "Text": "Fully Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "The A type of reference \"Modifying recording notification prompts\" seems to broadly cover the key element 5 that states \"providing real-time alerts if any recording, transcription, or bot activity is detected during a meeting\"",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 6",
+                        "US2022311634A1": {
+                            "Text": "Partial"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "-",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 7",
+                        "US2022311634A1": {
+                            "Text": "Inferred"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "The A type of reference \"US20250103758A1\" seems to broadly cover the key element 7 that states \"providing end-to-end encryption for private conversations to ensure that even if something is recorded, it cannot be accessed without proper authorization\"",
+                                "ColorMap": []
+                            }
+                        ]
+                    },
+                    {
+                        "Aspect": "Element 8",
+                        "US2022311634A1": {
+                            "Text": "Not Relevant"
+                        },
+                        "US2007300165A1": {
+                            "Text": "Not Relevant"
+                        },
+                        "Note": [
+                            {
+                                "Text": "The A type of reference \"Private Mode (New Interface)\" seems to partially cover the key element 8 that states \"a meeting system having a selection for an incognito mode, when activated, the privacy setting of the meeting changes from a previous setting P1 to an incognito setting which prohibits any recording, transcript, Al agent interactions\"\n The A type of reference \"US20230122465A1\" seems to partially cover the key element 8 that states \"a meeting system having a selection for an incognito mode, when activated, the privacy setting of the meeting changes from a previous setting P1 to an incognito setting which prohibits any recording, transcript, Al agent interactions\"",
+                                "ColorMap": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

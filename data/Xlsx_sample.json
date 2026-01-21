@@ -1,0 +1,220 @@
+{
+  "ID": "f830bd55-bab3-4ed0-9090-5a1dc4fa366d",
+  "FileName": "f830bd55-bab3-4ed0-9090-5a1dc4fa366d",
+  "UserID": "a03ca989-33c8-44fa-aa3c-d9499ed45cf8",
+  "FileType": "xlsx",
+  "Data": [
+    {
+      "SheetName": "Sheet 1",
+      "SheetData": {
+        "ColumnInfo": [
+          {
+            "DisplayName": "Column 1",
+            "ColumnName": "Column1",
+            "Type": "string"
+          },
+          {
+            "DisplayName": "Column 2",
+            "ColumnName": "Column2",
+            "Type": "number",
+            "Format": "0.00"
+          },
+          {
+            "DisplayName": "Column 3",
+            "ColumnName": "Column3",
+            "Type": "date",
+            "Format": "mm/dd/yyyy"
+          },
+          {
+            "DisplayName": "Price",
+            "ColumnName": "Price",
+            "Type": "currency",
+            "Symbol": "VND",
+            "DecimalPlaces": 2
+          },
+          {
+            "DisplayName": "Tax Rate",
+            "ColumnName": "TaxRate",
+            "Type": "percentage",
+            "DecimalPlaces": 1
+          },
+          {
+            "DisplayName": "ZIP Code",
+            "ColumnName": "ZipCode",
+            "Type": "special",
+            "SpecialType": "zipCode"
+          },
+          {
+            "DisplayName": "ZIP Code +4",
+            "ColumnName": "ZipCode",
+            "Type": "special",
+            "SpecialType": "zipCode+4"
+          },
+          {
+            "DisplayName": "Phone",
+            "ColumnName": "Phone",
+            "Type": "special",
+            "SpecialType": "phone"
+          },
+          {
+            "DisplayName": "SSN",
+            "ColumnName": "SSN",
+            "Type": "special",
+            "SpecialType": "ssn"
+          },
+          {
+            "DisplayName": "Hyperlink",
+            "ColumnName": "Hyperlink",
+            "Type": "hyperlink"
+          }
+        ],
+        "Data": [
+          {
+            "Column1": "Value1",
+            "Column2": 100,
+            "Column3": "2025-01-01",
+            "Price": 100,
+            "TaxRate": 0.05,
+            "ZipCode": "12345",
+            "ZipCode+4": "12345-6789",
+            "Phone": "1234567890",
+            "SSN": "123456789",
+            "Hyperlink": {
+              "Url": "https://www.google.com",
+              "Text": "Google",
+              "Tooltip": "Google"
+            }
+          },
+          {
+            "Column1": "Value1",
+            "Column2": 100,
+            "Column3": "2025-01-01",
+            "Price": 100,
+            "TaxRate": 0.05,
+            "ZipCode": "12345",
+            "ZipCode+4": "12345-6789",
+            "Phone": "1234567890",
+            "SSN": "123456789",
+            "Hyperlink": {
+              "Url": "mailto:bao@anygen.ai",
+              "Text": "Email",
+              "Tooltip": "Email"
+            }
+          },
+          {
+            "Column1": "Value1",
+            "Column2": 100,
+            "Column3": "2025-01-01",
+            "Price": 100,
+            "TaxRate": 0.05,
+            "ZipCode": "12345",
+            "ZipCode+4": "12345-6789",
+            "Phone": "1234567890",
+            "SSN": "123456789",
+            "Hyperlink": {
+              "Url": "mailto:bao@anygen.ai?subject=Test Subject",
+              "Text": "Email with Subject",
+              "Tooltip": "Email with Subject"
+            }
+          },
+          {
+            "Column1": "Value1",
+            "Column2": 100,
+            "Column3": "2025-01-01",
+            "Price": 100,
+            "TaxRate": 0.05,
+            "ZipCode": "12345",
+            "ZipCode+4": "12345-6789",
+            "Phone": "1234567890",
+            "SSN": "123456789",
+            "Hyperlink": {
+              "Url": "#E2",
+              "Text": "Link to cell E2",
+              "Tooltip": "Link to cell E2"
+            }
+          },
+          {
+            "Column1": "Value1",
+            "Column2": 100,
+            "Column3": "2025-01-01",
+            "Price": 100,
+            "TaxRate": 0.05,
+            "ZipCode": "12345",
+            "ZipCode+4": "12345-6789",
+            "Phone": "1234567890",
+            "SSN": "123456789",
+            "Hyperlink": {
+              "Url": "#Sheet 2!E2",
+              "Text": "Link to cell E2 in Sheet 2",
+              "Tooltip": "Link to cell E2 in Sheet 2"
+            }
+          },
+          {
+            "Column1": "Value1",
+            "Column2": 100,
+            "Column3": "2025-01-01",
+            "Price": 100,
+            "TaxRate": 0.05,
+            "ZipCode": "12345",
+            "ZipCode+4": "12345-6789",
+            "Phone": "1234567890",
+            "SSN": "123456789",
+            "Hyperlink": {
+              "Url": "#Column 1",
+              "Text": "Link to Column 1",
+              "Tooltip": "Link to Column 1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "SheetData": {
+        "ColumnInfo": [
+          {
+            "DisplayName": "Column 1",
+            "ColumnName": "Column1",
+            "Type": "string"
+          },
+          {
+            "DisplayName": "Column 2",
+            "ColumnName": "Column2",
+            "Type": "string"
+          },
+          {
+            "DisplayName": "Column 3",
+            "ColumnName": "Column3",
+            "Type": "string"
+          }
+        ],
+        "Data": [
+          {
+            "Column1": "Value1",
+            "Column2": "Value2",
+            "Column3": "Value3"
+          }
+        ]
+      }
+    },
+    {
+      "SheetData": {
+        "ColumnInfo": [
+          { "DisplayName": "Category", "ColumnName": "Category", "Type": "string" },
+          { "DisplayName": "Product", "ColumnName": "Product", "Type": "string" },
+          { "DisplayName": "Price", "ColumnName": "Price", "Type": "currency", "Symbol": "$" }
+        ],
+        "Data": [
+          { "Category": "Electronics", "Product": "Laptop", "Price": 999 },
+          { "Category": "", "Product": "Phone", "Price": 699 },
+          { "Category": "", "Product": "Tablet", "Price": 499 },
+          { "Category": "Furniture", "Product": "Desk", "Price": 299 },
+          { "Category": "", "Product": "Chair", "Price": 199 }
+        ],
+        "Merges": [
+          { "StartColumn": "Category", "StartRow": 1, "EndColumn": "Category", "EndRow": 3 },
+          { "StartColumn": "Category", "StartRow": 4, "EndColumn": "Category", "EndRow": 5 }
+        ]
+      }
+    }
+  ]
+}

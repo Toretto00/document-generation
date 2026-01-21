@@ -1,0 +1,276 @@
+{
+    "FileName": "Claim Rejection Based on Cited References",
+    "FileType": "pdf",
+    "BackgroundImage": false,
+    "CoverPage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 0.5
+    },
+    "Data": {
+        "Sections": [
+            {
+                "Title": "Claim Rejection Based on Cited References",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Claim 10",
+                        "ColumnName": "Claim",
+                        "Type": "highlight_paragraph",
+                        "MergedCells": [
+                            {
+                                "startRow": 0,
+                                "endRow": 4,
+                                "startCol": 0,
+                                "endCol": 0
+                            }
+                        ],
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Claim Limitations",
+                        "ColumnName": "ClaimLimitations",
+                        "Type": "long_list",
+                        "Styles": {
+                            "BorderStyle": "dotted"
+                        },
+                        "Width": "30%"
+                    },
+                    {
+                        "DisplayName": "Cited Reference",
+                        "ColumnName": "CitedReference",
+                        "Type": "highlight_paragraph",
+                        "HeaderType": "link",
+                        "Link": "",
+                        "TextLink": "(US 2012/0295234 A1)",
+                        "Width": "50%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter"
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "Relevant description not identified",
+                                    "Styles": {
+                                        "Color": "#9E9E9E",
+                                        "Italic": true
+                                    }
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a cartridge acceptor configured to receive a single serve cartridge;",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0038] In a preferred mode "
+                                },
+                                {
+                                    "Text": "the system comprises a range of capsules corresponding to different beverage families (e.g., espresso, lungo, latte macchiato, cappuccino, etc.)",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                },
+                                {
+                                    "Text": " For at least two capsules of the range, the code of each capsule is of a different matricial size which is adapted for coding information related to its beverage family. The camera of the device is thereby also configured to read barcodes of at least two different matricial sizes to identify to which beverage family the identified capsule belongs to."
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 5]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "capsule-holder 24",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. "
+                                },
+                                {
+                                    "Text": "The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code.",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 6]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Camera 11",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, "
+                                },
+                                {
+                                    "Text": "the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone.",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                },
+                                {
+                                    "Text": " In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a fluid dispenser for preparing the beverage using the cartridge in the selected single serve reparation zone. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, "
+                                },
+                                {
+                                    "Text": "the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                },
+                                {
+                                    "Text": "Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

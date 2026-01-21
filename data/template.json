@@ -1,0 +1,285 @@
+{
+  "FileName": "Template Base",
+  "FileType": "docx",
+  "CoverPage": true,
+  "CoverBackgroundImgKey": "key of folder",
+  "BackgroundImage": true,
+  "BodyBackgroundImgKey": "key of folder",
+  "TemplateSize": "A4",
+  "PageMargin": {
+    "Top": 1,
+    "Bottom": 1,
+    "Left": 1,
+    "Right": 1
+  },
+  "PageNumber": {
+    "Position": "header",
+    "Alignment": "right"
+  },
+  "CustomHeader": {
+    "Text": "Smart Glucose Monitoring Patch",
+    "Props": {
+      "FontSize": 10,
+      "FontWeight": "bold",
+      "Color": "#1C3F60",
+      "Alignment": "left",
+      "VerticalAlignment": "center",
+      "Border": {
+        "Bottom": true,
+        "Color": "#CDCDCD",
+        "Width": 1
+      }
+    }
+  },
+  "Data": {
+    "CoverPage": [
+      {
+        "Props": {
+          "Position": {
+            "Horizontal": "left/center/right",
+            "Vertical": "top/center/bottom"
+          },
+          "Stretch": "space-between/space-around -> optional",
+          "Alignment": "left/center/right -> optional"
+        },
+        "Data": [
+          {
+            "Type": "string",
+            "Data": "OFFICE ACTION REPORT",
+            "Props": {
+              "FontSize": "40 -> optional",
+              "FontWeight": "bold -> optional",
+              "Color": "#000000 -> optional",
+              "Alignment": "left/center/right -> optional"
+            }
+          },
+          {
+            "Type": "metadata_listing",
+            "Data": [
+              {
+                "Key": "Title",
+                "Value": "Smart Glucose Monitoring Patch",
+                "DisplayName": "Title"
+              },
+              {
+                "Key": "AppNo",
+                "Value": "US 17/456,789",
+                "DisplayName": "App. No."
+              },
+              {
+                "Key": "DocketNo",
+                "Value": "T66727US05CON",
+                "DisplayName": "Docket No."
+              },
+              {
+                "Key": "MailingDate",
+                "Value": "09/15/2025",
+                "DisplayName": "Mailing Date"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Props": {
+          "Position": {
+            "Horizontal": "center",
+            "Vertical": "bottom"
+          },
+          "Stretch": "space-around",
+          "Alignment": "left",
+          "Divider": {
+            "Position": "top",
+            "Color": "#CDCDCD"
+          }
+        },
+        "Data": [
+          {
+            "Type": "metadata_listing",
+            "Data": [
+              {
+                "Key": "PreparedBy",
+                "Value": "Jane Smith",
+                "DisplayName": "Prepared By"
+              },
+              {
+                "Key": "Date",
+                "Value": "09/15/2025",
+                "DisplayName": "Date"
+              }
+            ],
+            "Props": {
+              "KeyBold": true,
+              "RowBreak": true,
+              "FontSize": 16
+            }
+          }
+        ]
+      }
+    ],
+    "Sections": [
+      {
+        "Title": "Office Action Report",
+        "TitleProps": {
+          "FontSize": 18,
+          "FontWeight": "bold",
+          "Alignment": "center",
+          "Underline": {
+            "Color": "#1C3F60",
+            "Width": 2,
+            "Length": 60
+          }
+        }
+      },
+      {
+        "Title": "Application Info",
+        "TitleProps": {
+          "Icon": {
+            "Position": "before",
+            "Url": "public/images/template_1_icon.png"
+          },
+          "BackgroundColor": "#FAEFE1"
+        },
+        "Type": "two_column_list",
+        "Data": [
+          {
+            "Key": "Application Title",
+            "DisplayName": "Application Title",
+            "Value": "Smart Glucose Monitoring Patch"
+          },
+          {
+            "Key": "Application ID",
+            "DisplayName": "Application ID",
+            "Value": "US 17/456,789"
+          },
+          {
+            "Key": "Docket Number",
+            "DisplayName": "Docket Number",
+            "Value": "T66727US05CON"
+          },
+          {
+            "Key": "Examiner",
+            "DisplayName": "Examiner",
+            "Value": "Alice Kim"
+          }
+        ]
+      },
+      {
+        "Title": "Office Action Status",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 1,
+            "Length": 100
+          }
+        },
+        "Type": "two_column_list",
+        "Data": [
+          {
+            "Key": "Office Action Status",
+            "DisplayName": "Office Action Status",
+            "Value": "Non-Final"
+          },
+          {
+            "Key": "Allowed",
+            "DisplayName": "Allowed",
+            "Value": "5 Claims",
+            "Props": {
+              "ValueProps": {
+                "Color": "#0D9151"
+              }
+            }
+          },
+          {
+            "Key": "Rejected",
+            "DisplayName": "Rejected",
+            "Value": "10 Claims",
+            "Props": {
+              "ValueProps": {
+                "Color": "#CF3026"
+              }
+            }
+          },
+          {
+            "Key": "Objected",
+            "DisplayName": "Objected",
+            "Value": "1 Claim",
+            "Props": {
+              "ValueProps": {
+                "Color": "#CF3026"
+              }
+            }
+          },
+          {
+            "Key": "Mailing Date",
+            "DisplayName": "Mailing Date",
+            "Value": "09/15/2025"
+          }
+        ]
+      },
+      {
+        "Title": "Grounds for Rejection",
+        "TitleProps": {
+          "Underline": {
+            "Color": "#000000",
+            "Width": 1,
+            "Length": 100
+          }
+        },
+        "Type": "long_list",
+        "Data": [
+          "35 U.S.C. §102 (Novelty): 10 claims rejected for lack of novelty compared to prior references.",
+          "35 U.S.C. §103 (Obviousness): 10 claims rejected as obvious variations of prior art.",
+          "Objection: 1 claim objected to on formality/clarity grounds (not allowable in current form but potentially correctable)."
+        ]
+      },
+      {
+        "Title": "Summary",
+        "TitleProps": {
+          "Icon": {
+            "Position": "before",
+            "Url": "public/images/template_1_icon.png"
+          },
+          "BackgroundColor": "#FAEFE1"
+        },
+        "Type": "paragraph",
+        "Data": [
+          [
+            {
+              "Text": "The United States Patent and Trademark Office (USPTO) has issued a Non-Final Office Action for your patent application, Smart Glucose Monitoring Patch. This action reflects the examiner’s current evaluation of your claims and is part of the normal examination process."
+            }
+          ],
+          [
+            {
+              "Text": "Out of the total claims submitted, 5 claims have been allowed, meaning the examiner currently finds them patentable. However, 10 claims have been rejected, and 1 claim has been objected to. The rejections are based on two criteria: lack of novelty under §102 and obviousness under §103."
+            }
+          ],
+          [
+            {
+              "Text": "A Non-Final Office Action is not a final decision. You still have the opportunity to respond by amending the claims, presenting legal arguments, or both."
+            }
+          ]
+        ]
+      },
+      {
+        "Title": "Next Steps",
+        "TitleProps": {
+          "BackgroundColor": "#FAEFE1",
+          "Underline": {
+            "Color": "#1C3F60",
+            "Width": 2,
+            "Length": 40
+          }
+        },
+        "Type": "paragraph",
+        "Data": [
+          [
+            {
+              "Text": "Prepare a response within the statutory period, either by amending the claims, presenting legal arguments, or both, to address each rejection and objection."
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}

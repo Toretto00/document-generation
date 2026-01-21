@@ -1,0 +1,1359 @@
+{
+  "FileName": "New Sections",
+  "FileType": "pdf",
+  "BackgroundImage": false,
+  "CoverPage": false,
+  "TemplateSize": "A4",
+  "PageMargin": {
+    "Top": 1,
+    "Bottom": 1,
+    "Left": 1,
+    "Right": 1
+  },
+  "Data": {
+    "Sections": [
+      {
+        "Title": "Complex Table",
+        "Data": [
+          {
+            "ClaimNo": "Claim 1",
+            "ClaimLimitations": [
+              [
+                {
+                  "Text": "A software system for generating trademarkable ideas from a prompt, comprising:",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ]
+            ],
+            "InvalidityEvidences": [
+              [
+                {
+                  "Text": "US000000001",
+                  "Styles": {
+                    "FontWeight": "bold"
+                  },
+                  "Url": "https://google.com",
+                  "Type": "link"
+                },
+                {
+                  "Text": "Similarity Score: 70%",
+                  "Styles": {
+                    "BackgroundColor": "#ebe1ca",
+                    "PaddingLeftRight": "4px",
+                    "BorderRadius": "8px"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Line 2]"
+                }
+              ],
+              [
+                {
+                  "Text": "in addition to the above-mentioned input method,"
+                },
+                {
+                  "Text": "an APP on a smart phone or tablet may also be used for input. When the APP obtains user input, it is passed to the trademark recommendation device through the mobile Internet or the Internet.",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Line 12]"
+                }
+              ],
+              [
+                {
+                  "Text": "Through the embodiments of the present invention, the mark recommendation device can automatically generate the mark and recommend it to the user according to the user input",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": ""
+                }
+              ],
+              [
+                {
+                  "Text": "US000000002",
+                  "Styles": {
+                    "FontWeight": "bold"
+                  },
+                  "Url": "https://google.com",
+                  "Type": "link"
+                },
+                {
+                  "Text": "Similarity Score: 70%",
+                  "Styles": {
+                    "BackgroundColor": "#ebe1ca",
+                    "PaddingLeftRight": "4px",
+                    "BorderRadius": "8px"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Claim 19]"
+                }
+              ],
+              [
+                {
+                  "Text": "System according to claim 15, where the display means also comprises interactive selection means e.g. in the form of an interactive user interface on a computer,",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                },
+                {
+                  "Text": "to let the user perform the said selections,"
+                }
+              ]
+            ]
+          },
+          {
+            "ClaimNo": "Claim 1a",
+            "ClaimLimitations": [
+              [
+                {
+                  "Text": "allowing the user to input a description, such as goods and services, and the type of trademark desired (fanciful, arbitrary, suggestive, descriptive), and select the countries in the trademark.",
+                  "Styles": {
+                    "BackgroundColor": "#CEE2DE"
+                  }
+                }
+              ]
+            ],
+            "InvalidityEvidences": [
+              [
+                {
+                  "Text": "US000000001",
+                  "Styles": {
+                    "FontWeight": "bold"
+                  },
+                  "Url": "https://google.com",
+                  "Type": "link"
+                },
+                {
+                  "Text": "Similarity Score: 70%",
+                  "Styles": {
+                    "BackgroundColor": "#ebe1ca",
+                    "PaddingLeftRight": "4px",
+                    "BorderRadius": "8px"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Para 0001]"
+                }
+              ],
+              [
+                {
+                  "Text": "Reference number 1 refers to a field where the last generated trademark appears."
+                },
+                {
+                  "Text": "The trademark in the field 1 is put together by the input form the user with assistance from parameter boxes 2, where the parameter box 2 a indicates a prefix that the user can write in as optional text.",
+                  "Styles": {
+                    "BackgroundColor": "#CEE2DE"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": ""
+                }
+              ],
+              [
+                {
+                  "Text": "US000000001",
+                  "Styles": {
+                    "FontWeight": "bold"
+                  },
+                  "Url": "https://google.com",
+                  "Type": "link"
+                },
+                {
+                  "Text": "Similarity Score: 70%",
+                  "Styles": {
+                    "BackgroundColor": "#ebe1ca",
+                    "PaddingLeftRight": "4px",
+                    "BorderRadius": "8px"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Para 0003]"
+                }
+              ],
+              [
+                {
+                  "Text": "users selection of a list of character set belonging to a category 3, this generate all the character sets in the actual list in an editable text box 2, where the user can add or remove selections not of current interest. A random choice from the edited list is then placed in the wanted position in the generated trademark suggestion."
+                },
+                {
+                  "Text": "The first selector can also comprise a category selector arranged to receive a choice form the user between a number of lists, where each list comprises a number of character sets within a predetermined category, e.g. consonants, vowels or diphthongs. As illustrated in FIGS. 2 and 3, this can happen at the ",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "ClaimNo": "Claim 1b",
+            "ClaimLimitations": [
+              [
+                {
+                  "Text": "searching trademark databases to generate trademarkable ideas that fit the type and description of the input.",
+                  "Styles": {
+                    "BackgroundColor": "#D9E6F5"
+                  }
+                }
+              ]
+            ],
+            "InvalidityEvidences": [
+              [
+                {
+                  "Text": "US000000001",
+                  "Styles": {
+                    "FontWeight": "bold"
+                  },
+                  "Url": "https://google.com",
+                  "Type": "link"
+                },
+                {
+                  "Text": "Similarity Score: 70%",
+                  "Styles": {
+                    "BackgroundColor": "#ebe1ca",
+                    "PaddingLeftRight": "4px",
+                    "BorderRadius": "8px"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Para0002]"
+                }
+              ],
+              [
+                {
+                  "Text": "In the electronic embodiment of the invention, the user interface can be coupled to an available trademark database that,",
+                  "Styles": {
+                    "BackgroundColor": "#D9E6F5"
+                  }
+                },
+                {
+                  "Text": "automatically or on the users command,"
+                },
+                {
+                  "Text": "can compare the suggested trademark with the content of the database",
+                  "Styles": {
+                    "BackgroundColor": "#D9E6F5"
+                  }
+                },
+                {
+                  "Text": "to control if the trademark is already registered. The equivalent can also be done with databases for domain name and the like."
+                }
+              ]
+            ]
+          },
+          {
+            "ClaimNo": "Claim 1c",
+            "ClaimLimitations": [
+              [
+                {
+                  "Text": "using a rule database for discarding trademark ideas that are not acceptable in the selected countries",
+                  "Styles": {
+                    "BackgroundColor": "#CDCAE4"
+                  }
+                }
+              ]
+            ],
+            "InvalidityEvidences": [
+              [
+                {
+                  "Text": "US000000001",
+                  "Styles": {
+                    "FontWeight": "bold"
+                  },
+                  "Url": "https://google.com",
+                  "Type": "link"
+                },
+                {
+                  "Text": "Similarity Score: 70%",
+                  "Styles": {
+                    "BackgroundColor": "#ebe1ca",
+                    "PaddingLeftRight": "4px",
+                    "BorderRadius": "8px"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Para0002]"
+                }
+              ],
+              [
+                {
+                  "Text": "In the electronic embodiment of the invention, the user interface can be coupled to an available trademark database that,",
+                  "Styles": {
+                    "BackgroundColor": "#CDCAE4"
+                  }
+                },
+                {
+                  "Text": "automatically or on the users command,"
+                },
+                {
+                  "Text": "can compare the suggested trademark with the content of the database",
+                  "Styles": {
+                    "BackgroundColor": "#CDCAE4"
+                  }
+                },
+                {
+                  "Text": "to control if the trademark is already registered. The equivalent can also be done with databases for domain name and the like."
+                }
+              ]
+            ]
+          }
+        ],
+        "Type": "complex_table",
+        "ColumnInfoList": [
+          {
+            "DisplayName": "Claim No.",
+            "ColumnName": "ClaimNo",
+            "Type": "string"
+          },
+          {
+            "DisplayName": "Claim Limitations",
+            "ColumnName": "ClaimLimitations",
+            "Type": "highlight_paragraph"
+          },
+          {
+            "DisplayName": "Invalidity Evidences",
+            "ColumnName": "InvalidityEvidences",
+            "Type": "highlight_paragraph"
+          }
+        ]
+      },
+      {
+        "Title": "Complex Table",
+        "Data": [
+          {
+            "ClaimNo": "Claim 1",
+            "CellColors": {
+              "Ref1": "#e3faf5",
+              "Ref2": "#faece1"
+            },
+            "ClaimFeaturesOf": [
+              [
+                {
+                  "Text": "A software system for generating trademarkable ideas from a prompt, comprising:",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ]
+            ],
+            "Ref1": [
+              [
+                {
+                  "Text": "[Description : Line 2]"
+                }
+              ],
+              [
+                {
+                  "Text": "in addition to the above-mentioned input method,"
+                },
+                {
+                  "Text": "an APP on a smart phone or tablet may also be used for input. When the APP obtains user input, it is passed to the trademark recommendation device through the mobile Internet or the Internet.",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "[Description : Line 12]"
+                }
+              ],
+              [
+                {
+                  "Text": "Through the embodiments of the present invention, the mark recommendation device can automatically generate the mark and recommend it to the user according to the user input",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ]
+            ],
+            "Ref2": [
+              [
+                {
+                  "Text": "[Claim 19]"
+                }
+              ],
+              [
+                {
+                  "Text": "System according to claim 15, where the display means also comprises interactive selection means e.g. in the form of an interactive user interface on a computer,",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                },
+                {
+                  "Text": ", to let the user perform the said selections,"
+                }
+              ]
+            ],
+            "Ref3": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ],
+            "Ref4": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ]
+          },
+          {
+            "ClaimNo": "Claim 1a",
+            "CellColors": {
+              "Ref1": "#e3faf5",
+              "Ref3": "#e3faf5"
+            },
+            "ClaimFeaturesOf": [
+              [
+                {
+                  "Text": "allowing the user to input a description, such as goods and services, and the type of trademark desired (fanciful, arbitrary, suggestive, descriptive), and select the countries in the trademark.",
+                  "Styles": {
+                    "BackgroundColor": "#CEE2DE"
+                  }
+                }
+              ]
+            ],
+            "Ref1": [
+              [
+                {
+                  "Text": "[Description : Para 0001]"
+                }
+              ],
+              [
+                {
+                  "Text": "Reference number 1 refers to a field where the last generated trademark appears."
+                },
+                {
+                  "Text": "The trademark in the field 1 is put together by the input form the user with assistance from parameter boxes 2, where the parameter box 2 a indicates a prefix that the user can write in as optional text.",
+                  "Styles": {
+                    "BackgroundColor": "#CEE2DE"
+                  }
+                }
+              ]
+            ],
+            "Ref2": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ],
+            "Ref3": [
+              [
+                {
+                  "Text": "[Description : Para 0003]"
+                }
+              ],
+              [
+                {
+                  "Text": "users selection of a list of character set belonging to a category 3, this generate all the character sets in the actual list in an editable text box 2, where the user can add or remove selections not of current interest. A random choice from the edited list is then placed in the wanted position in the generated trademark suggestion."
+                },
+                {
+                  "Text": "The first selector can also comprise a category selector arranged to receive a choice form the user between a number of lists, where each list comprises a number of character sets within a predetermined category, e.g. consonants, vowels or diphthongs. As illustrated in FIGS. 2 and 3, this can happen at the ",
+                  "Styles": {
+                    "BackgroundColor": "#EBD9CA"
+                  }
+                }
+              ]
+            ],
+            "Ref4": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ]
+          },
+          {
+            "ClaimNo": "Claim 1b",
+            "CellColors": {
+              "Ref1": "#e3faf5"
+            },
+            "ClaimFeaturesOf": [
+              [
+                {
+                  "Text": "searching trademark databases to generate trademarkable ideas that fit the type and description of the input.",
+                  "Styles": {
+                    "BackgroundColor": "#D9E6F5"
+                  }
+                }
+              ]
+            ],
+            "Ref1": [
+              [
+                {
+                  "Text": "[Description : Para0002]"
+                }
+              ],
+              [
+                {
+                  "Text": "In the electronic embodiment of the invention, the user interface can be coupled to an available trademark database that,",
+                  "Styles": {
+                    "BackgroundColor": "#D9E6F5"
+                  }
+                },
+                {
+                  "Text": "automatically or on the users command,"
+                },
+                {
+                  "Text": "can compare the suggested trademark with the content of the database",
+                  "Styles": {
+                    "BackgroundColor": "#D9E6F5"
+                  }
+                },
+                {
+                  "Text": "to control if the trademark is already registered. The equivalent can also be done with databases for domain name and the like."
+                }
+              ]
+            ],
+            "Ref2": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ],
+            "Ref3": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ],
+            "Ref4": [
+              [
+                {
+                  "Text": "N/A"
+                }
+              ]
+            ]
+          }
+        ],
+        "Type": "complex_table",
+        "ColumnInfoList": [
+          {
+            "DisplayName": "Claim No.",
+            "ColumnName": "ClaimNo",
+            "Type": "string"
+          },
+          {
+            "ColumnName": "ClaimFeaturesOf",
+            "HeaderType": "highlight_paragraph",
+            "Data": [
+              [
+                { "Text": "Claim Features of", "Styles": { "Bold": true } },
+                { "Text": "US11000000", "Type": "link", "Url": "https://google.com" }
+              ],
+              [
+                { "Text": "Cut Off Date: " },
+                { "Text": "June 02, 2023", "Styles": { "Bold": true } }
+              ]
+            ],
+            "Styles": {
+              "Alignment": "center"
+            },
+            "Type": "highlight_paragraph"
+          },
+          {
+            "ColumnName": "Ref1",
+            "HeaderType": "highlight_paragraph",
+            "Data": [
+              [
+                { "Text": "Ref 1:", "Styles": { "Bold": true } },
+                { "Text": "US000000001", "Type": "link", "Url": "https://google.com" }
+              ],
+              [{ "Text": "Cut Off Date:" }, { "Text": "June 02, 2023", "Styles": { "Bold": true } }]
+            ],
+            "Styles": {
+              "Alignment": "center"
+            },
+            "Type": "highlight_paragraph"
+          },
+          {
+            "ColumnName": "Ref2",
+            "HeaderType": "highlight_paragraph",
+            "Data": [
+              [
+                { "Text": "Ref 2:", "Styles": { "Bold": true } },
+                { "Text": "US000000002", "Type": "link", "Url": "https://google.com" }
+              ],
+              [{ "Text": "Cut Off Date:" }, { "Text": "June 02, 2023", "Styles": { "Bold": true } }]
+            ],
+            "Styles": {
+              "Alignment": "center"
+            },
+            "Type": "highlight_paragraph"
+          },
+          {
+            "ColumnName": "Ref3",
+            "HeaderType": "highlight_paragraph",
+            "Data": [
+              [
+                { "Text": "Ref 3:", "Styles": { "Bold": true } },
+                { "Text": "US000000003", "Type": "link", "Url": "https://google.com" }
+              ],
+              [{ "Text": "Cut Off Date:" }, { "Text": "June 02, 2023", "Styles": { "Bold": true } }]
+            ],
+            "Styles": {
+              "Alignment": "center"
+            },
+            "Type": "highlight_paragraph"
+          },
+          {
+            "ColumnName": "Ref4",
+            "HeaderType": "highlight_paragraph",
+            "Data": [
+              [
+                { "Text": "Ref 4:", "Styles": { "Bold": true } },
+                { "Text": "US000000004", "Type": "link", "Url": "https://google.com" }
+              ],
+              [{ "Text": "Cut Off Date:" }, { "Text": "June 02, 2023", "Styles": { "Bold": true } }]
+            ],
+            "Styles": {
+              "Alignment": "center"
+            },
+            "Type": "highlight_paragraph"
+          }
+        ]
+      },
+      {
+        "Title": "Claim Limitations and Relevant References",
+        "Type": "multiple_types",
+        "Data": [
+          {
+            "Type": "highlight_paragraph",
+            "Data": [
+              [
+                {
+                  "Text": "Only the top 4 most relevant references are shown here based on your current settings. You can change how many references are shown anytime in the",
+                  "Styles": {
+                    "Bold": true
+                  }
+                },
+
+                {
+                  "Text": "settings.",
+                  "Type": "link",
+                  "Url": "https://www.google.com"
+                }
+              ]
+            ]
+          },
+          {
+            "Data": [
+              {
+                "ClaimLimitationNo": "Claim 1",
+                "ClaimLimitation": "A software system for generating trademarkable ideas from a prompt, comprising:",
+                "US000000001": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000002": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000003": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000004": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ]
+              },
+              {
+                "ClaimLimitationNo": "Claim 1A",
+                "ClaimLimitation": "allowing the user to input a description, such as goods and services, and the type of trademark desired (fanciful, arbitrary, suggestive, descriptive), and select the countries in the trademark.",
+                "US000000001": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000002": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000003": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000004": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ]
+              },
+              {
+                "ClaimLimitationNo": "Claim 1B",
+                "ClaimLimitation": "searching trademark databases to generate trademarkable ideas that fit the type and description of the input.",
+                "US000000001": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000002": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000003": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000004": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ]
+              },
+              {
+                "ClaimLimitationNo": "Claim 1C",
+                "ClaimLimitation": "using a rule database for discarding trademark ideas that are not acceptable in the selected countries",
+                "US000000001": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000002": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000003": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000004": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ]
+              },
+              {
+                "ClaimLimitationNo": "Claim 2",
+                "ClaimLimitation": "A software system for generating trademarkable ideas from a prompt, comprising:",
+                "US000000001": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000002": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000003": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ],
+                "US000000004": [
+                  {
+                    "Text": "Partial Match",
+                    "Percentage": 50,
+                    "Styles": {
+                      "FontWeight": "bold",
+                      "ChartColor": "#2F80ED",
+                      "Color": "#2F80ED"
+                    }
+                  },
+                  {
+                    "Text": "70% Similar",
+                    "Percentage": 70,
+                    "Styles": {
+                      "ChartColor": "#F2994A"
+                    }
+                  }
+                ]
+              }
+            ],
+            "Type": "complex_table",
+            "ColumnInfoList": [
+              {
+                "DisplayName": "Claim Limitation No.",
+                "ColumnName": "ClaimLimitationNo",
+                "Type": "string"
+              },
+              {
+                "DisplayName": "Claim Limitation",
+                "ColumnName": "ClaimLimitation",
+                "Type": "string"
+              },
+              {
+                "DisplayName": "#US000000001",
+                "ColumnName": "US000000001",
+                "Type": "simple_pie_chart_&_text"
+              },
+              {
+                "DisplayName": "#US000000002",
+                "ColumnName": "US000000002",
+                "Type": "simple_pie_chart_&_text"
+              },
+              {
+                "DisplayName": "#US000000003",
+                "ColumnName": "US000000003",
+                "Type": "simple_pie_chart_&_text"
+              },
+              {
+                "DisplayName": "#US000000004",
+                "ColumnName": "US000000004",
+                "Type": "simple_pie_chart_&_text"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "Search Scope",
+        "Type": "multiple_types",
+        "Data": [
+          {
+            "Type": "highlight_paragraph",
+            "Data": [
+              [
+                {
+                  "Text": "Date Coverage:",
+                  "Styles": {
+                    "Bold": true
+                  }
+                },
+                {
+                  "Text": "Prior to 06-22-2024 ",
+                  "Styles": {
+                    "Bold": true
+                  }
+                },
+                {
+                  "Text": "(MM/DD/YYYY)",
+                  "Styles": {
+                    "Color": "#ebe1ca"
+                  }
+                }
+              ],
+              [
+                {
+                  "Text": "Jurisdictions Covered in the Patentability Search",
+                  "Styles": {
+                    "Bold": true
+                  }
+                }
+              ]
+            ]
+          },
+          {
+            "Data": [
+              {
+                "Jurisdiction": "United State",
+                "Abbreviation": "USPTO",
+                "PatentOfficeName": "United States Patent and Trademark Office"
+              },
+              {
+                "Jurisdiction": "Europe",
+                "Abbreviation": "EPC",
+                "PatentOfficeName": "European Patent Office"
+              },
+              {
+                "Jurisdiction": "International",
+                "Abbreviation": "WIPO",
+                "PatentOfficeName": "World Intellectual Property Organization"
+              },
+              {
+                "Jurisdiction": "China",
+                "Abbreviation": "CNIPA",
+                "PatentOfficeName": "China National Intellectual Property Administration"
+              },
+              {
+                "Jurisdiction": "Japan",
+                "Abbreviation": "JPO",
+                "PatentOfficeName": "Japan Patent Office"
+              },
+              {
+                "Jurisdiction": "Korea",
+                "Abbreviation": "KIPO",
+                "PatentOfficeName": "Korea Intellectual Property Office"
+              }
+            ],
+            "Type": "complex_table",
+            "ColumnInfoList": [
+              {
+                "DisplayName": "Jurisdiction",
+                "ColumnName": "Jurisdiction",
+                "Type": "string"
+              },
+              {
+                "DisplayName": "Abbreviation",
+                "ColumnName": "Abbreviation",
+                "Type": "string"
+              },
+              {
+                "DisplayName": "Patent Office Name",
+                "ColumnName": "PatentOfficeName",
+                "Type": "string"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "Search Criteria | Key Phrases",
+        "Data": [
+          {
+            "KeyPhrases": "automatic teapot",
+            "SemanticMatches": {
+              "Data": ["self-brewing pot", "smart teapot", "intelligent kettle"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "tea brewing",
+            "SemanticMatches": {
+              "Data": ["tea preparation", "infusion process", "beverage extraction"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "temperature control",
+            "SemanticMatches": {
+              "Data": ["heat management", "thermal regulation", "temperature adjustment"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "water heating",
+            "SemanticMatches": {
+              "Data": ["boiling process", "thermal heating", "electric kettle function"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "brewing chamber",
+            "SemanticMatches": {
+              "Data": ["infusion chamber", "steeping compartment", "orewing vessel"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "user interface",
+            "SemanticMatches": {
+              "Data": ["control panel", "touchscreen display", "mobile app interface"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "pouring mechanism",
+            "SemanticMatches": {
+              "Data": ["dispensing spout", "flow valve", "liquid outlet system"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "cleaning system",
+            "SemanticMatches": {
+              "Data": ["self-cleaning mode", "rinse cycle", "maintenance feature"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          },
+          {
+            "KeyPhrases": "energy efficiency",
+            "SemanticMatches": {
+              "Data": ["power saving", "eco mode", "ow energy use"],
+              "Style": {
+                "BackgroundColor": "#D4E1FF"
+              }
+            }
+          }
+        ],
+        "Type": "complex_table",
+        "ColumnInfoList": [
+          {
+            "DisplayName": "Key Phrases",
+            "ColumnName": "KeyPhrases",
+            "Type": "string"
+          },
+          {
+            "DisplayName": "Semantic Matches",
+            "ColumnName": "SemanticMatches",
+            "Type": "simple_tag_name"
+          }
+        ]
+      },
+      {
+        "Title": "Search Objective",
+        "Type": "multiple_types",
+        "Data": [
+          {
+            "Type": "highlight_paragraph",
+            "Data": [
+              [
+                {
+                  "Text": "The objective of the search is to identify relevant patents/ published applications and/or non-patent literatures with respect to client provided key claim features of"
+                },
+                {
+                  "Text": "US11000000",
+                  "Url": "https://google.com",
+                  "Type": "link"
+                }
+              ]
+            ]
+          },
+          {
+            "Type": "long_list",
+            "Data": [
+              [
+                {
+                  "Text": "Patents/Published applications disclosing about most of the key claim features, are referred to as Relevant Patent References and listed in"
+                },
+                {
+                  "Text": "'Relevant Patent Ref. List!'",
+                  "Url": "https://google.com",
+                  "Type": "link"
+                }
+              ],
+              [
+                {
+                  "Text": "Patents/Published applications disclosing one or more key claim features and/or some features (which are not explicitly covered by primary references) are referred to as Related Patent References. These references are listed in sheet titled"
+                },
+                {
+                  "Text": "'Related Patent Ref. List'.",
+                  "Url": "https://google.com",
+                  "Type": "link"
+                }
+              ],
+              [
+                {
+                  "Text": "Mapping of the key claim features in question with the Relevant Patent References is provided in"
+                },
+                {
+                  "Text": "'Invalidity Search Results'.",
+                  "Url": "https://google.com",
+                  "Type": "link"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "Search Result Summary",
+        "Type": "long_list",
+        "Data": [
+          [
+            {
+              "Text": "4 relevant patent references",
+              "Style": "Bold"
+            },
+            {
+              "Text": "disclosing most of the client provided key claim features, along with their relevant text/structure and bibilographic detalls have been provided,"
+            }
+          ],
+          [
+            {
+              "Text": "4 related patent references",
+              "Style": "Bold"
+            },
+            {
+              "Text": "broadly disclosing one or more key claim features such as ... The references have been provided along with bibliographic details."
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}

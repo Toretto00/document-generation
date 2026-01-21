@@ -1,0 +1,210 @@
+{
+    "FileName": "complex-data",
+    "FileType": "pdf",
+    "CoverPage": false,
+    "BackgroundImage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 1
+    },
+    "FontFamily": "Roboto",
+    "Data": {
+        "Sections": [
+            {
+                "Title": "IN THE UNITED STATES PATENT AND TRADEMARK OFFICE",
+                "TitleAlignment": "center",
+                "Type": "two_column",
+                "Data": [
+                    {
+                        "Key": "In re Application of",
+                        "Value": ""
+                    },
+                    {
+                        "Key": "",
+                        "Value": "Anygen AI"
+                    },
+                    {
+                        "Key": "Application No:",
+                        "Value": "12/345,789"
+                    },
+                    {
+                        "Key": "Filed:",
+                        "Value": ""
+                    },
+                    {
+                        "Key": "For",
+                        "Value": ""
+                    },
+                    {
+                        "Key": "Customer Number",
+                        "Value": "123456"
+                    },
+                    {
+                        "Key": "Confirmation Number:",
+                        "Value": ""
+                    },
+                    {
+                        "Key": "Group Art Unit:",
+                        "Value": "1234"
+                    },
+                    {
+                        "Key": "Examiner:",
+                        "Value": "James Houston"
+                    }
+                ]
+            },
+            {
+                "Title": "AMENDMENT AND RESPONSE TO OFFICE ACTION MAILED JANUARY 22, 2024",
+                "TitleAlignment": "center",
+                "Type": "paragraph",
+                "Data": [
+                    [
+                        {
+                            "Text": "Mail Stop Amendment"
+                        }
+                    ],
+                    [
+                        {
+                            "Text": "Commissioner for Patents"
+                        }
+                    ],
+                    [
+                        {
+                            "Text": "P.O.Box"
+                        }
+                    ]
+                ],
+                "Styles": {
+                    "Indent": "false"
+                }
+            },
+            {
+                "Title": " ",
+                "Description": "Sir/Madam",
+                "Type": "paragraph",
+                "Data": [
+                    [
+                        {
+                            "Text": "This is in response to the Office Action, mailed January 22, 2024."
+                        }
+                    ],
+                    [
+                        {
+                            "Text": "Amendments to specification begin on page "
+                        },
+                        {
+                            "Text": "2.",
+                            "Style": "highlight"
+                        }
+                    ],
+                    [
+                        {
+                            "Text": "Amendments to Claims begin in page 5"
+                        }
+                    ]
+                ]
+            },
+            {
+                "Title": "Claims",
+                "Type": "order_list",
+                "Level": 0,
+                "Data": [
+                    {
+                        "Title": "(Currently Amendment)",
+                        "Type": "complex_data",
+                        "Data": [
+                            {
+                                "Description": "A smart water bottle comprising:",
+                                "Type": "long_list",
+                                "Data": [
+                                    [
+                                        {
+                                            "Text": "a hydration sensor configured to measure "
+                                        },
+                                        {
+                                            "Text": "and track ",
+                                            "Style": "underline"
+                                        },
+                                        {
+                                            "Text": "water intake,"
+                                        }
+                                    ],
+                                    [
+                                        {
+                                            "Text": "a rechargeable battery configured to power the hydration sensor "
+                                        },
+                                        {
+                                            "Text": "and a display,",
+                                            "Style": "strikethrough"
+                                        }
+                                    ],
+                                    [
+                                        {
+                                            "Text": "a wireless module configured to send hydration data to a mobile device "
+                                        },
+                                        {
+                                            "Text": "or a network server,",
+                                            "Style": "underline"
+                                        }
+                                    ],
+                                    [
+                                        {
+                                            "Text": "wherein the mobile device or network server displays "
+                                        },
+                                        {
+                                            "Text": "real-time hydration feedback",
+                                            "Style": "underline"
+                                        },
+                                        {
+                                            "Text": " hydration recommendations ",
+                                            "Style": "strikethrough"
+                                        },
+                                        {
+                                            "Text": "based on data from the hydration sensor."
+                                        }
+                                    ]
+                                ]
+                            },
+                            {
+                                "Title": "Response to Prior Art Rejection under 35 U.S.C 102",
+                                "Description": "The examiner has cited Reference A (U.S. Patent No 1,111,1111) in rejecting Claim 1 under 35 U.S.C. 102 as anticipated by prior art. Reference A discloses a water bottle that measures water intake and includes a wireless module for syncing with a mobile device. However, we respectfully submit that Claim 1, as mended, presents novel and non-obvious features that distinguish it from the citied reference.",
+                                "Type": "order_list",
+                                "Level": 1,
+                                "Data": [
+                                    {
+                                        "Title": "Argument Regarding Data Tracking and Real-Time Feedback",
+                                        "Description": "The cited Reference A discloses a hydration sensor that measures water intake but does not discloses or suggest the ability to track water intake over time or to provide real-time hydration feedback. By contrast, Claim 1 now includes the feature of tracking water intake continuous, allowing for the display of real-time feedback based on cumulative intake, which is fundamentally different from a simple measurement function."
+                                    },
+                                    {
+                                        "Title": "Addition of Network Server Communication",
+                                        "Description": "Claim 1 has been further amended to specify that hydration data may be sent to a network server in addition to a mobile device, thereby enabling data storage, analysis, and remote access. this feature is neither disclosed nor suggested by Reference A, which limits data transmission solely to a mobile device."
+                                    }
+                                ]
+                            },
+                            {
+                                "Type": "long_list",
+                                "Data": [
+                                    "Accordingly, we respectfully submit that amended Claim 1 is patentable distinct over Reference A and does not fall under the score of 35 U.S.C 102."
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Title": "(Original)",
+                        "Description": "A widget comprising a base and a top."
+                    },
+                    {
+                        "Title": "(Previous Presented)",
+                        "Description": "A chair with a built-in massage function"
+                    },
+                    {
+                        "Title": "(Cancelled)"
+                    }
+                ]
+            }
+        ]
+    }
+}

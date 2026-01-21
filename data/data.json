@@ -1,0 +1,764 @@
+{
+    "FileName": "Normal",
+    "FileType": "docx",
+    "BackgroundImage": true,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1.5,
+        "Right": 1
+    },
+    "Data": {
+        "ReportTitle": "Freedom to Operate Report",
+        "Date": "12/12/2024",
+        "SubmittedTo": "Client Name",
+        "Email": "client@example.com",
+        "ClientReference": "REF12345",
+        "ReportedBy": "Anna",
+        "Sections": [
+            {
+                "Title": "Region or Country",
+                "Description": "This search focused to find patents(s) / published application (s) in all patents office."
+            },
+            {
+                "Title": "Executive Summary",
+                "Description": "A comprehensive patent search is conducted to identify the relevant patent publications. We have identified 2 relevant patent publications. A detailed analysis of each relevant patent publication is presented in the following report. An apparatus and method for brewing coffee of higher quality and better taste than any apparatus and method currently available, while also enabling users to utilize less coffee grounds per brewing cycle, thereby achieving significant cost savings for users. A basket that houses a packet of coffee grounds is housed within a chamber that stores water. The basket is fabricated so that water may enter therein and exit therefrom, and the packet of coffee grounds enables water and natural coffee oils to penetrate the packet, but does not allow coffee grounds to escape the packet. The water chamber is filled with water that is gradually heated from at or around tap temperature to approximately boiling. While the water in the chamber is heated, the basket is agitated. This causes the gradually heating water to enter the basket and agitate the packet, thereby extracting natural coffee oil from the grounds stored within the packet, which creates brewed coffee. The entire brewing process may be controlled by electronic controlling means.Coffee is one of the most popular drinks in America. A 2015 Gallup poll found that nearly two-thirds (64%) of Americans drink at least one cup of coffee per day. See http://www.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx. More telling, the same poll found that the average coffee drinker in America drinks nearly three full cups of coffee each and every day. Id. Given coffee's wild popularity across the country, it is not surprising that coffee drinkers have more options for obtaining a cup of coffee than ever before. Today, coffee drinkers can purchase a cup of coffee at name-brand commercial coffee shops, like Starbucks and Dunkin Donuts; gas stations; street vendors; at fast food locations, such as McDonald's (as well as at almost any food serving establishment); and at numerous other locations (all locations at which a coffee drinker may purchase coffee outside of their home are collectively referred to hereafter as “coffee shops”). And research suggests that coffee drinkers indeed swarm coffee shops. Trade magazines report that the average Starbucks serves over 500 customers each day and Dunkin Donuts reports that is sells nearly 2 billion cups of coffee in America each year. http://www.businessinsider.com/how-many-customers-starbucks-will-have-2013-10; https://news.dunkindonuts.com/news/brand-keys-names-dunkin-donuts. \n A comprehensive patent search is conducted to identify the relevant patent publications. We have identified 2 relevant patent publications. A detailed analysis of each relevant patent publication is presented in the following report. An apparatus and method for brewing coffee of higher quality and better taste than any apparatus and method currently available, while also enabling users to utilize less coffee grounds per brewing cycle, thereby achieving significant cost savings for users. A basket that houses a packet of coffee grounds is housed within a chamber that stores water. The basket is fabricated so that water may enter therein and exit therefrom, and the packet of coffee grounds enables water and natural coffee oils to penetrate the packet, but does not allow coffee grounds to escape the packet. The water chamber is filled with water that is gradually heated from at or around tap temperature to approximately boiling. While the water in the chamber is heated, the basket is agitated. This causes the gradually heating water to enter the basket and agitate the packet, thereby extracting natural coffee oil from the grounds stored within the packet, which creates brewed coffee. The entire brewing process may be controlled by electronic controlling means.Coffee is one of the most popular drinks in America. A 2015 Gallup poll found that nearly two-thirds (64%) of Americans drink at least one cup of coffee per day. See http://www.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx. More telling, the same poll found that the average coffee drinker in America drinks nearly three full cups of coffee each and every day. Id. Given coffee's wild popularity across the country, it is not surprising that coffee drinkers have more options for obtaining a cup of coffee than ever before. Today, coffee drinkers can purchase a cup of coffee at name-brand commercial coffee shops, like Starbucks and Dunkin Donuts; gas stations; street vendors; at fast food locations, such as McDonald's (as well as at almost any food serving establishment); and at numerous other locations (all locations at which a coffee drinker may purchase coffee outside of their home are collectively referred to hereafter as “coffee shops”). And research suggests that coffee drinkers indeed swarm coffee shops. Trade magazines report that the average Starbucks serves over 500 customers each day and Dunkin Donuts reports that is sells nearly 2 billion cups of coffee in America each year.",
+                "Data": [
+                    {
+                        "DocumentationId": "US123456789",
+                        "Title": "Double-spout Teapot",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "RU012345678",
+                        "Title": "Teapot with Heat-insulation Pad and Strainer",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012345678",
+                        "Title": "Teapot with Tea Water Control Device",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "CN012345678",
+                        "Title": "Teapot with Vertical Pivot and Tea Pocket",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "EP012345678",
+                        "Title": "Teapot Design for Making Tea",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "EP102345678",
+                        "Title": "Electric Teapot with Temperature Control",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US452345678",
+                        "Title": "Collapsible Teapot for Easy Storage",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012348564",
+                        "Title": "Teapot with Automatic Pouring Mechanism",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012341212",
+                        "Title": "Teapot with Removable Filter",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US283947362",
+                        "Title": "Teapot with Heat-insulation Pad",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US123456789",
+                        "Title": "Double-spout Teapot",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "RU012345678",
+                        "Title": "Teapot with Heat-insulation Pad and Strainer",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012345678",
+                        "Title": "Teapot with Tea Water Control Device",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "CN012345678",
+                        "Title": "Teapot with Vertical Pivot and Tea Pocket",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "EP012345678",
+                        "Title": "Teapot Design for Making Tea",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "EP102345678",
+                        "Title": "Electric Teapot with Temperature Control",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US452345678",
+                        "Title": "Collapsible Teapot for Easy Storage",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012348564",
+                        "Title": "Teapot with Automatic Pouring Mechanism",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012341212",
+                        "Title": "Teapot with Removable Filter",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US283947362",
+                        "Title": "Teapot with Heat-insulation Pad",
+                        "LegalStatus": "Active"
+                    }
+                ],
+                "Type": "table"
+            },
+            {
+                "Title": "Key Features",
+                "Data": [
+                    "A circuit-based apparatus comprises a transceiver circuit configured and arranged to communicate over power distribution lines that carry power using alternating current (AC). ",
+                    "A circuit-based apparatus comprises one or more processing circuits configured and arranged to provide an analog to digital converter module configured to generate an input digital signal from an analog signal that was received at the transceiver circuit.",
+                    "A circuit-based apparatus comprises a decimator module configured to produce, in response to a variable decimation rate, a decimated input digital signal; A reference signal generator module configured to generate a reference signal having a frequency responsive to the decimation rate.",
+                    "A decimation modification module configured and arranged to modify, in response to an indication of change in a phase difference between the reference signal and the AC, the decimation rate to counteract the phase difference.",
+                    "A decimation modification module configured and arranged to modify, in response to an indication of change in a phase difference between the reference signal and the AC, the decimation rate to counteract the phase difference",
+                    "A circuit-based apparatus comprises a transceiver circuit configured and arranged to communicate over power distribution lines that carry power using alternating current (AC). ",
+                    "A circuit-based apparatus comprises one or more processing circuits configured and arranged to provide an analog to digital converter module configured to generate an input digital signal from an analog signal that was received at the transceiver circuit.",
+                    "A circuit-based apparatus comprises a decimator module configured to produce, in response to a variable decimation rate, a decimated input digital signal; A reference signal generator module configured to generate a reference signal having a frequency responsive to the decimation rate.",
+                    "A decimation modification module configured and arranged to modify, in response to an indication of change in a phase difference between the reference signal and the AC, the decimation rate to counteract the phase difference.",
+                    "A decimation modification module configured and arranged to modify, in response to an indication of change in a phase difference between the reference signal and the AC, the decimation rate to counteract the phase difference",
+                    "A circuit-based apparatus comprises a transceiver circuit configured and arranged to communicate over power distribution lines that carry power using alternating current (AC). ",
+                    "A circuit-based apparatus comprises one or more processing circuits configured and arranged to provide an analog to digital converter module configured to generate an input digital signal from an analog signal that was received at the transceiver circuit.",
+                    "A circuit-based apparatus comprises a decimator module configured to produce, in response to a variable decimation rate, a decimated input digital signal; A reference signal generator module configured to generate a reference signal having a frequency responsive to the decimation rate.",
+                    "A decimation modification module configured and arranged to modify, in response to an indication of change in a phase difference between the reference signal and the AC, the decimation rate to counteract the phase difference.",
+                    "A decimation modification module configured and arranged to modify, in response to an indication of change in a phase difference between the reference signal and the AC, the decimation rate to counteract the phase difference"
+                ],
+                "Type": "long_list"
+            },
+            {
+                "Type": "page_separator"
+            },
+            {
+                "Title": "Search Scope",
+                "Description": "The search has focused on the following:",
+                "Children": [
+                    {
+                        "Title": "Region or Country",
+                        "Description": "This search focused to find patents(s) / published application (s) in all patents office. A comprehensive patent search is conducted to identify the relevant patent publications. We have identified 2 relevant patent publications. A detailed analysis of each relevant patent publication is presented in the following report. An apparatus and method for brewing coffee of higher quality and better taste than any apparatus and method currently available, while also enabling users to utilize less coffee grounds per brewing cycle, thereby achieving significant cost savings for users. A basket that houses a packet of coffee grounds is housed within a chamber that stores water. The basket is fabricated so that water may enter therein and exit therefrom, and the packet of coffee grounds enables water and natural coffee oils to penetrate the packet, but does not allow coffee grounds to escape the packet. The water chamber is filled with water that is gradually heated from at or around tap temperature to approximately boiling. While the water in the chamber is heated, the basket is agitated. This causes the gradually heating water to enter the basket and agitate the packet, thereby extracting natural coffee oil from the grounds stored within the packet, which creates brewed coffee. The entire brewing process may be controlled by electronic controlling means.Coffee is one of the most popular drinks in America. A 2015 Gallup poll found that nearly two-thirds (64%) of Americans drink at least one cup of coffee per day. See http://www.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx. More telling, the same poll found that the average coffee drinker in America drinks nearly three full cups of coffee each and every day. Id. Given coffee's wild popularity across the country, it is not surprising that coffee drinkers have more options for obtaining a cup of coffee than ever before. Today, coffee drinkers can purchase a cup of coffee at name-brand commercial coffee shops, like Starbucks and Dunkin Donuts; gas stations; street vendors; at fast food locations, such as McDonald's (as well as at almost any food serving establishment); and at numerous other locations (all locations at which a coffee drinker may purchase coffee outside of their home are collectively referred to hereafter as “coffee shops”). And research suggests that coffee drinkers indeed swarm coffee shops. Trade magazines report that the average Starbucks serves over 500 customers each day and Dunkin Donuts reports that is sells nearly 2 billion cups of coffee in America each year. http://www.businessinsider.com/how-many-customers-starbucks-will-have-2013-10; https://news.dunkindonuts.com/news/brand-keys-names-dunkin-donuts. \n A comprehensive patent search is conducted to identify the relevant patent publications. We have identified 2 relevant patent publications. A detailed analysis of each relevant patent publication is presented in the following report. An apparatus and method for brewing coffee of higher quality and better taste than any apparatus and method currently available, while also enabling users to utilize less coffee grounds per brewing cycle, thereby achieving significant cost savings for users. A basket that houses a packet of coffee grounds is housed within a chamber that stores water. The basket is fabricated so that water may enter therein and exit therefrom, and the packet of coffee grounds enables water and natural coffee oils to penetrate the packet, but does not allow coffee grounds to escape the packet. The water chamber is filled with water that is gradually heated from at or around tap temperature to approximately boiling. While the water in the chamber is heated, the basket is agitated. This causes the gradually heating water to enter the basket and agitate the packet, thereby extracting natural coffee oil from the grounds stored within the packet, which creates brewed coffee. The entire brewing process may be controlled by electronic controlling means.Coffee is one of the most popular drinks in America. A 2015 Gallup poll found that nearly two-thirds (64%) of Americans drink at least one cup of coffee per day. See http://www.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx. More telling, the same poll found that the average coffee drinker in America drinks nearly three full cups of coffee each and every day. Id. Given coffee's wild popularity across the country, it is not surprising that coffee drinkers have more options for obtaining a cup of coffee than ever before. Today, coffee drinkers can purchase a cup of coffee at name-brand commercial coffee shops, like Starbucks and Dunkin Donuts; gas stations; street vendors; at fast food locations, such as McDonald's (as well as at almost any food serving establishment); and at numerous other locations (all locations at which a coffee drinker may purchase coffee outside of their home are collectively referred to hereafter as “coffee shops”). And research suggests that coffee drinkers indeed swarm coffee shops. Trade magazines report that the average Starbucks serves over 500 customers each day and Dunkin Donuts reports that is sells nearly 2 billion cups of coffee in America each year."
+                    },
+                    {
+                        "Title": "Date Range",
+                        "Description": "The search was primarily conducted looking through all documents published 1990 or later."
+                    },
+                    {
+                        "Title": "Search Keywords",
+                        "Description": "The search was conducted with following keywords and their synonyms ",
+                        "Data": [
+                            "brew",
+                            "Sensor",
+                            "infuser",
+                            "ceramic",
+                            "auto",
+                            "coffee",
+                            "boiler",
+                            "glass",
+                            "teapot",
+                            "heat",
+                            "aroma",
+                            "pitcher",
+                            "temperature",
+                            "controller",
+                            "brew",
+                            "Sensor",
+                            "infuser",
+                            "ceramic",
+                            "auto",
+                            "coffee",
+                            "boiler",
+                            "glass",
+                            "teapot",
+                            "heat",
+                            "aroma",
+                            "pitcher",
+                            "temperature",
+                            "controller",
+                            "brew",
+                            "Sensor",
+                            "infuser",
+                            "ceramic",
+                            "auto",
+                            "coffee",
+                            "boiler",
+                            "glass",
+                            "teapot",
+                            "heat",
+                            "aroma",
+                            "pitcher",
+                            "temperature",
+                            "controller"
+                        ],
+                        "Type": "short_list"
+                    }
+                ]
+            },
+            {
+                "Title": "Classification Codes",
+                "Data": [
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/00",
+                        "Description": "Apparatus for making beverage"
+                    },
+                    {
+                        "ClassificationCode": "A47J31/02",
+                        "Description": "Coffee-making machines with removable extraction cups, to be placed on top of drinking-vessels i.e. coffee-makers with removable brewing vessels, to be placed on top of beverage containers, into which hot water is poured,"
+                    }
+                ],
+                "Type": "table_color"
+            },
+            {
+                "Title": "Relevant Patent References -- Overall",
+                "Description": "A comprehensive patent search is conducted to identify the relevant patent publications. We have identified 2 relevant patent publications. A detailed analysis of each relevant patent publication is presented in the following report.",
+                "Data": [
+                    {
+                        "DocumentationId": "US123456789",
+                        "Title": "Double-spout Teapot",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "RU012345678",
+                        "Title": "Teapot with Heat-insulation Pad and Strainer",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012345678",
+                        "Title": "Teapot with Tea Water Control Device",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "CN012345678",
+                        "Title": "Teapot with Vertical Pivot and Tea Pocket",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "EP012345678",
+                        "Title": "Teapot Design for Making Tea",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "EP102345678",
+                        "Title": "Electric Teapot with Temperature Control",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US452345678",
+                        "Title": "Collapsible Teapot for Easy Storage",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012348564",
+                        "Title": "Teapot with Automatic Pouring Mechanism",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US012341212",
+                        "Title": "Teapot with Removable Filter",
+                        "LegalStatus": "Active"
+                    },
+                    {
+                        "DocumentationId": "US283947362",
+                        "Title": "Teapot with Heat-insulation Pad",
+                        "LegalStatus": "Active"
+                    }
+                ],
+                "Type": "table"
+            },
+            {
+                "Title": "Relevant Patent References -- Details",
+                "Data": [
+                    {
+                        "Name": "US123456789",
+                        "Data": {
+                            "Title": " Double-spout Teapot",
+                            "PriorityDate ": "19 Dec 2006",
+                            "FilingDate": "19 Dec 2006",
+                            "PublicationDate": "7 Sep 2010",
+                            "Assignee": "Sigmatel, Inc.",
+                            "LegalStatus": "Active"
+                        }
+                    }
+                ],
+                "Type": "column_list",
+                "Children": [
+                    {
+                        "Title": "Abstract",
+                        "Data": [
+                            [
+                                {
+                                    "Text": "Automatic apparatus for brewing a hot beverage. A control system causes a heater that is integral with a beverage container to elevate the water temperature to a predetermined brewing temperature while infusible material in an infuser basket is isolated from the liquid. When the brewing temperature is achieved, the controller causes a positioner assembly to submerge the infuser basket in the heated liquid. The control system maintains the liquid at a predetermined brewing temperature. After a predetermined brewing interval, the control system causes the positioner assembly to raise the infuser basket thereby to isolate the infusible material from the brewed beverage. Thereafter the control system may maintain the beverage temperature at an optimal serving temperature."
+                                }
+                            ]
+                        ],
+                        "Type": "paragraph"
+                    },
+                    {
+                        "Title": "Relevant Text (Description)",
+                        "Data": [
+                            [
+                                {
+                                    "Text": "Automatic apparatus for brewing a hot beverage. A control system causes a heater that is integral with a beverage container to elevate the water temperature to a predetermined brewing temperature while infusible material in an infuser basket is isolated from the liquid. When the brewing temperature is achieved, the controller causes a positioner assembly to submerge the infuser basket in the heated liquid. ",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": "The control system maintains the liquid at a predetermined brewing temperature. After a predetermined brewing interval, the control system causes the positioner assembly to raise the infuser basket thereby to isolate the infusible material from the brewed beverage. Thereafter the control system may maintain the beverage temperature at an optimal serving temperature.",
+                                    "HighLight": false
+                                }
+                            ]
+                        ],
+                        "Type": "paragraph"
+                    },
+                    {
+                        "Title": "Relevant Text ( Technical Background)",
+                        "Data": [
+                            [
+                                {
+                                    "Text": "Automatic apparatus for brewing a hot beverage. A control system causes a heater that is integral with a beverage container to elevate the water temperature to a predetermined brewing temperature while infusible material in an infuser basket is isolated from the liquid. When the brewing temperature is achieved, the controller causes a positioner assembly to submerge the infuser basket in the heated liquid. ",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": "The control system maintains the liquid at a predetermined brewing temperature. After a predetermined brewing interval, the control system causes the positioner assembly to raise the infuser basket thereby to isolate the infusible material from the brewed beverage. Thereafter the control system may maintain the beverage temperature at an optimal serving temperature.",
+                                    "HighLight": false
+                                }
+                            ]
+                        ],
+                        "Type": "paragraph"
+                    }
+                ]
+            },
+            {
+                "Title": "Complex Table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Claim Elements",
+                        "ColumnName": "ClaimElements",
+                        "Type": "highlight_paragraph"
+                    },
+                    {
+                        "DisplayName": "Infringed Characteristic of BrewMaster Pro",
+                        "ColumnName": "InfringedCharacteristicOfBrewMasterPro",
+                        "Type": "multiple_components"
+                    },
+                    {
+                        "DisplayName": "Infringement Status",
+                        "ColumnName": "InfringementStatus",
+                        "Type": ""
+                    }
+                ],
+                "Data": [
+                    {
+                        "ClaimElements": [
+                            [
+                                {
+                                    "Text": "The coffee maker comprise a ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "water reservoir, ",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": "which can be either detachable or built-in, ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "design to hold a specific volume of water for brewing,",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " made from durable materials such as ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "BPA-free plastic or glass,",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " and featuring ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "measurement markings for accurate water level indication.",
+                                    "HighLight": true
+                                }
+                            ]
+                        ],
+                        "InfringedCharacteristicOfBrewMasterPro": [
+                            {
+                                "Type": "highlight_paragraph",
+                                "Data": [
+                                    [
+                                        {
+                                            "Text": "The ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "water reservoir",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " is ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "design to hold a specific volume of water",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " before it is heated and used for brewing. The reservoir is often made of plastic or glass and may have ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "measurement markings to indicate the water level",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": ". This feature directly corresponds with the claim element for water storage.",
+                                            "HighLight": false
+                                        }
+                                    ]
+                                ]
+                            },
+                            {
+                                "Type": "image",
+                                "Data": {
+                                    "Type": "image",
+                                    "Source": "https://www.w3schools.com/images/lamp.jpg"
+                                }
+                            },
+                            {
+                                "Type": "hyperlink",
+                                "Data": {
+                                    "Url": "https://anygen.ai/",
+                                    "Text": "Water reservoir Detailed Specification"
+                                }
+                            }
+                        ],
+                        "InfringementStatus": {
+                            "Text": "Infringed",
+                            "IconBefore": "Warning",
+                            "IconAfter": "Info",
+                            "Placeholder": ""
+                        }
+                    },
+                    {
+                        "ClaimElements": [
+                            [
+                                {
+                                    "Text": "The coffee brewing device features a comprehensive ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "control system",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " that manages the entire brewing process, including the heating element and drip mechanism. This system may consist of physical buttons, dials, or a digital interface with programmable settings. ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "Users can control various parameters, such as brewing time, temperature, and coffee strength.",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " Advanced control systems might include timers for automatic brewing, pre-infusion settings for bloom time, and energy-saving modes.",
+                                    "HighLight": false
+                                }
+                            ]
+                        ],
+                        "InfringedCharacteristicOfBrewMasterPro": [
+                            {
+                                "Type": "highlight_paragraph",
+                                "Data": [
+                                    [
+                                        {
+                                            "Text": "The ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "control system",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " is the central hub that governs the coffee maker's operation, ensuring that the heating element and drip mechanism work in harmony. By ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "allowing users to customize and automate the brewing process",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": ", the control system enhances the functionality and convenience of the device. This feature meets the patent claim's requirement for regulating the heating and dripping processes, providing an essential layer of user control and operational efficiency.",
+                                            "HighLight": false
+                                        }
+                                    ]
+                                ]
+                            }
+                        ],
+                        "InfringementStatus": {
+                            "Text": "Infringed",
+                            "IconBefore": "Warning",
+                            "IconAfter": "Info",
+                            "Placeholder": ""
+                        }
+                    },
+                    {
+                        "ClaimElements": [
+                            [
+                                {
+                                    "Text": "The coffee maker comprise a ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "water reservoir, ",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": "which can be either detachable or built-in, ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "design to hold a specific volume of water for brewing,",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " made from durable materials such as ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "BPA-free plastic or glass,",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " and featuring ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "measurement markings for accurate water level indication.",
+                                    "HighLight": true
+                                }
+                            ]
+                        ],
+                        "InfringedCharacteristicOfBrewMasterPro": [
+                            {
+                                "Type": "highlight_paragraph",
+                                "Data": [
+                                    [
+                                        {
+                                            "Text": "The ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "water reservoir",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " is ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "design to hold a specific volume of water",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " before it is heated and used for brewing. The reservoir is often made of plastic or glass and may have ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "measurement markings to indicate the water level",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": ". This feature directly corresponds with the claim element for water storage.",
+                                            "HighLight": false
+                                        }
+                                    ]
+                                ]
+                            },
+                            {
+                                "Type": "image",
+                                "Data": {
+                                    "Type": "image",
+                                    "Source": "https://www.w3schools.com/images/lamp.jpg"
+                                }
+                            },
+                            {
+                                "Type": "hyperlink",
+                                "Data": {
+                                    "Url": "https://anygen.ai/",
+                                    "Text": "Water reservoir Detailed Specification"
+                                }
+                            }
+                        ],
+                        "InfringementStatus": {
+                            "Text": "Infringed",
+                            "IconBefore": "Warning",
+                            "IconAfter": "Info",
+                            "Placeholder": ""
+                        }
+                    },
+                    {
+                        "ClaimElements": [
+                            [
+                                {
+                                    "Text": "The coffee brewing device features a comprehensive ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "control system",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " that manages the entire brewing process, including the heating element and drip mechanism. This system may consist of physical buttons, dials, or a digital interface with programmable settings. ",
+                                    "HighLight": false
+                                },
+                                {
+                                    "Text": "Users can control various parameters, such as brewing time, temperature, and coffee strength.",
+                                    "HighLight": true
+                                },
+                                {
+                                    "Text": " Advanced control systems might include timers for automatic brewing, pre-infusion settings for bloom time, and energy-saving modes.",
+                                    "HighLight": false
+                                }
+                            ]
+                        ],
+                        "InfringedCharacteristicOfBrewMasterPro": [
+                            {
+                                "Type": "highlight_paragraph",
+                                "Data": [
+                                    [
+                                        {
+                                            "Text": "The ",
+                                            "HighLight": false,
+                                            "Styles": {
+                                                "Bold": true,
+                                                "Italics": true,
+                                                "Underline": true,
+                                                "Font": "Roboto",
+                                                "FontSize": 8
+                                            }
+                                        },
+                                        {
+                                            "Text": "water reservoir",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " is ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "design to hold a specific volume of water",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": " before it is heated and used for brewing. The reservoir is often made of plastic or glass and may have ",
+                                            "HighLight": false
+                                        },
+                                        {
+                                            "Text": "measurement markings to indicate the water level",
+                                            "HighLight": true
+                                        },
+                                        {
+                                            "Text": ". This feature directly corresponds with the claim element for water storage.",
+                                            "HighLight": false
+                                        }
+                                    ]
+                                ],
+                                "Styles": {
+                                    "FontSize": 8,
+                                    "Alignment": "both",
+                                    "Bullet": false
+                                }
+                            }
+                        ],
+                        "InfringementStatus": {
+                            "Text": "Infringed",
+                            "IconBefore": "Warning",
+                            "IconAfter": "Info",
+                            "Placeholder": ""
+                        }
+                    }
+                ],
+                "Type": "complex_table"
+            }
+        ]
+    }
+}

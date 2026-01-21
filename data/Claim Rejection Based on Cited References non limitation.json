@@ -1,0 +1,339 @@
+{
+    "FileName": "Claim Rejection Based on Cited References",
+    "FileType": "pdf",
+    "BackgroundImage": false,
+    "CoverPage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 0.5
+    },
+    "Data": {
+        "Sections": [
+            {
+                "Title": "Claim Rejection Based on Cited References",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Claim No.",
+                        "ColumnName": "ClaimNo",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "Claim 10",
+                        "ColumnName": "Claim",
+                        "Type": "highlight_paragraph",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Claim Limitations",
+                        "ColumnName": "ClaimLimitations",
+                        "Type": "long_list",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Cited Reference",
+                        "ColumnName": "CitedReference",
+                        "Type": "highlight_paragraph",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName":"Disclosed Status",
+                        "ColumnName":"DisclosedStatus",
+                        "Type":"string",
+                        "Width":"10%"
+                    },
+                    {
+                        "DisplayName": "Remarks on Novelty",
+                        "ColumnName": "RemarksOnNovelty",
+                        "Type": "highlight_paragraph",
+                        "Width": "20%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "ClaimNo": "10",
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a cartridge acceptor configured to receive a single serve cartridge;",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a fluid dispenser for preparing the beverage using the cartridge in the selected single serve reparation zone. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0038] In a preferred mode "
+                                },
+                                {
+                                    "Text": "the system comprises a range of capsules corresponding to different beverage families (e.g., espresso, lungo, latte macchiato, cappuccino, etc.)",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                },
+                                {
+                                    "Text": " For at least two capsules of the range, the code of each capsule is of a different matricial size which is adapted for coding information related to its beverage family. The camera of the device is thereby also configured to read barcodes of at least two different matricial sizes to identify to which beverage family the identified capsule belongs to."
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 5]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "capsule-holder 24",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. "
+                                },
+                                {
+                                    "Text": "The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code.",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 6]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Camera 11",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, "
+                                },
+                                {
+                                    "Text": "the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone.",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                },
+                                {
+                                    "Text": " In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, "
+                                },
+                                {
+                                    "Text": "the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                },
+                                {
+                                    "Text": "Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ]
+                        ],
+                        "DisclosedStatus": "Partially Disclosed",
+                        "RemarksOnNovelty": "The present claim is directed to a brewing machine with a plurality of preparation zones, a cartridge acceptor, a sensor-based cartridge sorter, a movable transfer sub-assembly, and a fluid dispenser for preparing a beverage. In contrast, the cited reference is directed to a method and system for reading and displaying barcode information from a capsule, not a brewing machine that automatically handles, sorts, and transfers capsules for brewing. The cited reference (CR) does not anticipate or render obvious the claimed invention for the following reasons: 1. Lack of Multiple Preparation Zones (No Plurality) The present claim requires \"a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter.\" The CR fails to disclose or suggest any preparation zone, let alone a plurality of them associated with different brewing parameters. It merely describes a system for reading and displaying information from a capsule barcode, not one that physically adapts to different brewing types or settings. 2. Absence of Cartridge Sorting and Transfer Mechanism The present invention recites a \"sensor-based cartridge sorter\" that selects a preparation zone based on a detected cartridge parameter, and a \"transfer sub-assembly\" that physically transfers the cartridge to the selected zone. The CR lacks any sensor-based sorting or mechanical cartridge transfer. The camera in CR is only used to read barcode data, and the CR does not disclose any mechanism that automatically selects or moves the capsule to a specific brewing area based on the read information. 3. Different Objectives and Problem Solved The core objective of the CR is to provide information to the user, possibly via a display or phone, to guide the brewing process. In contrast, the present invention is designed for automated preparation of beverages based on cartridge parameters—it is not user-instruction-focused, but machine-operation-focused, which is a fundamentally different goal. CR does not address or suggest a solution for automated zone selection or cartridge movement based on sensing. 4. No Teaching or Suggestion of Transfer to Brewing Zones Even if the CR uses a camera to detect a barcode, it does not suggest any application of this detection to automatically select and route a capsule to a specific brewing location. This essential feature of the present invention is neither taught nor implied in the CR. 5. System-Level Structural Differences The claimed brewing machine comprises distinct structural elements working together: A machine body with multiple zones; A sensor-based sorter; A movable transfer sub-assembly; A fluid dispenser integrated into the selected zone. The CR’s \"system\" comprises a capsule with a barcode, a camera, and a display—no structure is disclosed for handling, sorting, or brewing based on the capsule type, making it structurally and functionally distinct from the present invention."
+                    }
+                ]
+            },
+            {
+                "Title":"Beverage dispenser systems and methods",
+                "Description":"",
+                "Children":[
+                    {
+                        "Title":"",
+                        "Description":"",
+                        "Type":"tag_name",
+                        "Data": [
+                                    {
+                                        "Icon": "pin",
+                                        "Name": "United States"
+                                    },
+                                    {
+                                        "Icon": "document_no",
+                                        "Name": "US9883766B2"
+                                    },
+                                    {
+                                        "Icon": "inventor",
+                                        "Name": "Maher NACHAWATI"
+                                    },
+                                    {
+                                        "Icon": "similarity",
+                                        "Name": "IP Agent"
+                                    },
+                                    {
+                                        "Icon": "similarity",
+                                        "Name": "50%"
+                                    }
+                                ]
+                    },
+                    {
+                        "Type":"highlight_paragraph",
+                        "Data":[
+                            {
+                                "Text":"A cartridge adaptor system may include a puncturing device; a nozzle adaptor including: a puncture port configured to receive the puncturing device; a nozzle coupling portion configured to releasably couple to a beverage dispenser nozzle; and a cartridge coupling portion configured to releasably couple to a cartridge containing a beverage ingredient; and a cartridge holster having a receiving portion for receiving a portion of the cartridge. The puncturing device may be configured to puncture the cartridge thereby releasing the beverage ingredient."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title":"Brewed beverage appliance and method",
+                "Children":[
+                    {
+                        "Type":"tag_name",
+                        "Data": [
+                            {
+                                "Icon": "pin",
+                                "Name": "United States"
+                            },
+                            {
+                                "Icon": "document_no",
+                                "Name": "US8646379B2"
+                            },
+                            {
+                                "Icon": "inventor",
+                                "Name": "Kin Man Lai"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "IP Agent"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "50%"
+                            }
+                        ]
+                    },
+                    {
+                        "Type":"highlight_paragraph",
+                        "Data":[
+                            {
+                                "Text":"A cartridge adaptor system may include a puncturing device; a nozzle adaptor including: a puncture port configured to receive the puncturing device; a nozzle coupling portion configured to releasably couple to a beverage dispenser nozzle; and a cartridge coupling portion configured to releasably couple to a cartridge containing a beverage ingredient; and a cartridge holster having a receiving portion for receiving a portion of the cartridge. The puncturing device may be configured to puncture the cartridge thereby releasing the beverage ingredient."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title":"The brewing industry and environmental challenges",
+                "Children":[
+                    {
+                        "Type":"tag_name",
+                        "Data": [
+                            {
+                                "Icon": "inventor",
+                                "Name": "Olajire A"
+                            },
+                            {
+                                "Icon": "publication_date",
+                                "Name": "2020"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "https://ocw.un-ihe.org/pluginfile.php/3057/mod_folder/content/0/Brewery/Environmental_Challenges_in_Breweries.pdf"
+                            }
+                        ]
+                    },
+                    {
+                        "Type":"highlight_paragraph",
+                        "Data":[
+                            {
+                                "Text":"A cartridge adaptor system may include a puncturing device; a nozzle adaptor including: a puncture port configured to receive the puncturing device; a nozzle coupling portion configured to releasably couple to a beverage dispenser nozzle; and a cartridge coupling portion configured to releasably couple to a cartridge containing a beverage ingredient; and a cartridge holster having a receiving portion for receiving a portion of the cartridge. The puncturing device may be configured to puncture the cartridge thereby releasing the beverage ingredient."
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

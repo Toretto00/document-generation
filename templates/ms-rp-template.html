@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/b1e5fbaea5.js" crossorigin="anonymous"></script>
+    <title>{{reportTitle}}</title>
+    <style>
+      /* Global Reset */
+      @page {
+        margin: 0;
+      }
+
+      body {
+        font-family: 'Roboto', sans-serif;
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100vh;
+        line-height: 20px;
+        box-sizing: border-box;
+        text-align: justify;
+      }
+
+      p {
+        line-height: 20px;
+        margin: 0;
+        word-break: normal;
+      }
+
+      /* Cover Page Styles */
+      .cover-contain {
+        min-height: 100vh;
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url('data:image/png;base64,{{{CoverImageBase64}}}');
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+        page-break-after: always;
+      }
+
+      .cover-content {
+        display: flex;
+        flex-direction: column;
+        height: 70vh;
+        width: 70%;
+        padding: auto;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      /* Cover Page Typography */
+      .cover-title {
+        width: 100%;
+        text-align: right;
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: auto;
+      }
+
+      .meta-data-contain {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        margin: auto;
+      }
+
+      .meta-data-content {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        font-weight: 400;
+        color: #555555;
+      }
+
+      .meta-data-special-text {
+        font-weight: 700;
+        color: #76a1d5;
+        margin-left: 16px;
+      }
+
+      /* Cover Page Signature */
+      .cover-sign {
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        margin-top: auto;
+        gap: 8px;
+      }
+
+      .cover-meta-data {
+        color: #555555;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      .sign-name {
+        font-weight: 700;
+        font-size: 20px;
+        color: #76a1d5;
+        margin: 0;
+      }
+
+      /* Content Page Styles */
+      .page {
+        min-height: 100vh;
+        width: 100%;
+        display: flex;
+        box-sizing: border-box;
+        flex-direction: column;
+        page-break-after: always;
+        margin: 0;
+        background-image: url('data:image/png;base64,{{{ContentImageBase64}}}');
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      /* Add dynamic padding classes */
+      .page-normal {
+        padding: calc(0.5in + 1.5in) 1in 0.5in 1.5in;
+      }
+
+      .page-draft {
+        padding: 2in 1in 0.5in 1in;
+      }
+
+      /* Section Styles */
+      .section {
+        margin-bottom: 24px;
+        font-size: 10px;
+        color: #555555;
+        font-weight: 400;
+      }
+
+      .title {
+        padding: 0 24px;
+        font-size: 18px;
+        font-weight: 700;
+        color: #09092d;
+        margin-bottom: 16px;
+      }
+
+      .title-align-center {
+        text-align: center;
+      }
+
+      .child-title {
+        font-size: 14px;
+      }
+
+      /* List Styles */
+      .short-list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        font-weight: 700;
+        margin-bottom: 18px;
+      }
+
+      .long-list {
+        padding-inline-start: 16px;
+        margin-bottom: 18px;
+      }
+
+      .long-list li {
+        line-height: 20px;
+        margin: 14px 0;
+      }
+
+      /* Table Styles */
+      .table {
+        width: 100% !important;
+        border-collapse: collapse;
+        margin-bottom: 18px;
+      }
+
+      .table th,
+      .table td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        /* word-wrap: break-word;
+                overflow-wrap: break-word; */
+        vertical-align: middle;
+      }
+
+      .table th {
+        background-color: #e2ebf5;
+        text-align: center;
+      }
+
+      .table tr td p {
+        word-break: normal;
+      }
+
+      /* Column List Styles */
+      .column-list {
+        margin-bottom: 18px;
+      }
+
+      .column-list-name {
+        color: black;
+        background-color: #e2ebf5;
+        font-weight: 700;
+        padding: 4px 18px;
+        margin-bottom: 24px;
+        /* margin-top: 16px; */
+      }
+
+      .details {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      .details li {
+        display: grid;
+        grid-template-columns: 1fr 5fr;
+        gap: 10px;
+        align-items: start;
+        padding-left: 20px;
+        position: relative;
+        margin-bottom: 10px;
+      }
+
+      .details li::before {
+        content: '\2024';
+        position: absolute;
+        left: 0;
+        color: black;
+        font-size: 1.2em;
+        line-height: 1;
+        top: 5px;
+      }
+
+      .details li span {
+        grid-column: 1;
+        font-weight: 400;
+        color: #555555;
+      }
+
+      .details li div {
+        grid-column: 2;
+        text-align: left;
+        color: black;
+        font-weight: 700;
+      }
+
+      /* Utility Classes */
+      .paragraph {
+        margin-bottom: 18px;
+      }
+
+      .paragraph::first-line {
+        text-indent: 2em;
+      }
+
+      .highlight {
+        color: #e03b3b;
+      }
+
+      .table-cell-color {
+        color: #0961cd;
+      }
+
+      .warning {
+        color: #ff9966;
+        margin: 0 4px;
+      }
+
+      /* Footer Styles */
+      .footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 12px;
+        color: #555555;
+        padding: 10px 0;
+      }
+
+      /* Order List Styles */
+      .order-list {
+        margin-bottom: 18px;
+      }
+
+      .order-list-item {
+        margin-bottom: 16px;
+      }
+
+      .order-list-title {
+        margin-bottom: 8px;
+      }
+
+      .order-list-content {
+        padding-left: 20px; /* Add indentation for all child elements */
+      }
+
+      .order-list-description {
+        color: #555555;
+        margin-bottom: 8px;
+        line-height: 20px;
+      }
+
+      /* Nested list styles */
+      .order-list .order-list {
+        margin-top: 12px;
+        margin-bottom: 12px;
+      }
+
+      /* Ensure proper spacing when long-list is inside order-list */
+      .order-list-content .long-list {
+        margin-top: 8px;
+        margin-bottom: 8px;
+      }
+
+      /* Ensure proper spacing when paragraph is inside order-list */
+      .order-list-content .paragraph {
+        margin-top: 8px;
+        margin-bottom: 8px;
+      }
+
+      /* Two Column Styles */
+      .two-column {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+      }
+
+      .two-column-left,
+      .two-column-right {
+        flex: 1;
+      }
+
+      .continuation-marker {
+        font-style: italic;
+        color: #666;
+        font-size: 0.9em;
+        margin-bottom: 0.5em;
+        display: block;
+      }
+
+      /* Pie Chart Styles */
+      .pie-chart-container {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .pie-chart-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .pie-chart {
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+
+      .pie-chart-text {
+        font-size: 9px;
+        line-height: 1.2;
+      }
+    </style>
+  </head>
+  <body>
+    {{#if CoverPage}}
+    <div class="cover-contain">
+      <div class="cover-content">{{renderCover coverPage}}</div>
+    </div>
+    {{/if}}
+    <div class="content" id="content">{{#each Sections}} {{renderSection this}} {{/each}}</div>
+    <!-- <div class="footer">Page <span class="page-number"></span></div> -->
+  </body>
+</html>

@@ -1,0 +1,212 @@
+{
+  "ColumnInfoList": [
+    {
+      "DisplayName":"Claim Elements",
+      "ColumnName":"ClaimElements",
+      "Type":"highlight_paragraph"
+    },
+    {
+      "DisplayName":"Infringed Characteristic of BrewMaster Pro",
+      "ColumnName":"InfringedCharacteristicOfBrewMasterPro",
+      "Type":"multiple_components"
+    },
+    {
+      "DisplayName":"Infringement Status",
+      "ColumnName":"InfringementStatus",
+      "Type":""
+    },
+    {
+      "DisplayName":"Infringement Status",
+      "ColumnName":"InfringementStatus",
+      "Type":""
+    }
+  ],
+  "Data": [
+    {
+      "ClaimElements": [
+        [
+          {
+            "Text": "The coffee maker comprise a ",
+            "HighLight": false
+          },
+          {
+            "Text": "water reservoir, ",
+            "HighLight": true
+          },
+          {
+            "Text": "which can be either detachable or built-in, ",
+            "HighLight": false
+          },
+          {
+            "Text": "design to hold a specific volume of water for brewing,",
+            "HighLight": true
+          },
+          {
+            "Text": " made from durable materials such as ",
+            "HighLight": false
+          },
+          {
+            "Text": "BPA-free plastic or glass,",
+            "HighLight": true
+          },
+          {
+            "Text": " and featuring ",
+            "HighLight": false
+          },
+          {
+            "Text": "measurement markings for accurate water level indication.",
+            "HighLight": true
+          }
+        ]
+      ],
+      "InfringedCharacteristicOfBrewMasterPro": [
+        {
+          "Type": "highlight_paragraph",
+          "Data": [
+            [
+              {
+                "Text": "The ",
+                "HighLight": false,
+                "Styles": {
+                  "Bold": false,
+                  "Italics": false,
+                  "Underline": false,
+                  "Fill": "",
+                  "Color": "",
+                  "Font": "Roboto",
+                  "FontSize": 8
+                }
+              },
+              {
+                "Text": "water reservoir",
+                "HighLight": true
+              },
+              {
+                "Text": " is ",
+                "HighLight": false
+              },
+              {
+                "Text": "design to hold a specific volume of water",
+                "HighLight": true
+              },
+              {
+                "Text": " before it is heated and used for brewing. The reservoir is often made of plastic or glass and may have ",
+                "HighLight": false
+              },
+              {
+                "Text": "measurement markings to indicate the water level",
+                "HighLight": true
+              },
+              {
+                "Text": ". This feature directly corresponds with the claim element for water storage.",
+                "HighLight": false
+              }
+            ]
+          ],
+          "Styles": {
+            "Fill": "",
+            "Color": "",
+            "Font": "Roboto",
+            "FontSize": 8,
+            "Alignment": "both",
+            "Bullet": false
+          }
+        },
+        {
+          "Type": "image",
+          "Data": {
+            "Type": "image",
+            "Source": "https://www.w3schools.com/images/lamp.jpg"
+          }
+        },
+        {
+          "Type": "hyperlink",
+          "Data": {
+            "Url": "https://anygen.ai/",
+            "Text": "Water reservoir Detailed Specification"
+          }
+        }
+      ],
+      "InfringementStatus": {
+        "Text": "Infringed",
+        "IconBefore": "Warning",
+        "IconAfter": "Info",
+        "Placeholder": ""
+      },
+      "nfringementStatus": {
+        "Text": "Infringed",
+        "IconBefore": "Warning",
+        "IconAfter": "Info",
+        "Placeholder": ""
+      }
+    },
+    {
+      "ClaimElements": [
+        [
+          {
+            "Text": "The coffee brewing device features a comprehensive ",
+            "HighLight": false
+          },
+          {
+            "Text": "control system",
+            "HighLight": true
+          },
+          {
+            "Text": " that manages the entire brewing process, including the heating element and drip mechanism. This system may consist of physical buttons, dials, or a digital interface with programmable settings. ",
+            "HighLight": false
+          },
+          {
+            "Text": "Users can control various parameters, such as brewing time, temperature, and coffee strength.",
+            "HighLight": true
+          },
+          {
+            "Text": " Advanced control systems might include timers for automatic brewing, pre-infusion settings for bloom time, and energy-saving modes.",
+            "HighLight": false
+          }
+        ]
+      ],
+      "InfringedCharacteristicOfBrewMasterPro": [
+        {
+          "Type": "highlight_paragraph",
+          "Data": [
+            [
+              {
+                "Text": "The ",
+                "HighLight": false
+              },
+              {
+                "Text": "control system",
+                "HighLight": true
+              },
+              {
+                "Text": " is the central hub that governs the coffee maker's operation, ensuring that the heating element and drip mechanism work in harmony. By ",
+                "HighLight": false
+              },
+              {
+                "Text": "allowing users to customize and automate the brewing process",
+                "HighLight": true
+              },
+              {
+                "Text": ", the control system enhances the functionality and convenience of the device. This feature meets the patent claim's requirement for regulating the heating and dripping processes, providing an essential layer of user control and operational efficiency.",
+                "HighLight": false
+              }
+            ]
+          ]
+        }
+      ],
+      "InfringementStatus": {
+        "Text": "Infringed",
+        "IconBefore": "Warning",
+        "IconAfter": "Info",
+        "Placeholder": ""
+      },
+      "nfringementStatus": {
+        "Text": "Infringed",
+        "IconBefore": "Warning",
+        "IconAfter": "Info",
+        "Placeholder": ""
+      }
+    }
+  ],
+  "Type": "complex_table"
+}

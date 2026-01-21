@@ -1,0 +1,945 @@
+{
+    "FileName": "Office Action for US1234567890",
+    "FileType": "pdf",
+    "BackgroundImage": false,
+    "CoverPage": false,
+    "TemplateSize": "A4",
+    "PageMargin": {
+        "Top": 1,
+        "Bottom": 1,
+        "Left": 1,
+        "Right": 0.5
+    },
+    "Data": {
+        "Sections": [
+            {
+                "Type": "heading",
+                "Data": {
+                    "ReportTitle": "Office Action for",
+                    "Title": "US1234567890",
+                    "Logo": "IPAgentAI",
+                    "LogoText": "IP Agent AI",
+                    "Left": [
+                        {
+                            "Label": "Application ID",
+                            "Value": "US12233344555"
+                        },
+                        {
+                            "Label": "Office Action Status",
+                            "Value": "Non-Final"
+                        },
+                        {
+                            "Label": "Under AIA",
+                            "Value": "No"
+                        }
+                    ],
+                    "Right": [
+                        {
+                            "Label": "Deadline",
+                            "Value": "06/27-2025"
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "Claim Disposition",
+                "Description": "Total Claims: 20",
+                "Type": "stacked_horizontal_bar",
+                "Data": {
+                    "series": [
+                        {
+                            "name": "Allowed",
+                            "value": 2,
+                            "color": "#52C68E"
+                        },
+                        {
+                            "name": "Rejected",
+                            "value": 15,
+                            "color": "#E74C3C"
+                        },
+                        {
+                            "name": "Withdrawn",
+                            "value": 3,
+                            "color": "#9B59B6"
+                        }
+                    ],
+                    "legend": {
+                        "position": "bottom",
+                        "orientation": "vertical"
+                    }
+                }
+            },
+            {
+                "Title": "Rejected Claims by Examination Criteria",
+                "Description": "Total Rejected Claims: 15",
+                "Type": "nested_list",
+                "Data": {
+                    "ShowColors": true,
+                    "Items": [
+                        {
+                            "Level": 0,
+                            "Text": "35 U.S.C. § 101",
+                            "Count": 1,
+                            "Color": "#5577C7",
+                            "Children": []
+                        },
+                        {
+                            "Level": 0,
+                            "Text": "35 U.S.C. § 102",
+                            "Count": 1,
+                            "Color": "#FFDBA9",
+                            "Children": []
+                        },
+                        {
+                            "Level": 0,
+                            "Text": "35 U.S.C. § 103",
+                            "Count": 13,
+                            "Color": "#7CC5AF",
+                            "Children": [
+                                {
+                                    "Level": 1,
+                                    "Text": "35 U.S.C. § 103(a)",
+                                    "Count": 5,
+                                    "Color": "#ACFFE6",
+                                    "Children": []
+                                },
+                                {
+                                    "Level": 1,
+                                    "Text": "35 U.S.C. § 103(b)",
+                                    "Count": 5,
+                                    "Color": "#00A876",
+                                    "Children": []
+                                },
+                                {
+                                    "Level": 1,
+                                    "Text": "35 U.S.C. § 103(c)",
+                                    "Count": 2,
+                                    "Color": "#4B8E8E",
+                                    "Children": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "Cited References",
+                "Description": "",
+                "Type": "pie_chart",
+                "Data": {
+                    "series": [
+                        {
+                            "name": "NPL",
+                            "value": 5,
+                            "valueName": "NPL",
+                            "color": "#4B8E8E"
+                        },
+                        {
+                            "name": "Patents",
+                            "value": 10,
+                            "valueName": "Patents",
+                            "color": "#C1DBDB"
+                        }
+                    ],
+                    "totalLabel": {
+                        "text": "Total",
+                        "value": 15,
+                        "position": "center"
+                    },
+                    "labels": [
+                        {
+                            "name": "NPL",
+                            "value": 5
+                        },
+                        {
+                            "name": "Patents",
+                            "value": 10
+                        }
+                    ]
+                }
+            },
+            {
+                "Title": "Patent Examination Results",
+                "Children": [
+                    {
+                        "Type": "complex_two_column",
+                        "Data": [
+                            {
+                                "Label": "Claim No.",
+                                "Data": {
+                                    "Type": "string",
+                                    "Data": "Claim 10"
+                                }
+                            },
+                            {
+                                "Label": "Claim Text",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "Examination Criteria",
+                                "Data": {
+                                    "Type": "simple_tag_name",
+                                    "Data": ["35 USC 103 (a)"],
+                                    "Style": {
+                                        "BackgroundColor": "#82040315",
+                                        "Color": "#820403"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Rejected Context",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "Regarding claim 10, Rognon discloses, a brewing machine (see beverage producing device 20 in Fig. 5) comprising:\n\na machine body (see annotated Fig. 5 of Rognon) comprising a preparation zone (see annotated Fig. 5 of Rognon) wherein the preparation zone corresponds to a preparation parameter (disclosed in para 0088 “The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code”);\n\na cartridge acceptor (see capsule-holder 24 in Fig. 5) configured to receive different types of single serve cartridges singularly insertable from the outside by a user (seen in Fig. 5 and disclosed in para 0038 “the system comprises a range of capsules corresponding to different beverage families (e.g., espresso, lungo, latte macchiato, cappuccino, etc.)”);\n\na cartridge sorter (see camera 11 in Fig. 6) configured to determine a parameter of the received cartridge and select one of the activation of the supply means according to the determined parameter (disclosed in para 0088 “The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code”);"
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "Cited Reference",
+                                "Data": {
+                                    "Type": "simple_tag_name",
+                                    "Data": ["US 2012/0295234 A1"],
+                                    "Style": {
+                                        "BackgroundColor": "#0F53A531",
+                                        "Color": "#0F53A5"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "AI Explanation",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "**What the Examiner Found:** The examiner found that Claim 10 of the brewing machine application is unpatentable under 35 U.S.C. § 103 due to obviousness. According to the examiner, the prior art references \"Rognon\" and \"Maldanis\" collectively disclose all the features of the claimed brewing machine. Specifically:\n- **Rognon** discloses most of the claimed features, including:- A machine body with a preparation zone,- A cartridge acceptor to receive single-serve cartridges,- A cartridge sorter to determine the cartridge's parameter and select preparation settings,- A transfer sub-assembly to move the cartridge to the preparation zone, and- A fluid dispenser to prepare the beverage using the cartridge. However, Rognon does not explicitly disclose **multiple preparation zones, each corresponding to a preparation parameter**.\n- **Maldanis**, on the other hand, teaches the concept of multiple preparation zones, each linked to a preparation parameter, as illustrated in its water dispensing system.\n\nThe examiner asserts that it would have been obvious to combine the preparation zone of Rognon with the multiple preparation zones taught by Maldanis to achieve the claimed invention.\n\n**Why This is an Issue:** Under 35 U.S.C. § 103, a claim is unpatentable if the differences between the claimed invention and prior art are such that the invention as a whole would have been obvious to a person of ordinary skill in the field. Since the examiner believes that combining Rognon and Maldanis would have been straightforward without modification, the claim fails the non-obviousness requirement and is therefore not patentable."
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "AI Suggestion",
+                                "Data": [
+                                    {
+                                        "Type": "highlight_paragraph",
+                                        "Data": [
+                                            [
+                                                {
+                                                    "Text": "Recommended Strategy: "
+                                                },
+                                                {
+                                                    "Text": "Amend Claims",
+                                                    "Styles": {
+                                                        "Color": "#0F53A5",
+                                                        "Bold": true,
+                                                        "Indent": false
+                                                    }
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    {
+                                        "Type": "highlight_paragraph_markdown",
+                                        "Data": [
+                                            {
+                                                "Text": "To overcome the rejection, you can focus on distinguishing your invention by:\n**1. Point Out the Oversight**- The examiner emphasizes that Rognon and Maldanis disclose most elements, but neither references the claimed **dynamic sorting mechanism** combined with multiple preparation zones. Highlight this oversight by stating how your invention links these features in a novel way.- Use language like: “The claimed invention does not simply combine elements from Rognon and Maldanis but creates a unique interaction between components that is not disclosed or suggested in either reference.”\n**2. Clarify the Novelty**- Be clear about why the dynamic sorting mechanism, preparation zones, and their interplay are essential innovations. State how this system improves functionality or efficiency beyond what is obvious from the prior art.- Include phrases like: \"The dynamic interaction ensures optimal preparation for each cartridge type, providing unexpected benefits in performance and user convenience.”\n**3. Explain Why the Combination Is Not Obvious**- Argue that Rognon and Maldanis address different problems (e.g., Rognon focuses on single-zone preparation, while Maldanis discusses water control). Explain that their teachings cannot simply be combined to achieve your claimed invention.- Use arguments such as: “Combining Rognon and Maldanis would require significant modifications and does not naturally lead to the claimed solution.”\n**4. Reinforce the Claim’s Integrity**- Amend the claim to reinforce the unique aspects of your invention. For instance, add details about how the dynamic sorting mechanism determines and transfers the cartridge to the appropriate preparation zone. This will strengthen your case and set your invention apart."
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "Type": "complex_two_column",
+                        "Data": [
+                            {
+                                "Label": "Claim No.",
+                                "Data": {
+                                    "Type": "string",
+                                    "Data": "Claim 11"
+                                }
+                            },
+                            {
+                                "Label": "Claim Text",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "The brewing machine of claim 10 wherein the fluid dispenser dispenses water under pressure\n\naccording to the selected single serve preparation zone. "
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "Examination Criteria",
+                                "Data": {
+                                    "Type": "simple_tag_name",
+                                    "Data": ["35 USC 103(b)"],
+                                    "Style": {
+                                        "BackgroundColor": "#82040315",
+                                        "Color": "#820403"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "Rejected Context",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "Regarding claim 11, Rognon discloses substantially all the limitations in claim 10 above.\n\nRognon further discloses, wherein the fluid dispenser (30) dispenses water under pressure according to the preparation zone (disclosed in para 0055 “The term “capsule” …used in a beverage producing machine by injection of a liquid, usually water, under pressure and at a certain temperature (hot, cold or ambient), for interaction with ingredients contained in the package and for delivery from the package of a liquid or partially liquid product (i.e., the beverage)”).\n\nHowever, Rognon does not explicitly disclose, wherein the fluid dispenser dispenses water under pressure according to the selected single serve preparation zone.\n\nNonetheless, Maldanis teaches, wherein the fluid dispenser (see basket water line 206, by-pass water line 208, or cold by-pass water line 210 as seen in Fig. 2) dispenses water under pressure according to the selected single serve preparation zone (see pressure regulator 306 in Fig. 3)\n\nIt would have been obvious to a person of ordinary skill in the art before the effective filling date of the claimed invention to modify the preparation zone of the liquid injecting means of Rognon wherein the fluid dispenser dispenses water under pressure according to the selected single serve preparation zone as taught/suggested by Maldanis in order to control flow rate of each preparation zone as disclosed in para 0011 of Maldanis."
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "Cited Reference",
+                                "Data": {
+                                    "Type": "simple_tag_name",
+                                    "Data": ["US 2012/0295234 A1"],
+                                    "Style": {
+                                        "BackgroundColor": "#0F53A531",
+                                        "Color": "#000000"
+                                    }
+                                }
+                            },
+                            {
+                                "Label": "AI Explanation",
+                                "Data": {
+                                    "Type": "highlight_paragraph_markdown",
+                                    "Data": [
+                                        {
+                                            "Text": "**What the Examiner Found:** The examiner found that Claim 10 of the brewing machine application is unpatentable under 35 U.S.C. § 103 due to obviousness. According to the examiner, the prior art references \"Rognon\" and \"Maldanis\" collectively disclose all the features of the claimed brewing machine. Specifically:\n- **Rognon** discloses most of the claimed features, including:- A machine body with a preparation zone,- A cartridge acceptor to receive single-serve cartridges,- A cartridge sorter to determine the cartridge's parameter and select preparation settings,- A transfer sub-assembly to move the cartridge to the preparation zone, and- A fluid dispenser to prepare the beverage using the cartridge. However, Rognon does not explicitly disclose **multiple preparation zones, each corresponding to a preparation parameter**.\n- **Maldanis**, on the other hand, teaches the concept of multiple preparation zones, each linked to a preparation parameter, as illustrated in its water dispensing system.\n\nThe examiner asserts that it would have been obvious to combine the preparation zone of Rognon with the multiple preparation zones taught by Maldanis to achieve the claimed invention.\n\n**Why This is an Issue:** Under 35 U.S.C. § 103, a claim is unpatentable if the differences between the claimed invention and prior art are such that the invention as a whole would have been obvious to a person of ordinary skill in the field. Since the examiner believes that combining Rognon and Maldanis would have been straightforward without modification, the claim fails the non-obviousness requirement and is therefore not patentable."
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "Label": "AI Suggestion",
+                                "Data": [
+                                    {
+                                        "Type": "highlight_paragraph",
+                                        "Data": [
+                                            [
+                                                {
+                                                    "Text": "Recommended Strategy: "
+                                                },
+                                                {
+                                                    "Text": "Amend Claims",
+                                                    "Styles": {
+                                                        "Color": "#0F53A5",
+                                                        "Bold": true,
+                                                        "Indent": false
+                                                    }
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    {
+                                        "Type": "highlight_paragraph_markdown",
+                                        "Data": [
+                                            {
+                                                "Text": "To overcome the rejection, you can focus on distinguishing your invention by:\n**1. Point Out the Oversight**- The examiner emphasizes that Rognon and Maldanis disclose most elements, but neither references the claimed **dynamic sorting mechanism** combined with multiple preparation zones. Highlight this oversight by stating how your invention links these features in a novel way.- Use language like: “The claimed invention does not simply combine elements from Rognon and Maldanis but creates a unique interaction between components that is not disclosed or suggested in either reference.”\n**2. Clarify the Novelty**- Be clear about why the dynamic sorting mechanism, preparation zones, and their interplay are essential innovations. State how this system improves functionality or efficiency beyond what is obvious from the prior art.- Include phrases like: \"The dynamic interaction ensures optimal preparation for each cartridge type, providing unexpected benefits in performance and user convenience.”\n**3. Explain Why the Combination Is Not Obvious**- Argue that Rognon and Maldanis address different problems (e.g., Rognon focuses on single-zone preparation, while Maldanis discusses water control). Explain that their teachings cannot simply be combined to achieve your claimed invention.- Use arguments such as: “Combining Rognon and Maldanis would require significant modifications and does not naturally lead to the claimed solution.”\n**4. Reinforce the Claim’s Integrity**- Amend the claim to reinforce the unique aspects of your invention. For instance, add details about how the dynamic sorting mechanism determines and transfers the cartridge to the appropriate preparation zone. This will strengthen your case and set your invention apart."
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Claim Rejection Based on Cited References",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Claim 10",
+                        "ColumnName": "Claim",
+                        "Type": "highlight_paragraph",
+                        "MergedCells": [
+                            {
+                                "startRow": 0,
+                                "endRow": 4,
+                                "startCol": 0,
+                                "endCol": 0
+                            }
+                        ],
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Claim Limitations",
+                        "ColumnName": "ClaimLimitations",
+                        "Type": "long_list",
+                        "Styles": {
+                            "BorderStyle": "dotted"
+                        },
+                        "Width": "30%"
+                    },
+                    {
+                        "DisplayName": "Cited Reference",
+                        "ColumnName": "CitedReference",
+                        "Type": "highlight_paragraph",
+                        "HeaderType": "link",
+                        "Link": "",
+                        "TextLink": "(US 2012/0295234 A1)",
+                        "Width": "50%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter"
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "Relevant description not identified",
+                                    "Styles": {
+                                        "Color": "#9E9E9E",
+                                        "Italic": true
+                                    }
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a cartridge acceptor configured to receive a single serve cartridge;",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0038] In a preferred mode "
+                                },
+                                {
+                                    "Text": "the system comprises a range of capsules corresponding to different beverage families (e.g., espresso, lungo, latte macchiato, cappuccino, etc.)",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                },
+                                {
+                                    "Text": " For at least two capsules of the range, the code of each capsule is of a different matricial size which is adapted for coding information related to its beverage family. The camera of the device is thereby also configured to read barcodes of at least two different matricial sizes to identify to which beverage family the identified capsule belongs to."
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 5]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "capsule-holder 24",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. "
+                                },
+                                {
+                                    "Text": "The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code.",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 6]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Camera 11",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, "
+                                },
+                                {
+                                    "Text": "the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone.",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                },
+                                {
+                                    "Text": " In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ]
+                        ]
+                    },
+                    {
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a fluid dispenser for preparing the beverage using the cartridge in the selected single serve reparation zone. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, "
+                                },
+                                {
+                                    "Text": "the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                },
+                                {
+                                    "Text": "Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Claim Rejection Based on Cited References",
+                "Description": "",
+                "Type": "complex_table",
+                "ColumnInfoList": [
+                    {
+                        "DisplayName": "Claim No.",
+                        "ColumnName": "ClaimNo",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "Claim 10",
+                        "ColumnName": "Claim",
+                        "Type": "highlight_paragraph",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Claim Limitations",
+                        "ColumnName": "ClaimLimitations",
+                        "Type": "long_list",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Cited Reference",
+                        "ColumnName": "CitedReference",
+                        "Type": "highlight_paragraph",
+                        "Width": "20%"
+                    },
+                    {
+                        "DisplayName": "Disclosed Status",
+                        "ColumnName": "DisclosedStatus",
+                        "Type": "string",
+                        "Width": "10%"
+                    },
+                    {
+                        "DisplayName": "Remarks on Novelty",
+                        "ColumnName": "RemarksOnNovelty",
+                        "Type": "highlight_paragraph",
+                        "Width": "20%"
+                    }
+                ],
+                "Data": [
+                    {
+                        "ClaimNo": "10",
+                        "Claim": [
+                            {
+                                "Text": "A brewing machine comprising:\n\na machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter;\n\na cartridge acceptor configured to receive a single serve cartridge;\n\na cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter;\n\na transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone; and a fluid dispenser for preparing the beverage using the cartridge in the selected single serve preparation zone."
+                            }
+                        ],
+                        "ClaimLimitations": [
+                            [
+                                {
+                                    "Text": "a machine body comprising a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter"
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a cartridge acceptor configured to receive a single serve cartridge;",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a cartridge sorter configured to determine a parameter of the received cartridge and select one of the plurality of single serve preparation zones according to the determined parameter",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a transfer sub-assembly configured to transfer the cartridge to the selected single serve preparation zone",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "a fluid dispenser for preparing the beverage using the cartridge in the selected single serve reparation zone. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                }
+                            ]
+                        ],
+                        "CitedReference": [
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0038] In a preferred mode "
+                                },
+                                {
+                                    "Text": "the system comprises a range of capsules corresponding to different beverage families (e.g., espresso, lungo, latte macchiato, cappuccino, etc.)",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                },
+                                {
+                                    "Text": " For at least two capsules of the range, the code of each capsule is of a different matricial size which is adapted for coding information related to its beverage family. The camera of the device is thereby also configured to read barcodes of at least two different matricial sizes to identify to which beverage family the identified capsule belongs to."
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 5]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "capsule-holder 24",
+                                    "Styles": {
+                                        "BackgroundColor": "#AE006E20"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. "
+                                },
+                                {
+                                    "Text": "The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code.",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Fig. 6]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "Camera 11",
+                                    "Styles": {
+                                        "BackgroundColor": "#FFCC0020"
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, "
+                                },
+                                {
+                                    "Text": "the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone.",
+                                    "Styles": {
+                                        "BackgroundColor": "#00A87620"
+                                    }
+                                },
+                                {
+                                    "Text": " In this zone, the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[Description: Line 100]",
+                                    "Styles": {
+                                        "Bold": true
+                                    }
+                                }
+                            ],
+                            [
+                                {
+                                    "Text": "[0088] After identification, the control unit activates the transport means 25 to move the capsule-holder in the liquid injection zone. In this zone, "
+                                },
+                                {
+                                    "Text": "the device comprises liquid injecting means 28 comprising a closure plate 29 and a liquid injector 30 which is engaged onto the capsule such as by relative movement of the capsule-holder and closure plate 29. When engaged, the liquid injector communicates with the compartment of the capsule to enable feeding of liquid in the capsule. As known ‘per se’, the liquid injecting means 28 are fluidically connected to fluid supply means 31 including a water tank 32, a liquid metering means 33 (e.g., piston pump) for metering the proper volume of liquid in the capsule as a function of the identified capsule and a liquid heater 34. ",
+                                    "Styles": {
+                                        "BackgroundColor": "#0F53A520"
+                                    }
+                                },
+                                {
+                                    "Text": "Typically, the liquid used for preparation of the beverage is water. The fluid supply means may further comprise a gas supply means 35 such as an air pump for emptying the capsule from residual liquid after the brewing operation. The selective activation of the supply means, in particular, the liquid metering means 33, heater 34 and gas supply means 35 is controlled by the identification and control means 9 according to the device setting parameters stored in the code."
+                                }
+                            ]
+                        ],
+                        "DisclosedStatus": "Partially Disclosed",
+                        "RemarksOnNovelty": "The present claim is directed to a brewing machine with a plurality of preparation zones, a cartridge acceptor, a sensor-based cartridge sorter, a movable transfer sub-assembly, and a fluid dispenser for preparing a beverage. In contrast, the cited reference is directed to a method and system for reading and displaying barcode information from a capsule, not a brewing machine that automatically handles, sorts, and transfers capsules for brewing. The cited reference (CR) does not anticipate or render obvious the claimed invention for the following reasons: 1. Lack of Multiple Preparation Zones (No Plurality) The present claim requires \"a plurality of preparation zones wherein each single serve preparation zone corresponds to a preparation parameter.\" The CR fails to disclose or suggest any preparation zone, let alone a plurality of them associated with different brewing parameters. It merely describes a system for reading and displaying information from a capsule barcode, not one that physically adapts to different brewing types or settings. 2. Absence of Cartridge Sorting and Transfer Mechanism The present invention recites a \"sensor-based cartridge sorter\" that selects a preparation zone based on a detected cartridge parameter, and a \"transfer sub-assembly\" that physically transfers the cartridge to the selected zone. The CR lacks any sensor-based sorting or mechanical cartridge transfer. The camera in CR is only used to read barcode data, and the CR does not disclose any mechanism that automatically selects or moves the capsule to a specific brewing area based on the read information. 3. Different Objectives and Problem Solved The core objective of the CR is to provide information to the user, possibly via a display or phone, to guide the brewing process. In contrast, the present invention is designed for automated preparation of beverages based on cartridge parameters—it is not user-instruction-focused, but machine-operation-focused, which is a fundamentally different goal. CR does not address or suggest a solution for automated zone selection or cartridge movement based on sensing. 4. No Teaching or Suggestion of Transfer to Brewing Zones Even if the CR uses a camera to detect a barcode, it does not suggest any application of this detection to automatically select and route a capsule to a specific brewing location. This essential feature of the present invention is neither taught nor implied in the CR. 5. System-Level Structural Differences The claimed brewing machine comprises distinct structural elements working together: A machine body with multiple zones; A sensor-based sorter; A movable transfer sub-assembly; A fluid dispenser integrated into the selected zone. The CR’s \"system\" comprises a capsule with a barcode, a camera, and a display—no structure is disclosed for handling, sorting, or brewing based on the capsule type, making it structurally and functionally distinct from the present invention."
+                    }
+                ]
+            },
+            {
+                "Title": "Beverage dispenser systems and methods",
+                "Description": "",
+                "Children": [
+                    {
+                        "Title": "",
+                        "Description": "",
+                        "Type": "tag_name",
+                        "Data": [
+                            {
+                                "Icon": "pin",
+                                "Name": "United States"
+                            },
+                            {
+                                "Icon": "document_no",
+                                "Name": "US9883766B2"
+                            },
+                            {
+                                "Icon": "inventor",
+                                "Name": "Maher NACHAWATI"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "IP Agent"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "50%"
+                            }
+                        ]
+                    },
+                    {
+                        "Type": "highlight_paragraph",
+                        "Data": [
+                            {
+                                "Text": "A cartridge adaptor system may include a puncturing device; a nozzle adaptor including: a puncture port configured to receive the puncturing device; a nozzle coupling portion configured to releasably couple to a beverage dispenser nozzle; and a cartridge coupling portion configured to releasably couple to a cartridge containing a beverage ingredient; and a cartridge holster having a receiving portion for receiving a portion of the cartridge. The puncturing device may be configured to puncture the cartridge thereby releasing the beverage ingredient."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "Brewed beverage appliance and method",
+                "Children": [
+                    {
+                        "Type": "tag_name",
+                        "Data": [
+                            {
+                                "Icon": "pin",
+                                "Name": "United States"
+                            },
+                            {
+                                "Icon": "document_no",
+                                "Name": "US8646379B2"
+                            },
+                            {
+                                "Icon": "inventor",
+                                "Name": "Kin Man Lai"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "IP Agent"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "50%"
+                            }
+                        ]
+                    },
+                    {
+                        "Type": "highlight_paragraph",
+                        "Data": [
+                            {
+                                "Text": "A cartridge adaptor system may include a puncturing device; a nozzle adaptor including: a puncture port configured to receive the puncturing device; a nozzle coupling portion configured to releasably couple to a beverage dispenser nozzle; and a cartridge coupling portion configured to releasably couple to a cartridge containing a beverage ingredient; and a cartridge holster having a receiving portion for receiving a portion of the cartridge. The puncturing device may be configured to puncture the cartridge thereby releasing the beverage ingredient."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "Title": "The brewing industry and environmental challenges",
+                "Children": [
+                    {
+                        "Type": "tag_name",
+                        "Data": [
+                            {
+                                "Icon": "inventor",
+                                "Name": "Olajire A"
+                            },
+                            {
+                                "Icon": "publication_date",
+                                "Name": "2020"
+                            },
+                            {
+                                "Icon": "similarity",
+                                "Name": "https://ocw.un-ihe.org/pluginfile.php/3057/mod_folder/content/0/Brewery/Environmental_Challenges_in_Breweries.pdf"
+                            }
+                        ]
+                    },
+                    {
+                        "Type": "highlight_paragraph",
+                        "Data": [
+                            {
+                                "Text": "A cartridge adaptor system may include a puncturing device; a nozzle adaptor including: a puncture port configured to receive the puncturing device; a nozzle coupling portion configured to releasably couple to a beverage dispenser nozzle; and a cartridge coupling portion configured to releasably couple to a cartridge containing a beverage ingredient; and a cartridge holster having a receiving portion for receiving a portion of the cartridge. The puncturing device may be configured to puncture the cartridge thereby releasing the beverage ingredient."
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
